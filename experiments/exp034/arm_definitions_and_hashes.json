@@ -1,0 +1,176 @@
+{
+  "experiment_id": "EXP-MOSAIC-034",
+  "generated_at": "2026-10-19T21:17:00Z",
+  "arms": {
+    "Arm_A": {
+      "name": "Verified Prime v1.1 Baseline",
+      "description": "Historical control with iterative deepening, quiescence search, and SoftMoE priors",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": false,
+        "use_map_elites": false,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 1.0,
+        "diversity_weight": 0.0,
+        "repetition_penalty": 0.0
+      },
+      "config_sha256": "4b7b51f04cd0757a79e491fa5848bb017770bc9bbdf994356e7dfba6218d8a7c"
+    },
+    "Arm_B": {
+      "name": "Classical Simple Baseline",
+      "description": "Ablated neural weight (0 cp) to test if neural priors add value over pure material + mobility",
+      "params": {
+        "neural_weight_cp": 0.0,
+        "use_safety_gate": false,
+        "use_map_elites": false,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 1.0,
+        "diversity_weight": 0.0,
+        "repetition_penalty": 0.0
+      },
+      "config_sha256": "8d3e913a45c325bb1542f7035eb5220be1e39a5ca0cfb4cf594d4d161a29d8e5"
+    },
+    "Arm_C": {
+      "name": "Safety Gate Only",
+      "description": "Two-tier tactical risk qualification with strict argmax selection and zero diversity bonus",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": false,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 0.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "7a94f923b01a153f318355be88ffaa0c54157d0794b1efc9bda535694285ee19"
+    },
+    "Arm_D": {
+      "name": "Quality-Diversity Only",
+      "description": "Unconstrained 2D MAP-Elites grid with zero risk gating to measure pure creative risk",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": false,
+        "use_map_elites": true,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 1.0,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "5c689ba88f98c8c5f590bc62a3928e3b4a229db97d8c558c44f9cf2e345efbb6"
+    },
+    "Arm_E": {
+      "name": "Constrained Quality-Diversity",
+      "description": "Two-tier risk gating + 2D MAP-Elites grid (the core safety-first creative engine)",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "3df767b9314c40b8fbb2ecbb6937e2ec3a4bb44111ce39999bf6fca120281ef5"
+    },
+    "Arm_F": {
+      "name": "Arm E + Adaptive VoC",
+      "description": "Constrained QD augmented with uncertainty-aware Value of Computation time allocation",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": true,
+        "use_selective_search": false,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "1e9fca26372bcde103764b8bb2080a2df332ccba923766487e076fb4bb152ce8"
+    },
+    "Arm_G": {
+      "name": "Arm E + Selective Search",
+      "description": "Constrained QD augmented with Null Move Pruning (R=2) and Late Move Reductions (R=1)",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": false,
+        "use_selective_search": true,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "63f778393e4d9b23136894c1a5b8e4e94cc04859a1cf6db174cf4d6bb0238f45"
+    },
+    "Arm_H": {
+      "name": "Arm E + VoC + Selective Search",
+      "description": "Constrained QD combining VoC time allocation and selective NMP/LMR search",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": true,
+        "use_selective_search": true,
+        "use_sequential_attribution": false,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "80655d60f4b397be8e8c89b275264b1db27b3b4f981ff9222eb681283ea0e59a"
+    },
+    "Arm_I": {
+      "name": "Arm E + Sequential Attribution",
+      "description": "Constrained QD augmented with multi-game sequential feedback updates",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": false,
+        "use_selective_search": false,
+        "use_sequential_attribution": true,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "25df63eb077cb13702a0a2df339cba59b3bb2cba0438cf5dbd7c18a56291a823"
+    },
+    "Arm_J": {
+      "name": "Full Proposed Candidate",
+      "description": "Full integrated MOSAIC Prime system (Safety Gate + MAP-Elites + VoC + Selective Search + Sequential Attribution)",
+      "params": {
+        "neural_weight_cp": 100.0,
+        "use_safety_gate": true,
+        "use_map_elites": true,
+        "use_voc": true,
+        "use_selective_search": true,
+        "use_sequential_attribution": true,
+        "candidate_k": 8,
+        "risk_threshold": 0.35,
+        "diversity_weight": 25.0,
+        "repetition_penalty": 250.0
+      },
+      "config_sha256": "92da74366914cfbb08f2371cf7d00d234a946b28ce40590c6fa0d5884bb0f852"
+    }
+  }
+}

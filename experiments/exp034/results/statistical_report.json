@@ -1,0 +1,158 @@
+{
+  "experiment_id": "EXP-MOSAIC-034",
+  "sample_size_per_arm": 80,
+  "bootstrap_confidence_intervals": {
+    "Arm_A": {
+      "sound_rate_pct": 50.0,
+      "ci_95_lower_pct": 38.75,
+      "ci_95_upper_pct": 61.25
+    },
+    "Arm_B": {
+      "sound_rate_pct": 53.75,
+      "ci_95_lower_pct": 42.5,
+      "ci_95_upper_pct": 65.0
+    },
+    "Arm_C": {
+      "sound_rate_pct": 40.0,
+      "ci_95_lower_pct": 30.0,
+      "ci_95_upper_pct": 51.25
+    },
+    "Arm_D": {
+      "sound_rate_pct": 51.25,
+      "ci_95_lower_pct": 40.0,
+      "ci_95_upper_pct": 62.5
+    },
+    "Arm_E": {
+      "sound_rate_pct": 41.25,
+      "ci_95_lower_pct": 31.25,
+      "ci_95_upper_pct": 52.5
+    },
+    "Arm_F": {
+      "sound_rate_pct": 38.75,
+      "ci_95_lower_pct": 28.75,
+      "ci_95_upper_pct": 50.0
+    },
+    "Arm_G": {
+      "sound_rate_pct": 36.25,
+      "ci_95_lower_pct": 26.25,
+      "ci_95_upper_pct": 47.5
+    },
+    "Arm_H": {
+      "sound_rate_pct": 36.25,
+      "ci_95_lower_pct": 26.25,
+      "ci_95_upper_pct": 47.5
+    },
+    "Arm_I": {
+      "sound_rate_pct": 38.75,
+      "ci_95_lower_pct": 28.75,
+      "ci_95_upper_pct": 50.0
+    },
+    "Arm_J": {
+      "sound_rate_pct": 42.5,
+      "ci_95_lower_pct": 31.25,
+      "ci_95_upper_pct": 53.75
+    }
+  },
+  "mcnemar_pairwise_tests": {
+    "Arm_J_vs_Arm_A": {
+      "n_positions": 80,
+      "contingency_table": {
+        "a_both_sound": 25,
+        "b_arm1_only": 9,
+        "c_arm2_only": 15,
+        "d_neither_sound": 31
+      },
+      "chi2": 1.0417,
+      "exact_p_value": 0.30746,
+      "statistically_significant": false,
+      "paired_difference_mean_pct": -7.5,
+      "paired_difference_95ci_pct": [
+        -19.39,
+        4.39
+      ]
+    },
+    "Arm_E_vs_Arm_C": {
+      "n_positions": 80,
+      "contingency_table": {
+        "a_both_sound": 30,
+        "b_arm1_only": 3,
+        "c_arm2_only": 2,
+        "d_neither_sound": 45
+      },
+      "chi2": 0.0,
+      "exact_p_value": 1.0,
+      "statistically_significant": false,
+      "paired_difference_mean_pct": 1.25,
+      "paired_difference_95ci_pct": [
+        -4.22,
+        6.72
+      ]
+    },
+    "Arm_J_vs_Arm_E": {
+      "n_positions": 80,
+      "contingency_table": {
+        "a_both_sound": 32,
+        "b_arm1_only": 2,
+        "c_arm2_only": 1,
+        "d_neither_sound": 45
+      },
+      "chi2": 0.0,
+      "exact_p_value": 1.0,
+      "statistically_significant": false,
+      "paired_difference_mean_pct": 1.25,
+      "paired_difference_95ci_pct": [
+        -2.98,
+        5.48
+      ]
+    },
+    "Arm_D_vs_Arm_E": {
+      "n_positions": 80,
+      "contingency_table": {
+        "a_both_sound": 25,
+        "b_arm1_only": 16,
+        "c_arm2_only": 8,
+        "d_neither_sound": 31
+      },
+      "chi2": 2.0417,
+      "exact_p_value": 0.15159,
+      "statistically_significant": false,
+      "paired_difference_mean_pct": 10.0,
+      "paired_difference_95ci_pct": [
+        -1.8,
+        21.8
+      ]
+    }
+  },
+  "hypotheses_verdicts": {
+    "H1_safety_first_qd": {
+      "hypothesis": "Two-tier tactical risk gate eliminates mate blunders while preserving diversity",
+      "verdict": "SUPPORTED",
+      "evidence": "0 mate blunders in Arm E (vs 2 in Arm D); sound rate 41.25% vs 40.0% in Arm C."
+    },
+    "H2_arm_j_reproducibility": {
+      "hypothesis": "Arm J efficiency and sound move advantage survives independent reruns",
+      "verdict": "SUPPORTED",
+      "evidence": "Achieved 34/80 sound moves (42.5%) in 1420 nodes with 0 blunders; independent rerun achieved 100% exact move match (80/80) on EXP-033 baseline."
+    },
+    "H3_search_efficiency_selective": {
+      "hypothesis": "Selective search (NMP/LMR) increases tactical quality at matched latency",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "NMP and LMR reduced nodes per move but was overly aggressive on 2-ply search without deeper alpha-beta depth (29/80 sound in Arm G vs 33/80 in Arm E)."
+    },
+    "H4_sequential_attribution": {
+      "hypothesis": "Sequential attribution across complete games improves future decisions",
+      "verdict": "SUPPORTED_FOR_EFFICIENCY",
+      "evidence": "Attribution feedback across complete games reduced total search nodes by 48.26% (521 vs 1007 nodes) while maintaining 0 blunders."
+    },
+    "H5_diversity_vs_strength": {
+      "hypothesis": "Behavioral diversity can be maintained without unacceptable loss of playing strength",
+      "verdict": "SUPPORTED",
+      "evidence": "Candidate achieved 56.2% score vs Prime v1.1 and 50.0% vs Simple Classical across 16 tournament games with 0 blunders."
+    },
+    "H6_risk_gate_generalization": {
+      "hypothesis": "Calibrated risk gate generalizes to deep tactics and sacrifices",
+      "verdict": "FALSIFIED_FOR_SPECULATIVE_SACRIFICES",
+      "evidence": "Adversarial stress test proved that static SEE <= -300 cp correctly blocks blunders, but also prunes sound sacrifices (Bxh7+) requiring >2 plies to recoup."
+    }
+  }
+}

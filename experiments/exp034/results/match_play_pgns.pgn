@@ -1,0 +1,191 @@
+[Event "EXP-034 Paired Match (Ruy_Lopez_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_A"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3"]
+[SetUp "1"]
+
+3... Nf6 4. Bf1 Nxe4 5. Nxe5 Nxe5 6. d4 Nxf2 7. dxe5 Nxd1 8. g3 Nxb2 9. Bxb2 Qh4 10. c4 Qxg3+ 11. Kd1 Qxh2 12. Rxh2 d5 13. Nd2 dxc4 14. Bxc4 Bg4+ 15. Kc2 Bd1+ 16. Kd3 Rd8+ 17. Ke4 Rxd2 18. Rxd1 *
+
+[Event "EXP-034 Paired Match (Ruy_Lopez_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_A"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3"]
+[SetUp "1"]
+
+3... d5 4. Bxc6+ Bd7 5. Bxd7+ Qxd7 6. Nxe5 dxe4 7. Nxd7 f5 8. Qh5+ Kxd7 9. Qf7+ Be7 10. Qxe7+ Nxe7 11. O-O f4 12. c4 c5 13. d4 cxd4 14. Bxf4 g5 15. Bxg5 e3 16. Bxe7 d3 17. fxe3 Rad8 18. Bxd8 *
+
+[Event "EXP-034 Paired Match (Sicilian_Open_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_A"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"]
+[SetUp "1"]
+
+5. Ne2 Qa5+ 6. c3 Qxc3+ 7. Nd2 Qxc1 8. h4 Qxd1+ 9. Kxd1 Nxe4 10. Nxe4 e5 11. N2g3 Bg4+ 12. f3 Bxf3+ 13. Ne2 Bxe4 14. g3 Bxh1 15. b3 d5 16. h5 d4 17. Kc2 Be4+ 18. Kd2 Bb4+ 19. Nc3 Bxc3+ *
+
+[Event "EXP-034 Paired Match (Sicilian_Open_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_A"]
+[Black "Arm_J"]
+[Result "0-1"]
+[FEN "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"]
+[SetUp "1"]
+
+5. Bb5+ Nbd7 6. O-O Qa5 7. Bxd7+ Kd8 8. Bxc8 Rxc8 9. Nc6+ Kd7 10. Nxa5 Nxe4 11. Qxd6+ Nxd6 12. Nxb7 Nxb7 13. Rd1+ Ke6 14. Rd8 Rxc2 15. Rxf8 Rxc1# 0-1
+
+[Event "EXP-034 Paired Match (French_Advance_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_A"]
+[Result "*"]
+[FEN "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3"]
+[SetUp "1"]
+
+3... Bb4+ 4. c3 Bxc3+ 5. Ke2 Bxb2 6. Be3 Bxa1 7. h4 Qxh4 8. g3 Qxh1 9. f4 Qxg1 10. Bxg1 Bxd4 11. Qxd4 Nf6 12. exf6 O-O 13. Qxa7 Rxa7 14. Bxa7 gxf6 15. Bxb8 d4 16. Kf2 f5 17. Kf3 d3 18. Kf2 *
+
+[Event "EXP-034 Paired Match (French_Advance_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_A"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3"]
+[SetUp "1"]
+
+3... f5 4. Qh5+ Kd7 5. Qf7+ Ne7 6. Qxe7+ Kc6 7. Qxd8 Rg8 8. Qxf8 Nd7 9. Qxg8 Nb6 10. Qxc8 Nd7 11. Qxa8 Nb6 12. Qxa7 h6 13. Qxb6+ Kxb6 14. Bxh6 gxh6 15. Bb5 Kxb5 16. a4+ Kb4 17. h4 f4 18. Nf3 *
+
+[Event "EXP-034 Paired Match (QGD_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_A"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. f4 dxc4 5. Nb5 Qxd4 6. Nxa7 Qxd1+ 7. Kxd1 Rxa7 8. Be3 Rxa2 9. Rxa2 e5 10. Ra8 exf4 11. Ra7 fxe3 12. h4 Bg4 13. Ra8 Bxe2+ 14. Bxe2 h6 15. Bxc4 e2+ 16. Nxe2 Rg8 17. b3 Ne4 18. h5 Nc3+ *
+
+[Event "EXP-034 Paired Match (QGD_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_A"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. Qa4+ b5 5. Qxb5+ Nbd7 6. Nxd5 e5 7. Nxf6+ Qxf6 8. Qxe5+ Qe6 9. Qxe6+ fxe6 10. g3 Rg8 11. Nf3 Rh8 12. Ng5 h6 13. Nxe6 Rg8 14. Nxf8 Rh8 15. Nxd7 Rg8 16. Bxh6 Bxd7 17. Bxg7 Rxg7 18. O-O-O c5 *
+
+[Event "EXP-034 Paired Match (Ruy_Lopez_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_B"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3"]
+[SetUp "1"]
+
+3... Nf6 4. Bf1 Nxe4 5. Nxe5 Nxe5 6. d4 Nxf2 7. dxe5 Nxd1 8. h4 Qxh4+ 9. Rxh4 Bb4+ 10. Ke2 Nxb2 11. Be3 O-O 12. Bxa7 Rxa7 13. Rxb4 Rxa2 14. Rb5 Rxa1 15. Rxb2 Rxb1 16. Rb3 Rxb3 17. e6 fxe6 18. cxb3 *
+
+[Event "EXP-034 Paired Match (Ruy_Lopez_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_B"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3"]
+[SetUp "1"]
+
+3... d5 4. Bxc6+ Bd7 5. Bxd7+ Qxd7 6. Nxe5 dxe4 7. Nxd7 O-O-O 8. Nxf8 Rxf8 9. Qg4+ f5 10. Qxf5+ Rxf5 11. h4 Nf6 12. d4 exd3 13. cxd3 h6 14. Bxh6 gxh6 15. O-O c5 16. f4 c4 17. dxc4 Ng4 18. h5 *
+
+[Event "EXP-034 Paired Match (Sicilian_Open_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_B"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"]
+[SetUp "1"]
+
+5. Ne2 Qa5+ 6. c3 Qxc3+ 7. Bd2 Qxd2+ 8. Nxd2 Nxe4 9. f4 Nxd2 10. g3 Nxf1 11. f5 Bxf5 12. Rxf1 e5 13. h4 d5 14. b3 Bb4+ 15. Kf2 Bc5+ 16. Nd4 Bxd4+ 17. Kg2 Bxa1 18. Rxf5 O-O 19. Qxa1 d4 *
+
+[Event "EXP-034 Paired Match (Sicilian_Open_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_B"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"]
+[SetUp "1"]
+
+5. Bb5+ Nbd7 6. O-O Qa5 7. Bxd7+ Kd8 8. Bxc8 Rxc8 9. Nc6+ Kd7 10. Nxa5 Nxe4 11. Qxd6+ exd6 12. Nxb7 Nxf2 13. Rxf2 d5 14. Rxf7+ Be7 15. Rxe7+ Kxe7 16. Bg5+ Kf7 17. Nd6+ Ke6 18. Nxc8 Rf8 19. Nxa7 d4 *
+
+[Event "EXP-034 Paired Match (French_Advance_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_B"]
+[Result "*"]
+[FEN "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3"]
+[SetUp "1"]
+
+3... Bb4+ 4. c3 Bxc3+ 5. Ke2 Bxd4 6. h4 Qxh4 7. Be3 Qxh1 8. Nf3 Qxf1+ 9. Kxf1 Bxe3 10. fxe3 Nf6 11. g3 O-O 12. e4 dxe4 13. b3 exf3 14. exf6 gxf6 15. Qxf3 f5 16. b4 f4 17. Qxf4 f5 18. Qxc7 *
+
+[Event "EXP-034 Paired Match (French_Advance_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_B"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3"]
+[SetUp "1"]
+
+3... f5 4. Qh5+ Kd7 5. Bb5+ c6 6. Bxc6+ Kc7 7. Qxh7 Nf6 8. Qxg7+ Qe7 9. Qxe7+ Bxe7 10. exf6 bxc6 11. fxe7 f4 12. e8=Q Rxe8 13. Bxf4+ e5 14. Bxe5+ Kb6 15. h4 c5 16. dxc5+ Kxc5 17. b4+ Kxb4 18. c4 *
+
+[Event "EXP-034 Paired Match (QGD_Game1)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_J"]
+[Black "Arm_B"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. f4 dxc4 5. Nb5 Qxd4 6. Nxa7 Qxd1+ 7. Kxd1 Rxa7 8. Be3 Rxa2 9. Rxa2 e5 10. h4 exf4 11. Bxf4 Bg4 12. g3 Bxe2+ 13. Kd2 Bxf1 14. Bxc7 Bb4+ 15. Ke3 Ng4+ 16. Kf3 Bg2+ 17. Kxg2 Ne3+ 18. Kf2 O-O *
+
+[Event "EXP-034 Paired Match (QGD_Game2)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arm_B"]
+[Black "Arm_J"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. Qa4+ b5 5. Qxb5+ Nbd7 6. cxd5 exd5 7. Nxd5 c5 8. Nxf6+ Qxf6 9. dxc5 Bxc5 10. Qxd7+ Kf8 11. Qxc8+ Ke7 12. Qxa8 Rxa8 13. h4 h6 14. Bxh6 gxh6 15. O-O-O Qxf2 16. Rd7+ Kf6 17. Rxf7+ Ke5 18. Rxf2 Bd4 *

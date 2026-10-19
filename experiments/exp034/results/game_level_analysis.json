@@ -1,0 +1,268 @@
+{
+  "experiment_id": "EXP-MOSAIC-034",
+  "total_games": 20,
+  "regime_summaries": {
+    "1_stateless": {
+      "games_count": 4,
+      "total_plies": 96,
+      "total_blunders": 0,
+      "blunder_rate_per_game": 0.0,
+      "total_nodes": 1007,
+      "mean_nodes_per_game": 251.8
+    },
+    "2_logging_only": {
+      "games_count": 4,
+      "total_plies": 96,
+      "total_blunders": 0,
+      "blunder_rate_per_game": 0.0,
+      "total_nodes": 713,
+      "mean_nodes_per_game": 178.2
+    },
+    "3_adaptation": {
+      "games_count": 4,
+      "total_plies": 96,
+      "total_blunders": 0,
+      "blunder_rate_per_game": 0.0,
+      "total_nodes": 521,
+      "mean_nodes_per_game": 130.2
+    },
+    "4_compute_matched": {
+      "games_count": 4,
+      "total_plies": 96,
+      "total_blunders": 0,
+      "blunder_rate_per_game": 0.0,
+      "total_nodes": 868,
+      "mean_nodes_per_game": 217.0
+    },
+    "5_shuffled_control": {
+      "games_count": 4,
+      "total_plies": 96,
+      "total_blunders": 0,
+      "blunder_rate_per_game": 0.0,
+      "total_nodes": 944,
+      "mean_nodes_per_game": 236.0
+    }
+  },
+  "games": [
+    {
+      "regime": "1_stateless",
+      "game_index": 1,
+      "opening": "Ruy_Lopez",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 659,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_E\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\"]\n[SetUp \"1\"]\n\n3... Nf6 4. Bf1 Nxe4 5. Nxe5 Nxe5 6. d4 Nxf2 7. dxe5 Nxd1 8. h4 Qxh4+ 9. Rxh4 Nxb2 10. g3 Bb4+ 11. c3 Bxc3+ 12. Nxc3 Nd3+ 13. Kd1 Nxc1 14. Rxc1 d6 15. Nd5 *"
+    },
+    {
+      "regime": "1_stateless",
+      "game_index": 2,
+      "opening": "Sicilian_Open",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 121,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_E\"]\n[Result \"*\"]\n[FEN \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5\"]\n[SetUp \"1\"]\n\n5. Qh5 Bg4 6. Qxf7+ Kd7 7. Qxe7+ Kc8 8. Qxf8 Nxe4 9. Qxd8+ Kxd8 10. Nc6+ bxc6 11. Bg5+ Kd7 12. Bb5 d5 13. Bxc6+ Kd6 14. Bxa8 d4 15. Bxe4 Rg8 16. Bxh7 Rh8 *"
+    },
+    {
+      "regime": "1_stateless",
+      "game_index": 3,
+      "opening": "French_Advance",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 102,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_E\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3... Bb4+ 4. Ke2 Nf6 5. c4 dxc4 6. d5 exd5 7. h4 Bg4+ 8. f3 Bxf3+ 9. gxf3 O-O 10. b3 cxb3 11. f4 bxa2 12. Rxa2 d4 13. f5 d3+ 14. Kf2 Ne4+ 15. Kf3 *"
+    },
+    {
+      "regime": "1_stateless",
+      "game_index": 4,
+      "opening": "Caro_Kann",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 125,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_E\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3. exd5 cxd5 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. Qh5 Nf6 7. Qxf7+ Kd7 8. Qxf8 e5 9. Qxd8+ Kxd8 10. dxe5 d4 11. exf6 gxf6 12. c4 dxc3 13. Nxc3 Bg4 14. Nb5 cxb5 *"
+    },
+    {
+      "regime": "2_logging_only",
+      "game_index": 1,
+      "opening": "Ruy_Lopez",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 142,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_I\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. O-O Qxf2+ 5. Kh1 Qxf1+ 6. Ng1 Qxd1 7. Bxc6 Qxc1 8. Bb5 Qxb1 9. Rxb1 Nf6 10. c4 Nxe4 11. g3 Nxd2 12. h4 Nxb1 13. Nf3 f5 14. Nxe5 f4 15. Nxd7 *"
+    },
+    {
+      "regime": "2_logging_only",
+      "game_index": 2,
+      "opening": "Sicilian_Open",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 120,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_I\"]\n[Result \"*\"]\n[FEN \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5\"]\n[SetUp \"1\"]\n\n5. Qh5 Bg4 6. Qxg4 e5 7. Qxg7 Nxe4 8. Qxf8+ Kd7 9. Qxh8 Qxh8 10. Bb5+ Nc6 11. Bxc6+ bxc6 12. Nxc6 f5 13. Nxe5+ dxe5 14. O-O f4 15. Rd1+ Nd6 16. Rxd6+ Ke8 *"
+    },
+    {
+      "regime": "2_logging_only",
+      "game_index": 3,
+      "opening": "French_Advance",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 164,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_I\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3... Bb4+ 4. c3 Bxc3+ 5. Bd2 Bxd2+ 6. Kxd2 Qg5+ 7. Kd3 Qxg2 8. Qh5 Qxh1 9. f4 Qxg1 10. Qf3 Qxf1+ 11. Qxf1 Nf6 12. exf6 gxf6 13. h4 e5 14. fxe5 fxe5 15. dxe5 *"
+    },
+    {
+      "regime": "2_logging_only",
+      "game_index": 4,
+      "opening": "Caro_Kann",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 287,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_I\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3. exd5 cxd5 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. Qh5 Nf6 7. Qxf7+ Kd7 8. Qxf6 c5 9. Qxf8 cxd4 10. Qxd8+ Kxd8 11. h4 e5 12. Bg5+ Kc7 13. Bd8+ Rxd8 14. Nf3 e4 *"
+    },
+    {
+      "regime": "3_adaptation",
+      "game_index": 1,
+      "opening": "Ruy_Lopez",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 161,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_J\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. O-O Qxe4 5. c4 Qxf3 6. Qa4 Qxf2+ 7. Rxf2 Nf6 8. h4 d6 9. g3 d5 10. d4 dxc4 11. Rc2 exd4 12. Bg5 Bg4 13. Bc1 h6 14. Rxc4 O-O-O 15. b3 *"
+    },
+    {
+      "regime": "3_adaptation",
+      "game_index": 2,
+      "opening": "Sicilian_Open",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 128,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_J\"]\n[Result \"*\"]\n[FEN \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5\"]\n[SetUp \"1\"]\n\n5. Bb5+ Bd7 6. Bxd7+ Nbxd7 7. O-O Rg8 8. Qh5 Rh8 9. Qxh7 Qa5 10. Qxh8 O-O-O 11. Qxf8 Nxf8 12. e5 d5 13. exf6 gxf6 14. c4 f5 15. cxd5 Rxd5 16. Nxf5 e5 *"
+    },
+    {
+      "regime": "3_adaptation",
+      "game_index": 3,
+      "opening": "French_Advance",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 120,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_J\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. Nf3 Qxh2 5. Ng5 Qxh1 6. Nxe6 Qxf1+ 7. Kd2 Qxd1+ 8. Kxd1 fxe6 9. Be3 Nf6 10. c4 dxc4 11. g3 h6 12. Bxh6 Rxh6 13. d5 exd5 14. f4 Rh1+ 15. Ke2 *"
+    },
+    {
+      "regime": "3_adaptation",
+      "game_index": 4,
+      "opening": "Caro_Kann",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 112,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_J\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3. exd5 Nf6 4. dxc6 Nxc6 5. Qh5 Bg4 6. Qxf7+ Kd7 7. Qxe7+ Kc8 8. Qxd8+ Kxd8 9. Bb5 Nxd4 10. Bc6 h6 11. Bxh6 g6 12. Bxf8 bxc6 13. c4 Rg8 14. Be7+ Kc7 *"
+    },
+    {
+      "regime": "4_compute_matched",
+      "game_index": 1,
+      "opening": "Ruy_Lopez",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 191,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_C\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. Nxe5 Nxe5 5. O-O Qxf2+ 6. Kh1 Qxd2 7. Qh5 Qxc1 8. h4 Qxf1+ 9. Bxf1 d5 10. exd5 Nf6 11. c4 Nxh5 12. g3 Nxg3+ 13. Kg1 Nxf1 14. Kf2 Nxc4 15. b3 *"
+    },
+    {
+      "regime": "4_compute_matched",
+      "game_index": 2,
+      "opening": "Sicilian_Open",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 197,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_C\"]\n[Result \"*\"]\n[FEN \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5\"]\n[SetUp \"1\"]\n\n5. Bb5+ Nc6 6. Bxc6+ bxc6 7. Nxc6 Nxe4 8. Nxd8 Nxf2 9. Nxf7 Nxd1 10. Nxh8 Nxb2 11. Bxb2 e5 12. Bxe5 dxe5 13. O-O Bg4 14. h4 O-O-O 15. Rxf8 Rxf8 16. h5 Bxh5 *"
+    },
+    {
+      "regime": "4_compute_matched",
+      "game_index": 3,
+      "opening": "French_Advance",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 179,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_C\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. c4 Qxf2+ 5. Kxf2 dxc4 6. Be3 Nf6 7. h4 Ne4+ 8. Ke2 f5 9. g3 Nxg3+ 10. Kd2 Nxh1 11. Ne2 Bb4+ 12. Kc2 O-O 13. Qc1 Re8 14. a3 Bxa3 15. Bg5 *"
+    },
+    {
+      "regime": "4_compute_matched",
+      "game_index": 4,
+      "opening": "Caro_Kann",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 301,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_C\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3. exd5 cxd5 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. Qh5 Nf6 7. Qxf7+ Kd7 8. Qxf8 e5 9. Qxd8+ Rxd8 10. dxe5 d4 11. exf6 gxf6 12. h4 Kd6 13. Bf4+ Kc5 14. Bd6+ Rxd6 *"
+    },
+    {
+      "regime": "5_shuffled_control",
+      "game_index": 1,
+      "opening": "Ruy_Lopez",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 221,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_J\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. O-O Qxe4 5. Nxe5 Qxc2 6. Nxf7 Qxd1 7. Rxd1 Nf6 8. h4 d6 9. Bf1 d5 10. d4 Nxd4 11. g3 Nf3+ 12. Kh1 Nxh4 13. f4 d4 14. Rxd4 Bg4 15. f5 *"
+    },
+    {
+      "regime": "5_shuffled_control",
+      "game_index": 2,
+      "opening": "Sicilian_Open",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 270,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_J\"]\n[Result \"*\"]\n[FEN \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5\"]\n[SetUp \"1\"]\n\n5. Bb5+ Nc6 6. Bxc6+ bxc6 7. Nxc6 Nxe4 8. Nxd8 Nxf2 9. Qxd6 exd6 10. Nxf7 d5 11. Nxh8 Nxh1 12. h4 d4 13. Be3 Bg4 14. Bxd4 h6 15. Bxa7 g6 16. Nxg6 Rxa7 *"
+    },
+    {
+      "regime": "5_shuffled_control",
+      "game_index": 3,
+      "opening": "French_Advance",
+      "engine_color": "white",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 155,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_J\"]\n[Black \"Arm_A\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3... Qh4 4. Nf3 Qxd4 5. c4 Qxe5+ 6. Be2 Qxb2 7. O-O Qxa1 8. c5 Qxb1 9. Re1 Qxc1 10. Nd2 Qxd1 11. Bxd1 Bxc5 12. Bh5 Bxf2+ 13. Kxf2 Nf6 14. Rc1 Nxh5 15. h4 *"
+    },
+    {
+      "regime": "5_shuffled_control",
+      "game_index": 4,
+      "opening": "Caro_Kann",
+      "engine_color": "black",
+      "plies": 24,
+      "result": "*",
+      "engine_blunders": 0,
+      "total_nodes": 298,
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"Arm_A\"]\n[Black \"Arm_J\"]\n[Result \"*\"]\n[FEN \"rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3\"]\n[SetUp \"1\"]\n\n3. exd5 cxd5 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. Qh5 e5 7. Qxf7+ Kxf7 8. dxe5 c5 9. e6+ Ke7 10. Bg5+ Nf6 11. Bxf6+ Ke8 12. Bxd8 Rg8 13. f4 Rh8 14. f5 Rg8 *"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "experiment_id": "EXP-MOSAIC-034",
+  "generated_at": "2026-10-19T21:32:30Z",
+  "checkpoint_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "total_artifacts": 32,
+  "artifacts": {
+    "experiments/exp034\\EXP034_EXPERIMENT_SPEC.md": {
+      "sha256": "b95dc79a630820940c34da7294ea2fc26575bdcc9a570a0ad8e2295e43e7ef45",
+      "size_bytes": 10078
+    },
+    "experiments/exp034\\__pycache__\\crai_safety_first_engine.cpython-313.pyc": {
+      "sha256": "9688f16ed2d52867816c739de14b93e4fbb95cd77d3443475d05ab1fd6cf831e",
+      "size_bytes": 31796
+    },
+    "experiments/exp034\\__pycache__\\evaluation_harness_exp034.cpython-313.pyc": {
+      "sha256": "1aa82350a6e05f5ee33488cd61ee8b072c73f660aa1dfe3321ec5796de2404b7",
+      "size_bytes": 12177
+    },
+    "experiments/exp034\\ablation_runner_exp034.py": {
+      "sha256": "01eb4431f9e3506ec42e5f987a159ef89c18584a10140e1bc3fb3d41496c648a",
+      "size_bytes": 4001
+    },
+    "experiments/exp034\\adversarial_stress_runner.py": {
+      "sha256": "9d0fcab3f665b45498185f5a2713365cc479dc37a1db6ebea377449b685a7e1a",
+      "size_bytes": 14992
+    },
+    "experiments/exp034\\arm_definitions_and_hashes.json": {
+      "sha256": "b0519debd1da355f905071073f836d446dfb596f1a0d897173f1112184998bed",
+      "size_bytes": 6382
+    },
+    "experiments/exp034\\baseline_integrity_audit.md": {
+      "sha256": "640e6ad494213f22676d4c48beda21cc75c838786b452084cfeb37442253d685",
+      "size_bytes": 3057
+    },
+    "experiments/exp034\\crai_safety_first_engine.py": {
+      "sha256": "cbde07fb1e3028898cb58778ebe1420f9cdb59f44facc882bf1043a66ad74fdc",
+      "size_bytes": 28357
+    },
+    "experiments/exp034\\dataset_manifest_and_leakage_audit.md": {
+      "sha256": "96dd31ae848a701d165fb435cb56708d8bfd9b0d132fad2aa12e2b5b9e3fb4e7",
+      "size_bytes": 3419
+    },
+    "experiments/exp034\\evaluation_harness_exp034.py": {
+      "sha256": "430669d331b5f7907ecab401764e694236db1853189241a60add29394b42bf5b",
+      "size_bytes": 8617
+    },
+    "experiments/exp034\\evaluator_validation_report.md": {
+      "sha256": "11c17e57f0ba6897a0da178e6912775895b26d4ab2ef967d8260485f03d79b5f",
+      "size_bytes": 3080
+    },
+    "experiments/exp034\\exp033_reproducibility_report.md": {
+      "sha256": "f91c4d461b3a2444dfbdda21f05590690331d63ffbd0b4cfaf3333675a7838ef",
+      "size_bytes": 4560
+    },
+    "experiments/exp034\\match_play_runner.py": {
+      "sha256": "6559b8d5d75c130ae9e0759b8a44a484044d078893fa300ea4bd5606adedf3f6",
+      "size_bytes": 8528
+    },
+    "experiments/exp034\\mathematical_and_implementation_spec.md": {
+      "sha256": "05f5a677a82e0b622d34736d52f8f2fcbf7df3f7105ccb0503509e16695f0b72",
+      "size_bytes": 6361
+    },
+    "experiments/exp034\\results\\ablation_results.csv": {
+      "sha256": "d3f66fd14fb4525c01dad473f9612f1db1d4ca811a3b2b8194b370fefd647404",
+      "size_bytes": 1488
+    },
+    "experiments/exp034\\results\\adversarial_failure_catalogue.json": {
+      "sha256": "dd13daa580127ebf0e2e8cc5313563d2007a7ce32611ecf19bd2cc21a5f3ae52",
+      "size_bytes": 12147
+    },
+    "experiments/exp034\\results\\adversarial_failure_report.md": {
+      "sha256": "9e9d72ccab51dedcf16ea5dfc14d4b67d3504d031df1023a0aa484de99b3d28a",
+      "size_bytes": 4326
+    },
+    "experiments/exp034\\results\\game_level_analysis.json": {
+      "sha256": "7cabab04f075c9f62672e0f143805f7219fefac2f33c53ba6ebabad88939c31a",
+      "size_bytes": 13550
+    },
+    "experiments/exp034\\results\\game_level_pgns.pgn": {
+      "sha256": "17d11261d1f20590b31a2e4560e18f6e103fce3d9718cbd06138b1dad58002e8",
+      "size_bytes": 6998
+    },
+    "experiments/exp034\\results\\match_play_pgns.pgn": {
+      "sha256": "3ff242f913ca3f59062b06a206542319010e03447bd24ffb4750d3c62732d162",
+      "size_bytes": 6811
+    },
+    "experiments/exp034\\results\\match_play_report.md": {
+      "sha256": "66371feeb83a26ab3e534a8d38779e49b72330410a011fd43810fd4e85ce29a1",
+      "size_bytes": 1150
+    },
+    "experiments/exp034\\results\\match_play_results.json": {
+      "sha256": "c2b3857a1e3e2e053e86f43b11076c1adcacb0077f5a76ce83d2a6af97d46e4f",
+      "size_bytes": 11294
+    },
+    "experiments/exp034\\results\\position_level_results.jsonl": {
+      "sha256": "aeef7f198fcc5df7bffdd4f8bc81b331096f841201e8e278c4406f7095f42add",
+      "size_bytes": 454764
+    },
+    "experiments/exp034\\results\\runtime_and_resource_report.md": {
+      "sha256": "e802ff4c9e59334b5b4998c5bebf0a72e6f41f50bc279a8e01b4c3e782aff72c",
+      "size_bytes": 1363
+    },
+    "experiments/exp034\\results\\runtime_and_resources.json": {
+      "sha256": "ee32339a4f8b26b378e5eb9ef3c09bd99de01bf5ee8dec1f269bac8a4207e996",
+      "size_bytes": 1503
+    },
+    "experiments/exp034\\results\\statistical_report.json": {
+      "sha256": "5f892e5c29a253f54d68f699baa98d9c61b6428cd6264b2f3180e59f7c783bb8",
+      "size_bytes": 5093
+    },
+    "experiments/exp034\\runtime_profiler_exp034.py": {
+      "sha256": "3b1f6e6857e78ccd7ff2a598a4adf3494fa897c967348bf67f8358193e0f1d86",
+      "size_bytes": 9156
+    },
+    "experiments/exp034\\scripts\\smoke_test.py": {
+      "sha256": "29350149dd90105e4232b5d58978e4c5eab986347913cf24bb9878883a44623a",
+      "size_bytes": 679
+    },
+    "experiments/exp034\\sequential_attribution_runner.py": {
+      "sha256": "4ac42638ba65aaf084cd7f494ec6b957c9f48585b4ef57712574a287e7c0c109",
+      "size_bytes": 10964
+    },
+    "experiments/exp034\\statistical_analysis_exp034.py": {
+      "sha256": "91c29fc3ffe5bacb65fa9c1cd6479858b7f27a1d5a057646b1b842c89877f556",
+      "size_bytes": 9336
+    },
+    "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt": {
+      "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+      "size_bytes": 7788901
+    },
+    "tests/prime/test_exp034_safety_first.py": {
+      "sha256": "8850a92c218a7dc3bdd1c8b6e59dbe39a6495b495b7eae803b090a280664a580",
+      "size_bytes": 4505
+    }
+  }
+}

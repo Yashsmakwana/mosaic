@@ -1,0 +1,11 @@
+arm_id,description,total_positions,sound_moves,sound_rate_pct,strict_sound_moves,strict_sound_rate_pct,best_moves,best_move_pct,mate_blunders,severe_blunders,mate_in_1_executed,mate_in_1_total,median_cpl,mean_cpl,total_nodes,mean_nodes_per_move,median_latency_ms,p95_latency_ms,total_wallclock_s,execution_time_s
+Arm_A,Verified Prime v1.1 Baseline,80,40,50.0,25,31.25,25,31.25,2,2,10,10,37.5,53.44,2427,30.3,288.69,303.69,18.25,18.39
+Arm_B,Simple Classical Baseline,80,43,53.75,26,32.5,26,32.5,2,2,10,10,25.0,52.19,1857,23.2,290.95,305.24,19.34,19.57
+Arm_C,Safety Gate Only,80,32,40.0,21,26.25,21,26.25,0,0,10,10,50.0,33.44,1357,17.0,232.75,302.46,15.47,15.73
+Arm_D,Quality-Diversity Only,80,41,51.25,26,32.5,26,32.5,2,2,10,10,25.0,52.81,2013,25.2,290.91,311.11,19.19,19.4
+Arm_E,Constrained Quality-Diversity,80,33,41.25,20,25.0,20,25.0,0,0,10,10,50.0,33.44,1345,16.8,216.8,303.99,15.45,15.64
+Arm_F,Arm E + Adaptive VoC,80,31,38.75,20,25.0,20,25.0,0,0,10,10,50.0,34.06,1339,16.7,239.44,305.24,15.69,15.87
+Arm_G,Arm E + Selective Search,80,29,36.25,20,25.0,20,25.0,0,0,10,10,50.0,34.69,1364,17.1,247.05,305.9,16.26,16.45
+Arm_H,Arm E + VoC + Selective Search,80,29,36.25,19,23.75,19,23.75,0,0,10,10,50.0,35.0,1418,17.7,219.31,307.61,15.38,15.6
+Arm_I,Arm E + Sequential Attribution,80,31,38.75,20,25.0,20,25.0,0,0,10,10,50.0,34.06,1411,17.6,203.74,309.78,15.23,15.42
+Arm_J,Full Proposed Candidate,80,34,42.5,22,27.5,22,27.5,0,0,10,10,50.0,32.5,1420,17.8,228.78,301.61,15.85,16.05
