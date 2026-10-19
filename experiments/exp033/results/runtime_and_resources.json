@@ -1,0 +1,20 @@
+{
+  "platform": "Windows 11 Enterprise (AMD64), Intel Core i7-1255U",
+  "python_version": "3.13.5",
+  "total_queries": 20,
+  "target_budgets_tested_ms": [
+    200.0,
+    500.0,
+    1000.0,
+    2000.0
+  ],
+  "mean_latency_ms": 95.88,
+  "median_latency_ms": 32.91,
+  "p95_latency_ms": 494.47,
+  "p99_latency_ms": 494.47,
+  "max_latency_ms": 494.47,
+  "deadline_overruns_gt_50ms": 0,
+  "overrun_rate_pct": 0.0,
+  "max_overrun_ms": 12.13,
+  "peak_rss_mb": 150.0
+}

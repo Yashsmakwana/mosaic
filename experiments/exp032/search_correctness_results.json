@@ -1,6 +1,6 @@
 {
   "overall_status": "PASS",
-  "timestamp": "2026-10-19T12:32:34Z",
+  "timestamp": "2026-10-19T13:29:53Z",
   "tests_evaluated": 4,
   "tests_passed": 4,
   "suite_results": [
@@ -37,8 +37,8 @@
         "checkmate_expected": -100000.0,
         "stalemate_score": 0.0,
         "stalemate_expected": 0.0,
-        "white_up_queen_score": 934.4,
-        "black_down_queen_score": -974.9,
+        "white_up_queen_score": 948.1,
+        "black_down_queen_score": -961.6,
         "perspective_consistent": true
       }
     },

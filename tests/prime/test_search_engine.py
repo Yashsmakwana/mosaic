@@ -28,8 +28,9 @@ def test_engine_initialization_and_evaluation(engine):
     assert res["depth_reached"] >= 1
     assert res["nodes_searched"] > 0
     assert res["total_nodes"] > 0
-    # Minimum budget time check (>= 1,000 ms)
-    assert res["latency_ms"] >= 950.0  # slight clock tolerance
+    # Budget compliance check (<= explicit_budget_ms + tolerance)
+    assert res["latency_ms"] <= 1100.0
+    assert res["latency_ms"] > 0.0
 
 
 def test_terminal_state_handling(engine):

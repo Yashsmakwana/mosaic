@@ -1,0 +1,24 @@
+{
+  "risk_calibration": {
+    "mu_calib": 100.0,
+    "sigma_calib": 15.0,
+    "brier_score": 0.0,
+    "sample_count": 10
+  },
+  "map_elites": {
+    "gamma_novelty_default": 15.0,
+    "gamma_risk_default": 80.0,
+    "grid_dimensions": [
+      4,
+      4
+    ],
+    "soundness_threshold_cp": 35.0
+  },
+  "feedback_loop": {
+    "tau_risk_init": 0.35,
+    "tau_risk_min": 0.15,
+    "tau_risk_tighten_factor": 0.85,
+    "k_priors_init": 8,
+    "k_priors_max": 20
+  }
+}

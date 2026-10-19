@@ -1,0 +1,98 @@
+{
+  "experiments/exp033/ablation_runner.py": {
+    "sha256": "ed8a220197ee15a71826c6b5d104a98f9c2323e5beeef06f46745b0285771dc1",
+    "size_bytes": 5529
+  },
+  "experiments/exp033/architecture_and_dataflow.md": {
+    "sha256": "9eafabbca88a3a115a2faeaf5acd6a990d98eec49b1a8871c9f10e171e514f17",
+    "size_bytes": 5352
+  },
+  "experiments/exp033/baseline_integrity_audit.md": {
+    "sha256": "1058817b4d6a68e41341290871d643142fa4a14bc3268684cd5dd413ed358c98",
+    "size_bytes": 7159
+  },
+  "experiments/exp033/CRAI_algorithm_specification.md": {
+    "sha256": "05464f9dd500eecd7fc384e3d1b7fdeb29b38793754a87e3cedabc3bdb271e44",
+    "size_bytes": 8126
+  },
+  "experiments/exp033/evaluation_harness.py": {
+    "sha256": "c07678cacd6ff6884d93ca801b261663584a9313ffae1f6c5f5753ef8a47ae71",
+    "size_bytes": 9059
+  },
+  "experiments/exp033/EXP033_EXPERIMENT_SPEC.md": {
+    "sha256": "3ada16719c5ce6596483bc6b9dc82078590719c3beeaa1a518085bb39cd12b21",
+    "size_bytes": 8843
+  },
+  "experiments/exp033/human_evaluation_protocol.md": {
+    "sha256": "6ab532345269c5b0e850b63509246e95e4334fbb8826a71d2191d7d89802d649",
+    "size_bytes": 4318
+  },
+  "experiments/exp033/inference_integration.py": {
+    "sha256": "61c9c8e9ac4301fc8ef0d3fdb71ea6e838694dcde41744e8b165e4727ea882b9",
+    "size_bytes": 18688
+  },
+  "experiments/exp033/mathematical_formulation.md": {
+    "sha256": "f0d3cb44557bac4c64a2d88f88ad956c4d27c50218442cc3ac55d00fd6c344a6",
+    "size_bytes": 10897
+  },
+  "experiments/exp033/prior_art_and_novelty_review.md": {
+    "sha256": "2e378267a8d859ee6008a9e36619e6cf74b873b3eaf746b0947f7b1dce1c2d7a",
+    "size_bytes": 9519
+  },
+  "experiments/exp033/reproduction_instructions.md": {
+    "sha256": "241be68a269d6a932ffc9caef8ef8d7459ecdbae028e8705ac6acc988cb6b22e",
+    "size_bytes": 2112
+  },
+  "experiments/exp033/results/ablation_results.csv": {
+    "sha256": "441163d69a277e1cb0fb9ae7e95e6dda0fe05c56f7b0e0dd3ef45945ecde2db6",
+    "size_bytes": 1646
+  },
+  "experiments/exp033/results/failure_attribution_results.jsonl": {
+    "sha256": "e6d08a7cab7d4163d12779c8287e4151733229a649d030c14d7c0e3a256ad401",
+    "size_bytes": 862
+  },
+  "experiments/exp033/results/position_level_results.jsonl": {
+    "sha256": "71fb1f612ac464d011055c6de4037bd3d692b5c9f7d40f3d9109bf40388450a0",
+    "size_bytes": 413130
+  },
+  "experiments/exp033/results/risk_calibration_weights.json": {
+    "sha256": "31c0a8ebe7ddebccad266406830088ad94b6159744d1fd777c70ca1b6a72b7e6",
+    "size_bytes": 486
+  },
+  "experiments/exp033/results/runtime_and_resources.json": {
+    "sha256": "e21acb3b4f0f42796ed7a61fdf87596476116d99f511a33db127067c13814a32",
+    "size_bytes": 478
+  },
+  "experiments/exp033/results/statistical_hypothesis_report.json": {
+    "sha256": "e4292baccd5d9437fa65e4b7f19e9286f4686900ea79888a590265ef28e8fc95",
+    "size_bytes": 2225
+  },
+  "experiments/exp033/runtime_and_resource_report.md": {
+    "sha256": "879fabbca2a3bf1eb6561d975da298c2a49f1c06ba4b624642059094472b4de5",
+    "size_bytes": 4103
+  },
+  "experiments/exp033/scripts/generate_manifest.py": {
+    "sha256": "b352468a1aeb33b32a6ade5ac0107cf87c1d1cec87d3b7b65fae170954a93cee",
+    "size_bytes": 1085
+  },
+  "experiments/exp033/scripts/measure_runtime.py": {
+    "sha256": "b62a7e70fb6fc39cd2785e281c0008988f123623f525a4bbcc454e6921c3ca23",
+    "size_bytes": 4237
+  },
+  "experiments/exp033/scripts/test_arms_smoke.py": {
+    "sha256": "0c8111c56bd350d88bf59abb680e5f629cb9eaef61242ca0e18d0dd275742efb",
+    "size_bytes": 497
+  },
+  "experiments/exp033/statistical_analysis.py": {
+    "sha256": "acffdfc294a8f312d65975cab79781a98b6d1ef296d3d0e01723a9d83e41d630",
+    "size_bytes": 8028
+  },
+  "experiments/exp033/training_pipeline.py": {
+    "sha256": "96bcf6cd9101596432b7005e4c75cedda55b1cd116b20516eff20274b506872b",
+    "size_bytes": 4824
+  },
+  "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt": {
+    "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "size_bytes": 7788901
+  }
+}

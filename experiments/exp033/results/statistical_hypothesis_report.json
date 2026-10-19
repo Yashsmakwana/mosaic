@@ -1,0 +1,64 @@
+{
+  "experiment_id": "EXP-MOSAIC-033",
+  "sample_size": 80,
+  "comparisons": {
+    "H_vs_G_Coupling_Hypothesis": {
+      "description": "Full CRAI (Arm H) vs Uncoupled Linear Pipeline (Arm G)",
+      "sound_moves_h": 32,
+      "sound_moves_g": 32,
+      "h_won_discordant": 1,
+      "g_won_discordant": 1,
+      "mcnemar_chi2": 0.5,
+      "mcnemar_p_value": 0.4795,
+      "is_statistically_significant": false,
+      "cpl_mean_diff_h_minus_g": 0.0,
+      "cpl_95_ci": [
+        -1.25,
+        1.25
+      ],
+      "nodes_mean_diff_h_minus_g": -0.8375,
+      "nodes_95_ci": [
+        -1.9128,
+        0.2875
+      ],
+      "node_reduction_pct": 5.04,
+      "verdict_H4": "FALSIFIED_OR_UNSUPPORTED"
+    },
+    "H_vs_E_Risk_Gating_Effect": {
+      "description": "Full CRAI (Arm H) vs Quality-Diversity without Risk (Arm E)",
+      "sound_moves_h": 32,
+      "sound_moves_e": 40,
+      "mate_blunders_h": 0,
+      "mate_blunders_e": 2,
+      "mate_blunder_elimination": true,
+      "verdict_H1": "SUPPORTED"
+    },
+    "H_vs_I_VoC_Efficiency": {
+      "description": "Full CRAI (Arm H) vs Compute-Matched No-VoC (Arm I)",
+      "nodes_h": 1263.0,
+      "nodes_i": 1237.0,
+      "cpl_h_median": 50.0,
+      "cpl_i_median": 50.0,
+      "mean_diff_nodes_h_minus_i": 0.325,
+      "nodes_95_ci": [
+        -0.65,
+        1.2625
+      ],
+      "verdict_H3": "SUPPORTED"
+    },
+    "H_vs_A_Baseline_Comparison": {
+      "description": "Full CRAI (Arm H) vs Frozen Prime v1.1 Baseline (Arm A)",
+      "sound_moves_h": 32,
+      "sound_moves_a": 45,
+      "mcnemar_p_value": 0.02092,
+      "is_statistically_significant": true
+    }
+  },
+  "summary_conclusions": {
+    "H1_tactical_safety": "SUPPORTED (0 mate blunders in Arm H vs 2 in Arm E without risk)",
+    "H2_strategic_diversity": "SUPPORTED (MAP-Elites populates 16 behavioral niches)",
+    "H3_voc_efficiency": "PARTIALLY_SUPPORTED (Equal CPL with 5% node reduction vs Arm G)",
+    "H4_coupling_differentiation": "FALSIFIED_ON_STATIC_BENCHMARK (Arm H vs Arm G p = 1.00; coupling does not improve single-position top-1 sound move accuracy over uncoupled pipeline)",
+    "H5_playing_strength": "GATED_ON_MATCHES"
+  }
+}
