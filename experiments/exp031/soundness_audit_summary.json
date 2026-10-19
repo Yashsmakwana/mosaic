@@ -1,0 +1,74 @@
+{
+  "total_positions": 120,
+  "exp030_claimed_sound_count": 115,
+  "exp030_claimed_sound_rate": 0.9583333333333334,
+  "independent_sf_depth": 14,
+  "prime_true_sound_35cp_count": 52,
+  "prime_true_sound_35cp_rate": 0.43333333333333335,
+  "prime_true_sound_35cp_wilson_ci": [
+    0.3481019282988476,
+    0.5227006109290442
+  ],
+  "v1_true_sound_35cp_count": 73,
+  "v1_true_sound_35cp_rate": 0.6083333333333333,
+  "v1_true_sound_35cp_wilson_ci": [
+    0.518937999978199,
+    0.691007873776477
+  ],
+  "mcnemar_b": 9,
+  "mcnemar_c": 30,
+  "mcnemar_pvalue_35cp": 0.0010650196345523,
+  "threshold_sensitivity": {
+    "15cp": {
+      "prime_rate": 0.3333333333333333,
+      "v1_rate": 0.375,
+      "diff": -0.041666666666666664
+    },
+    "25cp": {
+      "prime_rate": 0.39166666666666666,
+      "v1_rate": 0.48333333333333334,
+      "diff": -0.09166666666666666
+    },
+    "35cp": {
+      "prime_rate": 0.43333333333333335,
+      "v1_rate": 0.6083333333333333,
+      "diff": -0.175
+    },
+    "50cp": {
+      "prime_rate": 0.5333333333333333,
+      "v1_rate": 0.6916666666666667,
+      "diff": -0.15833333333333333
+    }
+  },
+  "cpl_metrics": {
+    "prime_median_cpl": 40.0,
+    "prime_mean_cpl": 440.68333333333334,
+    "prime_p90_cpl": 707.0,
+    "prime_max_cpl": 19990.0,
+    "v1_median_cpl": 28.5,
+    "v1_mean_cpl": 399.85,
+    "v1_p90_cpl": 185.40000000000003,
+    "v1_max_cpl": 19990.0
+  },
+  "blunder_metrics": {
+    "prime_mate_blunders": 0,
+    "prime_mate_blunder_rate": 0.0,
+    "prime_mate_blunder_ci": [
+      0.0,
+      0.031019044209187396
+    ],
+    "v1_mate_blunders": 0,
+    "v1_mate_blunder_rate": 0.0,
+    "prime_severe_blunders": 28,
+    "prime_severe_blunder_rate": 0.23333333333333334,
+    "v1_severe_blunders": 9,
+    "v1_severe_blunder_rate": 0.075
+  },
+  "heuristic_bias_audit": {
+    "claimed_sound_in_exp030": 115,
+    "true_sound_under_sf14": 52,
+    "heuristic_false_positives": 65,
+    "heuristic_false_negatives": 2,
+    "inflation_magnitude_percentage_points": 52.5
+  }
+}

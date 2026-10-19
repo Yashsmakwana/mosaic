@@ -1,0 +1,21 @@
+{
+  "dataset_name": "MOSAIC Experiment 018 Tactical Distillation Dataset",
+  "created_at": "2026-10-09 21:23:03",
+  "total_positions": 2202,
+  "train_positions": 1752,
+  "val_positions": 450,
+  "categories": {
+    "sacrifice": 500,
+    "deflection_pin_fork": 400,
+    "forcing": 400,
+    "quiet": 401,
+    "multi_motif": 501
+  },
+  "group_disjoint_key": "puzzle_id",
+  "forbidden_fens_excluded": 712,
+  "anti_leakage_guarantees": {
+    "exp017_independent_overlap": 0,
+    "exp012_benchmark_overlap": 0,
+    "exp009a_calibration_overlap": 0
+  }
+}

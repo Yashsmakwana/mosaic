@@ -1,0 +1,11 @@
+variant_id,variant_name,sound_moves,total_positions,sound_rate_pct,median_cpl,mean_cpl,mate_blunders,mean_latency_ms,mean_nodes
+A,Frozen v1.0.0 Baseline,6,20,30.0,183.5,752.2,2,35.0,1.0
+B,Prime Search Only (Depth 2),8,20,40.0,101.0,778.1,2,367.3,47.8
+C,Search + Quiescence,14,20,70.0,5.0,575.5,2,631.9,101.0
+D,Search + Transposition Table,13,20,65.0,10.5,570.3,2,457.1,168.6
+E,Search + Candidate Expansion,13,20,65.0,17.5,573.0,2,268.2,159.7
+F,Search + History Awareness,13,20,65.0,13.0,569.9,2,261.4,206.9
+G,Search + Creative Selection,15,20,75.0,16.0,577.0,2,256.2,185.8
+H,Full Prime v1.0.0,9,20,45.0,42.5,302.3,1,1009.6,94.3
+I,Diagnostic: Material+Mobility Only,14,20,70.0,14.5,575.9,2,294.5,252.7
+J,Full Legal Move Search,11,20,55.0,4.5,83.7,1,246.2,250.8

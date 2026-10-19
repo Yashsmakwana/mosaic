@@ -1,0 +1,43 @@
+{
+  "experiment_id": "EXP-024-DEEP-TACTICAL-VALUE-DISTILLATION",
+  "phase_1_audit_timestamp": "2026-10-10T17:51:30+05:30",
+  "audit_decision": "CONDITIONAL",
+  "decision_rationale": "1. Candidate coverage reconciliation resolved: 72.67% (pre-annotated string match) vs 73.67% (dynamic engine CPL <= 25 cp) is fully explained by 3 borderline positions. 2. Baseline value model (moe_tactical_value_only.pt) has verified 0 FEN leakage into independent_benchmark_positions.jsonl. 3. HOWEVER, independent_benchmark was repeatedly evaluated during Experiments 017-023 for search hyperparameter tuning (beam width, branch k, quiescence, candidate expansion), representing calibration exposure. Furthermore, 8 FENs overlap with historical_benchmark. Therefore, confirmatory claims on the existing independent_benchmark must be conditioned, and a newly partitioned, strictly unexposed benchmark must be created for Phase 7 confirmatory testing.",
+  "candidate_coverage_reconciliation": {
+    "total_positions": 300,
+    "reconciled_cpl_le_25cp_coverage": 221,
+    "reconciled_cpl_le_25cp_pct": 73.67,
+    "pre_annotated_string_match_coverage": 218,
+    "pre_annotated_string_match_pct": 72.67,
+    "exact_best_move_uci_coverage": 209,
+    "exact_best_move_uci_pct": 69.67,
+    "exact_best_move_cpl_0_coverage": 212,
+    "exact_best_move_cpl_0_pct": 70.67,
+    "positions_with_zero_sound_candidates": 79,
+    "pct_zero_sound_candidates": 26.33,
+    "discrepant_position_ids": [
+      "comp017_271_cf017_06_anastasia_counter",
+      "comp017_282_cf017_12_trapped_piece_base",
+      "comp017_285_cf017_13_clearance_counter"
+    ]
+  },
+  "data_lineage_findings": {
+    "tactical_train_vs_independent_benchmark_fens": 0,
+    "tactical_train_vs_historical_benchmark_fens": 0,
+    "tactical_train_vs_tactical_val_fens": 0,
+    "historical_benchmark_vs_independent_benchmark_fens": 8,
+    "exposure_type_independent_benchmark": "Hyperparameter and search controller selection exposure (Exp 017-023)",
+    "model_training_leakage_status": "ZERO_DIRECT_TRAINING_LEAKAGE"
+  },
+  "reference_reliability_summary": {
+    "num_positions": 100,
+    "top1_agreement_d12_vs_d20_pct": 96.0,
+    "ci_95_agreement_d12_vs_d20": "[90.1%, 98.9%]",
+    "soundness_flip_rate_25cp_pct": 1.0,
+    "ci_95_soundness_flip": "[0.2%, 5.4%]",
+    "catastrophic_blunders_false_positive_rate": 0.0,
+    "threshold_boundary_stratum_n": 4,
+    "threshold_boundary_ci_95": "[15.0%, 85.0%]",
+    "threshold_boundary_warning": "Subgroup N=4 is too small for statistical generalization."
+  }
+}

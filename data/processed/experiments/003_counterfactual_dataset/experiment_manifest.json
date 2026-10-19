@@ -1,0 +1,50 @@
+{
+  "experiment_id": "003_counterfactual_dataset",
+  "timestamp_utc": "2026-10-04T09:17:13.776950+00:00",
+  "source_archive": "D:\\Projects\\mosaic\\Assets\\lichess_db_standard_rated_2013-01.pgn.zst",
+  "target_positions": 1000,
+  "positions_sampled": 1000,
+  "candidates_evaluated": 5184,
+  "transitions_recorded": 7326,
+  "response_branches_recorded": 2467,
+  "search_parameters": {
+    "root_depth": 10,
+    "root_multipv": 5,
+    "response_depth": 8,
+    "response_k": 3,
+    "max_candidates_per_pos": 3
+  },
+  "elapsed_seconds": 301.82,
+  "phase_timings": {
+    "sampling_seconds": 0.6,
+    "tree_expansion_seconds": 296.98
+  },
+  "validation_passed": true,
+  "validation_errors": [],
+  "summary_statistics": {
+    "total_positions": 1000,
+    "total_candidates": 5184,
+    "avg_candidates_per_pos": 5.18,
+    "total_transitions": 7326,
+    "avg_transitions_per_pos": 7.33,
+    "unique_resulting_states": 7324,
+    "mean_candidate_cpl": 206.08,
+    "sound_alternatives_count": 1028,
+    "validation_passed": true,
+    "error_count": 0
+  },
+  "quality_band_distribution": {
+    "cpl_0_optimal": 1042,
+    "cpl_le_10": 440,
+    "cpl_le_50": 680,
+    "cpl_le_25": 546,
+    "cpl_gt_100_blunder": 1684,
+    "cpl_le_100": 792
+  },
+  "cluster_archetypes": {
+    "0": "Closed / Structural Pawn Lock",
+    "1": "Queenless Endgame / Technical Simplification",
+    "2": "Closed / Structural Pawn Lock",
+    "3": "Standard Middlegame Tension"
+  }
+}

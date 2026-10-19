@@ -1,0 +1,64 @@
+{
+  "experiment_id": "001_human_sample",
+  "mode": "fast",
+  "timestamp_utc": "2026-10-04T07:12:06.724854+00:00",
+  "quality_control": {
+    "positions_count": 5,
+    "all_fen_valid": true,
+    "all_human_moves_exist": true,
+    "real_models_used": true,
+    "fallback_used_count": 0,
+    "schema_validation_passed": true,
+    "permutations_count": 5,
+    "meta_evaluations_count": 5
+  },
+  "specialist_cache": {
+    "enabled": true,
+    "total_queries": 20,
+    "hits": 20,
+    "misses": 0,
+    "hit_rate_pct": 100.0,
+    "estimated_time_saved_seconds": 47.3,
+    "by_engine": {
+      "stockfish": {
+        "queries": 5,
+        "hits": 5,
+        "misses": 0,
+        "hit_rate_pct": 100.0,
+        "time_saved_seconds": 1.15
+      },
+      "lc0": {
+        "queries": 5,
+        "hits": 5,
+        "misses": 0,
+        "hit_rate_pct": 100.0,
+        "time_saved_seconds": 41.55
+      },
+      "maia": {
+        "queries": 5,
+        "hits": 5,
+        "misses": 0,
+        "hit_rate_pct": 100.0,
+        "time_saved_seconds": 4.26
+      },
+      "otter": {
+        "queries": 5,
+        "hits": 5,
+        "misses": 0,
+        "hit_rate_pct": 100.0,
+        "time_saved_seconds": 0.34
+      }
+    },
+    "l1_entries": 20
+  },
+  "exploratory_findings": {
+    "stockfish_vs_lc0_agreement_rate": 60.0,
+    "maia_vs_otter_agreement_rate": 100.0,
+    "four_way_unanimous_rate": 40.0,
+    "mean_human_cpl": 5.67
+  },
+  "output_artifacts": {
+    "annotated_dataset": "data\\processed\\experiments\\001_human_sample\\mosaic_001_human_sample_annotated.jsonl",
+    "training_dataset": "data\\processed\\training\\mosaic_training.jsonl"
+  }
+}

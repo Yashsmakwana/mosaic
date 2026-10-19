@@ -1,0 +1,27 @@
+{
+  "experiment": "023",
+  "title": "Comprehensive Failure Attribution, Search Ceiling, and Evaluation Reliability Research",
+  "timestamp": 1791630500.0,
+  "date": "2026-10-10",
+  "status": "PHASE_A_COMPLETE",
+  "benchmarks": {
+    "independent_compositional": "data/processed/experiments/017_tactical_generalization/independent_benchmark_positions.jsonl",
+    "historical_compositional": "data/processed/experiments/012_compositional_generalization/benchmark_positions.jsonl",
+    "multi_source_curated": "data/processed/experiments/008_multi_source_curation/multi_source_curated_positions.jsonl",
+    "dragon_sample": "data/processed/experiments/009a_dragon_dry_run/sampled_positions.jsonl"
+  },
+  "models": {
+    "frozen_reference": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt"
+  },
+  "engine": {
+    "stockfish_path": "runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe",
+    "offline_cache": "data/processed/experiments/022_incremental_search/offline_eval_cache.json"
+  },
+  "artifacts": [
+    "preregistration.md",
+    "repository_audit.md",
+    "experiment_022_reconciliation.md",
+    "claim_evidence_ledger.csv",
+    "manifest.json"
+  ]
+}

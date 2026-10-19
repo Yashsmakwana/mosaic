@@ -1,0 +1,71 @@
+{
+  "experiment": "008_multi_source_curation",
+  "created_at": "2026-10-08T16:21:03Z",
+  "total_positions": 145631,
+  "total_unique_fens": 145023,
+  "total_unique_strata": 17615,
+  "runtime_seconds": 1376.17,
+  "source_breakdown": {
+    "human_standard": {
+      "positions": 105226,
+      "percentage": 72.26,
+      "strata": 13007,
+      "archive": "lichess_db_standard_rated_2018-01.pgn.zst (Exp 007)"
+    },
+    "elite": {
+      "positions": 22717,
+      "percentage": 15.6,
+      "strata": 1154,
+      "archive": "Lichess Elite Database.7z"
+    },
+    "puzzle": {
+      "positions": 13824,
+      "percentage": 9.49,
+      "strata": 3443,
+      "archive": "lichess_db_puzzle.csv.zst"
+    },
+    "opening_reference": {
+      "positions": 3864,
+      "percentage": 2.65,
+      "strata": 328,
+      "archive": "chess-openings-master.zip"
+    }
+  },
+  "cross_source_co_occurrences": {
+    "human_elite": 275
+  },
+  "player_profiling": {
+    "total_tracked_players": 24979,
+    "players_gte_5_games": 8567,
+    "players_gte_10_games": 3858,
+    "players_gte_20_games": 1517
+  },
+  "pawn_structure_distribution": {
+    "symmetrical_center": 31437,
+    "complex_flexible": 57005,
+    "open_files_fluid": 33007,
+    "sicilian_structure": 8065,
+    "french_caro_structure": 3318,
+    "kings_indian_structure": 4389,
+    "endgame_pawn_skeleton": 7037,
+    "central_tension_dynamic": 1234,
+    "closed_center_chain": 139
+  },
+  "game_phase_distribution": {
+    "opening": 32334,
+    "early_middlegame": 49599,
+    "late_middlegame": 31064,
+    "endgame": 32634
+  },
+  "rating_tier_distribution": {
+    "intermediate": 45771,
+    "advanced": 27396,
+    "casual": 28228,
+    "master": 26548,
+    "puzzle_advanced": 2887,
+    "puzzle_intermediate": 4368,
+    "puzzle_novice": 4848,
+    "puzzle_master": 1721,
+    "reference": 3864
+  }
+}

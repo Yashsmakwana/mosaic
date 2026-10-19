@@ -1,0 +1,14 @@
+{
+  "experiment_id": "003_counterfactual_dataset",
+  "graph_schema_version": "1.0.0",
+  "total_nodes": 9830,
+  "node_type_counts": {
+    "observed_human_state": 1000,
+    "intermediate_intervention_state": 2347,
+    "counterfactual_resulting_state": 6483
+  },
+  "total_edges": 7326,
+  "provenance_anchors": {
+    "source_dataset": "Assets/lichess_db_standard_rated_2013-01.pgn.zst"
+  }
+}

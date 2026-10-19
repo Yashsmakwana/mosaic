@@ -1,0 +1,17 @@
+benchmark,condition_id,condition_name,total_positions,total_unsound_moves,class1_generation_limit,class1_pct,class2_ranking_failure,class2_pct,class3_search_horizon_failure,class3_pct,class4_evaluation_anomaly,class4_pct,class5_severe_blunder,class5_pct
+sealed_test,S0,Frozen_Baseline,300,205,47,15.67,2,0.67,51,17.0,0,0.0,105,35.0
+sealed_test,S1,Static_Heuristic_Ranker,300,215,48,16.0,58,19.33,0,0.0,0,0.0,109,36.33
+sealed_test,S2,Improved_Learned_Ranker,300,204,52,17.33,53,17.67,0,0.0,0,0.0,99,33.0
+sealed_test,S3,Confidence_Aware_Ranker,300,196,50,16.67,54,18.0,0,0.0,0,0.0,92,30.67
+sealed_test,S4a,Ranking_Only,300,204,52,17.33,53,17.67,0,0.0,0,0.0,99,33.0
+sealed_test,S4b,Ranking_Frozen_Search,300,205,47,15.67,2,0.67,51,17.0,0,0.0,105,35.0
+sealed_test,S4c,Ranking_Bounded_Minimax,300,214,47,15.67,1,0.33,55,18.33,0,0.0,111,37.0
+sealed_test,S5,Diagnostic_Oracle,300,61,54,18.0,0,0.0,0,0.0,0,0.0,7,2.33
+calibrated_historical,S0,Frozen_Baseline,300,189,35,11.67,3,1.0,45,15.0,0,0.0,106,35.33
+calibrated_historical,S1,Static_Heuristic_Ranker,300,178,40,13.33,47,15.67,0,0.0,0,0.0,91,30.33
+calibrated_historical,S2,Improved_Learned_Ranker,300,202,41,13.67,64,21.33,0,0.0,0,0.0,97,32.33
+calibrated_historical,S3,Confidence_Aware_Ranker,300,194,42,14.0,60,20.0,0,0.0,0,0.0,92,30.67
+calibrated_historical,S4a,Ranking_Only,300,202,41,13.67,64,21.33,0,0.0,0,0.0,97,32.33
+calibrated_historical,S4b,Ranking_Frozen_Search,300,189,35,11.67,3,1.0,45,15.0,0,0.0,106,35.33
+calibrated_historical,S4c,Ranking_Bounded_Minimax,300,193,35,11.67,1,0.33,47,15.67,0,0.0,110,36.67
+calibrated_historical,S5,Diagnostic_Oracle,300,51,47,15.67,0,0.0,0,0.0,0,0.0,4,1.33

@@ -1,0 +1,80 @@
+{
+  "experiment_id": "EXP-MOSAIC-029",
+  "title": "Hybrid Teacher Stress Test: Capability Discovery & Failure Attribution",
+  "status": "PREREGISTERED_EXECUTION",
+  "timestamp": "2026-10-11T19:35:00+05:30",
+  "target_candidate": {
+    "name": "MOSAIC v1.0.0",
+    "checkpoint": "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt",
+    "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "architecture": "SoftMoEMosaicModel (16 Experts)",
+    "parameters": 1939078,
+    "frozen_config": {
+      "candidate_generator": "G1_TacticalForcing (K=5)",
+      "ranker": "S3_ConfidenceAware",
+      "dispersion_threshold": 0.25,
+      "margin_threshold": 0.10,
+      "see_shield_threshold_cp": -50.0
+    }
+  },
+  "teacher_panel": [
+    "T1_Stockfish",
+    "T2_Lc0",
+    "T3_Maia3",
+    "T4_Otter",
+    "T5_Dragon"
+  ],
+  "tracks": {
+    "track_a_frozen_benchmark_reproduction": {
+      "description": "Reproduce EXP-028 certified metrics on Sealed Test (N=300) and Historical (N=300)",
+      "sample_size": 600,
+      "metrics": ["sound_move_rate", "median_cpl", "mate_blunder_rate", "mean_latency_ms", "agreement_with_exp027"]
+    },
+    "track_b_teacher_selected_stress_test": {
+      "description": "Curated 100-position adversarial stress test spanning 12 strategic and tactical dimensions",
+      "sample_size": 100,
+      "categories": [
+        "forced_mates_and_threats",
+        "tactical_combinations",
+        "hanging_pieces",
+        "quiet_positional",
+        "closed_maneuvering",
+        "endgames_promotions",
+        "multiple_sound_moves",
+        "sole_defensive_move",
+        "teacher_disagreement",
+        "teachers_unanimous_mosaic_divergence",
+        "mosaic_aligns_with_minority",
+        "material_vs_king_safety"
+      ],
+      "output_artifact": "experiments/exp029/position_results.jsonl"
+    },
+    "track_c_direct_match_play": {
+      "description": "Direct match games: MOSAIC v1.0.0 vs Stockfish (depth 3 calibrated), Lc0 (nodes 50), Dragon (depth 3)",
+      "format": "Color-balanced paired games from standard balanced opening positions",
+      "total_games": 12,
+      "output_artifact": "experiments/exp029/game_results.pgn"
+    },
+    "track_d_teacher_disagreement_analysis": {
+      "description": "Measure move consensus, divergence patterns, and qualitative correctness of alternatives",
+      "output_artifact": "experiments/exp029/teacher_disagreement.csv"
+    },
+    "track_e_behavioral_distinctiveness": {
+      "description": "Analyze human style alignment (vs Maia 3), forcing ratio, risk preference, and diversity",
+      "metrics": ["maia_agreement_rate", "forcing_move_ratio", "quiet_move_ratio", "risk_index"]
+    }
+  },
+  "preregistered_hypotheses": {
+    "H1_generation_vs_ranking": "Candidate coverage under G1 is high (~80%), but the value head misranks the sound candidate in >45% of tactical positions.",
+    "H2_mate_vulnerability": "Mate blunder rate (~30.7%) is primarily an architectural limitation of single-ply leaf evaluation without a forced search tree.",
+    "H3_human_alignment": "MOSAIC exhibits significantly higher agreement with Maia 3 than with Stockfish in quiet maneuvering positions, reflecting human-like heuristics.",
+    "H4_tactical_collapse_in_match": "In match play against conventional engines, MOSAIC maintains competitiveness during opening and quiet play, but collapses abruptly upon tactical skirmishes."
+  },
+  "non_negotiable_rules": [
+    "Zero retraining of MOSAIC v1.0.0",
+    "Zero model checkpoint modification",
+    "Zero runtime parameter tuning against test feedback",
+    "Preserve all failures with empirical evidence and root-cause tracing",
+    "11-column MOSAIC Prime decision matrix"
+  ]
+}

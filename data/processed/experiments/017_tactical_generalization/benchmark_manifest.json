@@ -1,0 +1,24 @@
+{
+  "benchmark_name": "MOSAIC Experiment 017 Independent Compositional Benchmark",
+  "created_at": "2026-10-09 20:47:44",
+  "total_positions": 300,
+  "total_counterfactual_pairs": 20,
+  "composition": {
+    "multi_motif_combinations": 140,
+    "quiet_tactical_positions": 40,
+    "forcing_checks_captures": 40,
+    "sacrifice_refutations": 40,
+    "counterfactual_paired_positions": 40
+  },
+  "engine_parameters": {
+    "engine": "Stockfish 19 Universal",
+    "depth": 12,
+    "time_limit": 0.08,
+    "multipv": 5
+  },
+  "leakage_invariants": {
+    "exp012_benchmark_fens_excluded": 160,
+    "zero_duplicate_fens": true,
+    "standalone_inference_ready": true
+  }
+}

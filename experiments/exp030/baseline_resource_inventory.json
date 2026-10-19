@@ -1,0 +1,162 @@
+{
+  "hardware": {
+    "os": "Windows 11 (AMD64)",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "cpu_cores": 12,
+    "pytorch_version": "2.14.1+cpu",
+    "cuda_available": false
+  },
+  "checkpoints": {
+    "release_v1_pt": {
+      "path": "D:\\Projects\\mosaic\\releases\\mosaic-v1.0.0\\model\\MOSAIC-v1.0.0.pt",
+      "exists": true,
+      "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+      "size_bytes": 7788901
+    },
+    "protected_staging_pt": {
+      "path": "D:\\Projects\\mosaic\\dist\\protected_staging\\mosaic_v1_model.pt",
+      "exists": true,
+      "sha256": "ad4e52fb94758e4c7047f5f90c87eb23817f5ce6675711928945365c62676d96",
+      "size_bytes": 7858871
+    }
+  },
+  "datasets": {
+    "cache": {
+      "is_dir": true,
+      "size_bytes": 10915875
+    },
+    "interim": {
+      "is_dir": true,
+      "size_bytes": 381969
+    },
+    "processed": {
+      "is_dir": true,
+      "size_bytes": 1079234874
+    },
+    "raw": {
+      "is_dir": true,
+      "size_bytes": 25368
+    },
+    "schemas": {
+      "is_dir": true,
+      "size_bytes": 10812
+    }
+  },
+  "engines": {
+    "exp029_inventory": {
+      "experiment_id": "EXP-MOSAIC-029",
+      "audit_timestamp": "2026-10-11T19:35:00+05:30",
+      "teachers": {
+        "T1_Stockfish": {
+          "teacher_id": "T1",
+          "display_name": "Stockfish 19 Universal",
+          "engine_type": "alpha_beta_nnue",
+          "role": "tactical_and_positional_deep_oracle",
+          "binary_path": "runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe",
+          "binary_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+          "binary_size_bytes": 103046300,
+          "protocol": "UCI",
+          "default_limit": {
+            "depth": 12
+          },
+          "license": "GPLv3",
+          "status": "VERIFIED_OPERATIONAL"
+        },
+        "T2_Lc0": {
+          "teacher_id": "T2",
+          "display_name": "Leela Chess Zero (Lc0) v0.32.1 CPU DNNL",
+          "engine_type": "mcts_neural_policy_value",
+          "role": "deep_positional_neural_evaluation",
+          "binary_path": "runtime/engines/lc0_cpu/lc0.exe",
+          "binary_sha256": "2130a6b980c8d9543888d3d4b2e45642b550ba73b36e05ae892e9c9130afd5ed",
+          "binary_size_bytes": 2196992,
+          "weights_path": "runtime/engines/lc0_cpu/791556.pb.gz",
+          "weights_sha256": "b1c7047582a8ad37620849bf328935cb46f2ccbbecb7f2696c30c6b913ed690d",
+          "weights_size_bytes": 18648209,
+          "protocol": "UCI",
+          "default_limit": {
+            "nodes": 100
+          },
+          "license": "GPLv3",
+          "status": "VERIFIED_OPERATIONAL"
+        },
+        "T3_Maia3": {
+          "teacher_id": "T3",
+          "display_name": "Maia 3 (79M Transformer)",
+          "engine_type": "human_behavioral_transformer",
+          "role": "human_move_prediction_and_style_reference",
+          "source_repo": "runtime/repos/maia3",
+          "model_class": "maia3.models.MAIA3Model",
+          "parameters": 78899716,
+          "weights_path": "Assets/archive/maia3-79m.pt",
+          "weights_sha256": "3fc6181d5db789b45a15305732148757ae74efa3e0028e81ba335b462dac45c2",
+          "weights_size_bytes": 315651851,
+          "protocol": "DIRECT_PYTORCH_EVAL",
+          "default_context": {
+            "self_elo": 1900,
+            "oppo_elo": 1900,
+            "history_len": 8
+          },
+          "license": "GPLv3 / Academic Open Source",
+          "status": "VERIFIED_OPERATIONAL"
+        },
+        "T4_Otter": {
+          "teacher_id": "T4",
+          "display_name": "Otter Chess Policy (15.3M ResNet-Attention)",
+          "engine_type": "compact_hybrid_policy_value",
+          "role": "alternative_compact_neural_policy_reference",
+          "source_repo": "runtime/repos/otter-chess/package/otter_chess",
+          "model_class": "otter_chess.model.StrongPolicyModel",
+          "parameters": 15288894,
+          "weights_path": "Assets/archive/step_995000.safetensors",
+          "weights_sha256": "7f71e96a7093818b445b2350837a90a4b9cfff22d9d243313f0a3698069755f4",
+          "weights_size_bytes": 61197400,
+          "protocol": "DIRECT_PYTORCH_EVAL",
+          "default_context": {
+            "active_elo_bucket": 10,
+            "opponent_elo_bucket": 10,
+            "time_control_bucket": 4
+          },
+          "license": "MIT / Open Source",
+          "status": "VERIFIED_OPERATIONAL"
+        },
+        "T5_Dragon": {
+          "teacher_id": "T5",
+          "display_name": "Komodo Dragon 3.3 64-bit",
+          "engine_type": "hybrid_mcts_alpha_beta_nnue",
+          "role": "commercial_grandmaster_adversary_and_positional_judge",
+          "binary_path": "runtime/engines/dragon/dragon-3.3-64bit.exe",
+          "binary_sha256": "77d5042536785f337a2263679b722e4bb391d3bac44bc33fb50a310f7c0954ee",
+          "binary_size_bytes": 46075392,
+          "protocol": "UCI",
+          "default_limit": {
+            "depth": 10
+          },
+          "license": "Commercial / Proprietary Engine",
+          "status": "VERIFIED_OPERATIONAL"
+        }
+      },
+      "candidate": {
+        "name": "MOSAIC v1.0.0",
+        "architecture": "SoftMoEMosaicModel (16 Experts, Soft-Gating Routing)",
+        "parameters": 1939078,
+        "weights_path": "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt",
+        "weights_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+        "weights_size_bytes": 7788901,
+        "status": "FROZEN_CANDIDATE"
+      }
+    },
+    "banksia_stockfish": {
+      "path": "D:\\Programs\\BanksiaGUI\\BanksiaGui-0.58-win64\\bsg-engines\\stockfish_15.1_x64_bmi2.exe",
+      "exists": true,
+      "sha256": "ccb8b79b1a234d9e24063676003718bfcb239c5f406cbc3c7f6a83c29dc0d9f3"
+    }
+  },
+  "human_playtest": {
+    "playtest_game_001": {
+      "path": "D:\\Projects\\mosaic\\integrations\\uci\\playtest_game_001.pgn",
+      "sha256": "ea482da141a6325ad0531607c196d0a1bfbd59bf8dc82d6f69d6ffcc8b91e511",
+      "size_bytes": 437
+    }
+  }
+}

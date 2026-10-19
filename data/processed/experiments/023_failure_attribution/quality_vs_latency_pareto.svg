@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%" style="font-family: -apple-system, sans-serif; background: #ffffff;">
+<text x="400.0" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">MOSAIC Exp 023: Search Component Quality vs Latency Pareto Frontier (N=300)</text>
+<line x1="80" y1="440.0" x2="750" y2="440.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="444.0" text-anchor="end" font-size="11" fill="#64748b">0%</text>
+<line x1="80" y1="364.0" x2="750" y2="364.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="368.0" text-anchor="end" font-size="11" fill="#64748b">9%</text>
+<line x1="80" y1="288.0" x2="750" y2="288.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="292.0" text-anchor="end" font-size="11" fill="#64748b">19%</text>
+<line x1="80" y1="212.0" x2="750" y2="212.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="216.0" text-anchor="end" font-size="11" fill="#64748b">28%</text>
+<line x1="80" y1="136.0" x2="750" y2="136.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="140.0" text-anchor="end" font-size="11" fill="#64748b">38%</text>
+<line x1="80" y1="60.0" x2="750" y2="60.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="64.0" text-anchor="end" font-size="11" fill="#64748b">47%</text>
+<line x1="80.0" y1="60" x2="80.0" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="458" text-anchor="middle" font-size="11" fill="#64748b">0 ms</text>
+<line x1="214.0" y1="60" x2="214.0" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="214.0" y="458" text-anchor="middle" font-size="11" fill="#64748b">32 ms</text>
+<line x1="348.0" y1="60" x2="348.0" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="348.0" y="458" text-anchor="middle" font-size="11" fill="#64748b">64 ms</text>
+<line x1="482.00000000000006" y1="60" x2="482.00000000000006" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="482.00000000000006" y="458" text-anchor="middle" font-size="11" fill="#64748b">96 ms</text>
+<line x1="616.0" y1="60" x2="616.0" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="616.0" y="458" text-anchor="middle" font-size="11" fill="#64748b">128 ms</text>
+<line x1="750.0" y1="60" x2="750.0" y2="440" stroke="#e2e8f0" stroke-width="1"/>
+<text x="750.0" y="458" text-anchor="middle" font-size="11" fill="#64748b">160 ms</text>
+<text x="400.0" y="485" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Mean CPU Latency (ms)</text>
+<text x="25" y="250.0" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" transform="rotate(-90 25 250.0)">Sound Move Rate (CPL &le; 25 cp)</text>
+<circle cx="518.2" cy="154.9" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="528.2" y="158.9" font-size="11" font-weight="bold" fill="#1e293b">Full System Baseline (35.3%, 104.5ms)</text>
+<circle cx="616.0" cy="222.1" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="626.0" y="226.1" font-size="11" font-weight="bold" fill="#1e293b">Ablation 1: Material-Only Leaf Eval (27.0%, 127.8ms)</text>
+<circle cx="501.8" cy="179.1" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="511.8" y="183.1" font-size="11" font-weight="bold" fill="#1e293b">Ablation 2: QS Captures Only (32.3%, 100.5ms)</text>
+<circle cx="465.3" cy="184.4" r="7" fill="#ef4444" stroke="#ffffff" stroke-width="2"/>
+<text x="475.3" y="188.4" font-size="11" font-weight="bold" fill="#1e293b">Ablation 3: Quiescence OFF (31.7%, 91.8ms)</text>
+<circle cx="591.4" cy="136.0" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="601.4" y="140.0" font-size="11" font-weight="bold" fill="#1e293b">Ablation 4: Check Extensions OFF (37.7%, 121.9ms)</text>
+<circle cx="560.8" cy="356.6" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="570.8" y="360.6" font-size="11" font-weight="bold" fill="#1e293b">Ablation 5: Candidate Expansion OFF (10.3%, 114.6ms)</text>
+</svg>

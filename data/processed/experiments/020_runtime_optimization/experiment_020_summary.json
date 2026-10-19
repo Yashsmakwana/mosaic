@@ -1,0 +1,148 @@
+{
+  "experiment_id": "EXP-MOSAIC-020-RUNTIME-OPTIMIZATION",
+  "timestamp": "2026-10-10 14:03:57",
+  "total_runtime_seconds": 23.0,
+  "audit_experiment_019": {
+    "factorial_cells": {
+      "cell_A": {
+        "config_id": "cfg_2x2_A_tt_off_ext_off",
+        "mean_latency_ms": 164.17546766667024,
+        "median_latency_ms": 170.35969999960798,
+        "median_cpl": 663.5,
+        "sound_pct": 31.666666666666668
+      },
+      "cell_B": {
+        "config_id": "cfg_2x2_B_tt_on_ext_off",
+        "mean_latency_ms": 187.81210499997542,
+        "median_latency_ms": 189.60845000219706,
+        "median_cpl": 659.5,
+        "sound_pct": 32.0
+      },
+      "cell_C": {
+        "config_id": "cfg_2x2_C_tt_off_ext_on",
+        "mean_latency_ms": 99.21232299999247,
+        "median_latency_ms": 104.51009999997041,
+        "median_cpl": 677.0,
+        "sound_pct": 30.666666666666668
+      },
+      "cell_D": {
+        "config_id": "cfg_2x2_D_tt_on_ext_on",
+        "mean_latency_ms": 187.2921376667,
+        "median_latency_ms": 191.15935000081663,
+        "median_cpl": 675.5,
+        "sound_pct": 31.0
+      }
+    },
+    "main_effects": {
+      "transposition_table": {
+        "latency_delta_ms": 55.86,
+        "median_cpl_delta": -2.75,
+        "conclusion": "Transposition table in pure Python adds +55.85 ms latency penalty without improving move quality."
+      },
+      "check_extensions": {
+        "latency_delta_ms": -32.74,
+        "median_cpl_delta": 14.75,
+        "conclusion": "Check extensions reduce latency by -32.74 ms by forcing rapid tactical resolution."
+      },
+      "interaction_effect_latency_ms": 32.22
+    },
+    "warm_table_diagnostic": {
+      "move_agreement_pct": 100.0,
+      "median_cpl_delta": 0.0,
+      "conclusion": "100.0% move agreement and 0.0 cp delta confirms zero cross-position evaluation leakage."
+    }
+  },
+  "benchmarks": {
+    "independent": {
+      "num_positions": 300,
+      "mean_latency_ms": 39.17,
+      "median_latency_ms": 37.43,
+      "p90_latency_ms": 58.59,
+      "p95_latency_ms": 63.51,
+      "max_latency_ms": 135.67,
+      "median_cpl": 604.0,
+      "capped_cpl_1000": 513.75,
+      "sound_moves_pct": 35.33,
+      "sound_ci95": [
+        29.67,
+        40.33
+      ],
+      "blunder_rate_200_pct": 60.33,
+      "mate_blunder_rate_1000_pct": 33.33,
+      "legal_moves_pct": 100.0,
+      "mean_total_nodes": 88.83,
+      "mean_quiescence_nodes": 74.01,
+      "reference_move_agreement_pct": 99.33
+    },
+    "historical": {
+      "num_positions": 160,
+      "mean_latency_ms": 67.83,
+      "median_latency_ms": 70.23,
+      "p90_latency_ms": 100.74,
+      "p95_latency_ms": 105.35,
+      "max_latency_ms": 157.71,
+      "median_cpl": 60.5,
+      "capped_cpl_1000": 292.64,
+      "sound_moves_pct": 46.25,
+      "sound_ci95": [
+        38.75,
+        54.38
+      ],
+      "blunder_rate_200_pct": 38.75,
+      "mate_blunder_rate_1000_pct": 13.75,
+      "legal_moves_pct": 100.0,
+      "mean_total_nodes": 80.39,
+      "mean_quiescence_nodes": 66.02,
+      "reference_move_agreement_pct": 100.0
+    }
+  },
+  "differential_verification": {
+    "independent_benchmark": {
+      "num_positions": 300,
+      "move_agreement_pct": 99.33,
+      "move_agreement_ratio": "297/300",
+      "unoptimized_mean_latency_ms": 170.99,
+      "optimized_mean_latency_ms": 39.17,
+      "latency_reduction_ms": 131.82,
+      "speedup_factor": 4.37,
+      "meets_latency_budget_75ms": true,
+      "median_cpl_delta": 0.0,
+      "soundness_delta_pct": 0.0
+    }
+  },
+  "frozen_best_configuration": {
+    "configuration_id": "cfg_mosaic_v1_frozen",
+    "configuration_name": "MOSAIC Frozen Best Configuration (Value-Distilled + Optimized Tactical Search)",
+    "model_checkpoint": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+    "model_architecture": "SoftMoEMosaicModel (18-Plane Input, 4,544 Move Vocabulary, 4 Experts, Soft-Gated)",
+    "search_parameters": {
+      "search_algorithm": "TacticalBoundedSearch",
+      "max_depth": 2,
+      "beam_width": 3,
+      "branch_k": 2,
+      "max_nodes": 30,
+      "enable_quiescence": true,
+      "qsearch_include_checks": true,
+      "max_q_depth": 4,
+      "max_q_nodes": 20,
+      "tactical_leaf_eval": true,
+      "tactical_eval_weight": 0.5,
+      "expand_tactical_candidates": true,
+      "max_tactical_candidates": 3,
+      "transposition_table_enabled": false,
+      "check_extensions_enabled": true,
+      "max_check_extension_plies": 2
+    },
+    "runtime_optimizations": [
+      "Fast 64-bit integer bitwise popcount for material evaluation",
+      "O(1) is_repetition(3) and is_fifty_moves() for draw detection",
+      "Single-pass candidate generation and pre-scoring",
+      "Tuned 4-thread PyTorch CPU execution for Intel P-cores"
+    ],
+    "hardware_target": "Dell Inspiron 7420 (Intel Core i7-1255U, 16 GB RAM)",
+    "interactive_latency_budget_ms": 75.0,
+    "verified_mean_latency_ms": 39.17,
+    "verified_soundness_pct": 35.33,
+    "verified_median_cpl": 604.0
+  }
+}

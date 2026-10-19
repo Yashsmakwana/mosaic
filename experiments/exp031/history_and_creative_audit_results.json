@@ -1,0 +1,30 @@
+{
+  "overall_verdict": "FAIL",
+  "tests": {
+    "desperate_defense_draw_contempt": {
+      "pass": true,
+      "chosen_move": "b3g3",
+      "eval_cp_after": 0,
+      "suicided_to_avoid_draw": false
+    },
+    "defensive_piece_retreat_soundness": {
+      "pass": true,
+      "chosen_move": "b5c6",
+      "eval_cp_after": 749,
+      "sound_retreat": true
+    },
+    "creative_mode_blunder_audit": {
+      "pass": true,
+      "blunders_competitive": 2,
+      "blunders_creative": 2,
+      "median_cpl_competitive": 68.0,
+      "median_cpl_creative": 68.0
+    },
+    "opening_pathology_eradication": {
+      "pass": false,
+      "selected_opening_move": "d7d5",
+      "is_rg8_pathology": false,
+      "is_standard_sound_opening": false
+    }
+  }
+}

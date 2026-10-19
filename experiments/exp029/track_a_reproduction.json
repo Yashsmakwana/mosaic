@@ -1,0 +1,30 @@
+{
+  "sealed_test": {
+    "n": 300,
+    "sound_moves": 104,
+    "sound_move_rate": 34.67,
+    "median_cpl": 165.0,
+    "mean_cpl": 3264.4566666666665,
+    "mate_blunders": 92,
+    "mate_blunder_rate": 30.67,
+    "exact_best_matches": 80,
+    "exact_best_rate": 26.67,
+    "mean_latency_ms": 24.92,
+    "p95_latency_ms": 43.55,
+    "elapsed_seconds": 7.52
+  },
+  "calibrated_historical": {
+    "n": 300,
+    "sound_moves": 109,
+    "sound_move_rate": 36.33,
+    "median_cpl": 485.5,
+    "mean_cpl": 2403.39,
+    "mate_blunders": 90,
+    "mate_blunder_rate": 30.0,
+    "exact_best_matches": 100,
+    "exact_best_rate": 33.33,
+    "mean_latency_ms": 34.35,
+    "p95_latency_ms": 57.89,
+    "elapsed_seconds": 10.36
+  }
+}

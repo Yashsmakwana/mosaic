@@ -1,0 +1,29 @@
+# MOSAIC Global Project Configuration
+
+project:
+  name: "mosaic"
+  version: "0.1.0"
+  description: "Multi-Perspective Chess Intelligence Research Observatory"
+  random_seed: 42
+
+paths:
+  data_dir: "data"
+  raw_pgn_dir: "data/raw/pgn"
+  raw_engine_outputs_dir: "data/raw/engine_outputs"
+  interim_positions_dir: "data/interim/positions"
+  interim_annotations_dir: "data/interim/annotations"
+  processed_training_dir: "data/processed/training"
+  schemas_dir: "data/schemas"
+  experiments_dir: "experiments"
+  configs_dir: "configs"
+  engines_dir: "engines"
+
+logging:
+  level: "INFO"
+  format: "json"
+  log_to_file: true
+  log_dir: "experiments/logs"
+
+reproducibility:
+  enforce_provenance: true
+  hash_algorithm: "sha256"

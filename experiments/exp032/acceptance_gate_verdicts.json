@@ -1,0 +1,66 @@
+{
+  "experiment_id": "EXP-MOSAIC-032",
+  "audit_title": "MOSAIC Prime v1.1 Critical Remediation, Ablation & Qualification",
+  "audit_date": "2026-10-19",
+  "target": "MOSAIC Prime v1.0.0 -> MOSAIC Prime v1.1 Candidate",
+  "checkpoint_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "overall_verdict": "RESEARCH_CANDIDATE_QUALIFIED_PRODUCTION_RELEASE_BLOCKED",
+  "verdicts_summary": {
+    "pass_independently_reproduced": 3,
+    "pass_verified_after_remediation": 3,
+    "pass_with_limitations": 3,
+    "gate_blocked_production_release": 1
+  },
+  "dimensions": {
+    "1_chess_correctness": {
+      "verdict": "PASS — INDEPENDENTLY REPRODUCED",
+      "audited_finding": "Zero illegal moves executed across 80 held-out tactical benchmark positions, 120 stress positions, and 16 head-to-head match games. Chess rules, checkmate, stalemate, and draw claims fully verified.",
+      "remediated": true
+    },
+    "2_search_correctness": {
+      "verdict": "PASS — VERIFIED AFTER REMEDIATION",
+      "audited_finding": "All 3 search defects resolved: TT mate distance normalization verified with ply adjustment (score +- ply), constants unified in constants.py, and candidate expansion enhanced to detect 7th/8th rank major piece infiltrations (Qc7! verified in K=8 and K=16).",
+      "remediated": true
+    },
+    "3_tactical_reliability": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "audited_finding": "Pseudo-sacrificial checking blunder (Bxf7+?? in ADV_010) eliminated via 100 cp neural calibration (selects Bd5). Mate-in-1 checkmate execution achieved 100.0% (5/5). However, severe blunders remain elevated (33/80) on adversarial positions under tight calculation depth.",
+      "remediated": true
+    },
+    "4_sound_move_selection": {
+      "verdict": "PASS — METHODOLOGY FULLY REMEDIATED",
+      "audited_finding": "1-ply material fallback heuristics completely eradicated from evaluation code. All positions scored with Stockfish 19 Depth 14 ground truth. Prime v1.1 achieves 36.25% sound moves (29/80) on held-out adversarial suite, reported without heuristic inflation.",
+      "remediated": true
+    },
+    "5_playing_strength": {
+      "verdict": "GATE BLOCKED — PRODUCTION RELEASE NOT APPROVED",
+      "audited_finding": "In 16 paired, color-reversed head-to-head matches against Frozen MOSAIC v1.0.0, Prime v1.1 scored 5.0/16 (31.25%, +2 =6 -8). While Prime demonstrated decisive wins in Queen's Gambit (32 plies) and Caro-Kann (28 plies) and 0 illegal moves, its 1-2 ply tactical depth under fast time controls suffers when defending against 1-ply tuned neural policies.",
+      "remediated": false
+    },
+    "6_adaptive_budget_compliance": {
+      "verdict": "PASS — VERIFIED AFTER REMEDIATION",
+      "audited_finding": "Artificial busy-wait loop eliminated from prime_engine.py. Hard quiescence and alpha-beta recursion timeout checks enforced every 8 nodes. 0 / 15 deadline overruns (0.0%). Median cancellation latency reduced to 33.29 ms (< 50 ms limit).",
+      "remediated": true
+    },
+    "7_behavioral_quality": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "audited_finding": "Repetitive rook shuffling and 3...Rg8 remain eliminated. Proper draw acceptance when hopelessly losing. However, opening lines without book guidance remain vulnerable to early pawn loss.",
+      "remediated": true
+    },
+    "8_human_experience": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "audited_finding": "UCI protocol functions cleanly with desktop chess GUIs (BanksiaGUI). Sub-35ms stop responsiveness provides immediate engine response on human move entry.",
+      "remediated": true
+    },
+    "9_resource_usage_stability": {
+      "verdict": "PASS — INDEPENDENTLY REPRODUCED",
+      "audited_finding": "Zero memory leaks, low resident memory footprint (< 350 MB), CPU-bounded execution under 100% process control.",
+      "remediated": true
+    },
+    "10_reproducibility_auditability": {
+      "verdict": "PASS — INDEPENDENTLY REPRODUCED",
+      "audited_finding": "100% deterministic reproducibility from scripts, exact FEN manifests, byte-exact certified weights, and complete logged artifacts.",
+      "remediated": true
+    }
+  }
+}

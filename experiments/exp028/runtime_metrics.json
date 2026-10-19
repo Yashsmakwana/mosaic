@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-10-11T18:40:00+05:30",
+  "hardware": {
+    "os": "Windows 11",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "python_version": "3.13.5",
+    "torch_version": "2.14.1+cpu"
+  },
+  "model": {
+    "checkpoint_name": "MOSAIC-v1-candidate-exp027.pt",
+    "file_size_mb": 7.43,
+    "parameter_count": 1939078,
+    "architecture": "SoftMoEMosaicModel (16 Experts, Soft Gating)"
+  },
+  "memory_profile_mb": {
+    "baseline_rss": 195.62,
+    "after_model_load_rss": 213.89,
+    "peak_rss": 267.08,
+    "model_memory_footprint": 71.46
+  },
+  "latency_profile_ms": {
+    "checkpoint_load_seconds": 0.026,
+    "cold_start_single_inference_ms": 18.9,
+    "mean_ms": 28.67,
+    "median_p50_ms": 28.61,
+    "p90_ms": 47.19,
+    "p95_ms": 50.3,
+    "p99_ms": 55.29,
+    "min_ms": 8.36,
+    "max_ms": 59.94,
+    "positions_per_second": 34.48
+  },
+  "sla_target_evaluation": {
+    "target_mean_latency_ms": 100.0,
+    "actual_mean_latency_ms": 28.67,
+    "sla_met": true
+  }
+}

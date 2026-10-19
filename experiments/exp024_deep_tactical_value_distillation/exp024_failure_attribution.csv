@@ -1,0 +1,3 @@
+benchmark,total_positions,positions_zero_sound_candidates,pct_generation_ceiling,baseline_ranking_failures,pct_baseline_ranking_failures,deep_value_ranking_failures,pct_deep_value_ranking_failures,multi_ply_ranking_failures,pct_multi_ply_ranking_failures,positions_fixed_by_deep_value,positions_regressed_by_deep_value,net_positions_gained
+clean_held_out,300,99,33.0,115,38.33,116,38.67,120,40.0,16,17,-1
+calibrated_historical,300,81,27.0,112,37.33,114,38.0,115,38.33,12,12,0

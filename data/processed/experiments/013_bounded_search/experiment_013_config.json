@@ -1,0 +1,7 @@
+{
+  "benchmark_positions_path": "data\\processed\\experiments\\012_compositional_generalization\\benchmark_positions.jsonl",
+  "checkpoint_path": "data\\processed\\experiments\\011_dense_vs_moe\\checkpoints\\moe_soft.pt",
+  "stockfish_path": "runtime\\engines\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+  "seed": 42,
+  "device": "cpu"
+}

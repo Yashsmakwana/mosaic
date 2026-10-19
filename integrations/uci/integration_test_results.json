@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-10-11T16:23:51Z",
+  "test_results": {
+    "tests_run": 20,
+    "failures": 0,
+    "errors": 0,
+    "was_successful": true,
+    "elapsed_seconds": 31.454
+  },
+  "runtime_metrics": {
+    "engine_initialization_ms": 2354.38,
+    "rss_init_mb": 3.7,
+    "rss_peak_mb": 3.7,
+    "positions_evaluated": 30,
+    "latency_adapter_mean_ms": 32.86,
+    "latency_adapter_median_ms": 34.19,
+    "latency_adapter_p95_ms": 39.04,
+    "latency_adapter_min_ms": 1.03,
+    "latency_adapter_max_ms": 128.15,
+    "latency_core_model_mean_ms": 30.83,
+    "latency_core_model_median_ms": 32.0,
+    "latency_core_model_p95_ms": 36.55,
+    "adapter_protocol_overhead_ms": 2.03,
+    "legal_move_rate_pct": 100.0
+  },
+  "status": "PASS"
+}

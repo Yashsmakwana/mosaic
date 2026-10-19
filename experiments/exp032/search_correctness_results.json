@@ -1,0 +1,60 @@
+{
+  "overall_status": "PASS",
+  "timestamp": "2026-10-19T12:32:34Z",
+  "tests_evaluated": 4,
+  "tests_passed": 4,
+  "suite_results": [
+    {
+      "test_name": "transposition_table_mate_normalization",
+      "passed": true,
+      "details": {
+        "winning_mate_probe_ply1": 99999.0,
+        "winning_mate_expected_ply1": 99999.0,
+        "winning_mate_probe_ply5": 99995.0,
+        "winning_mate_expected_ply5": 99995.0,
+        "losing_mate_probe_ply0": -100000.0,
+        "losing_mate_expected_ply0": -100000.0,
+        "losing_mate_probe_ply4": -99996.0,
+        "losing_mate_expected_ply4": -99996.0
+      }
+    },
+    {
+      "test_name": "tt_bound_semantics",
+      "passed": true,
+      "details": {
+        "exact_window_hit": true,
+        "lowerbound_beta_cutoff_hit": true,
+        "lowerbound_no_cutoff_miss": true,
+        "upperbound_alpha_cutoff_hit": true,
+        "upperbound_no_cutoff_miss": true
+      }
+    },
+    {
+      "test_name": "negamax_perspective_and_terminals",
+      "passed": true,
+      "details": {
+        "checkmate_score": -100000.0,
+        "checkmate_expected": -100000.0,
+        "stalemate_score": 0.0,
+        "stalemate_expected": 0.0,
+        "white_up_queen_score": 934.4,
+        "black_down_queen_score": -974.9,
+        "perspective_consistent": true
+      }
+    },
+    {
+      "test_name": "mate_in_1_search_execution",
+      "passed": true,
+      "details": {
+        "scholars_mate_best_move": "f3f7",
+        "scholars_mate_score": 99999.0,
+        "scholars_mate_depth": 1,
+        "scholars_mate_pass": true,
+        "back_rank_best_move": "b1b8",
+        "back_rank_score": 99999.0,
+        "back_rank_depth": 1,
+        "back_rank_pass": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="100%" height="100%" style="font-family: -apple-system, sans-serif; background: #ffffff;">
+<text x="400.0" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">MOSAIC Pareto Frontier: Soundness vs. Search Compute</text>
+<line x1="85" y1="395.0" x2="755" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="399.0" text-anchor="end" font-size="11" fill="#64748b">32.3</text>
+<line x1="85" y1="327.0" x2="755" y2="327.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="331.0" text-anchor="end" font-size="11" fill="#64748b">33.4</text>
+<line x1="85" y1="259.0" x2="755" y2="259.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="263.0" text-anchor="end" font-size="11" fill="#64748b">34.5</text>
+<line x1="85" y1="191.0" x2="755" y2="191.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="195.0" text-anchor="end" font-size="11" fill="#64748b">35.5</text>
+<line x1="85" y1="123.0" x2="755" y2="123.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="127.0" text-anchor="end" font-size="11" fill="#64748b">36.6</text>
+<line x1="85" y1="55.0" x2="755" y2="55.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="59.0" text-anchor="end" font-size="11" fill="#64748b">37.7</text>
+<line x1="85.0" y1="395" x2="85.0" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="85.0" y="415" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+<line x1="219.3" y1="395" x2="219.3" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="219.3" y="415" text-anchor="middle" font-size="11" fill="#64748b">50</text>
+<line x1="353.5" y1="395" x2="353.5" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="353.5" y="415" text-anchor="middle" font-size="11" fill="#64748b">100</text>
+<line x1="487.8" y1="395" x2="487.8" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="487.8" y="415" text-anchor="middle" font-size="11" fill="#64748b">150</text>
+<line x1="622.0" y1="395" x2="622.0" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="622.0" y="415" text-anchor="middle" font-size="11" fill="#64748b">200</text>
+<text x="400.0" y="445" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Mean Total Nodes Evaluated [Lower is More Efficient]</text>
+<text x="22" y="230.0" text-anchor="middle" transform="rotate(-90 22 230.0)" font-size="13" font-weight="600" fill="#475569">Sound Moves (%) [Higher is Better Quality]</text>
+<path d="M 150.3,371.6 L 208.8,330.0 L 306.8,204.2 L 496.9,204.2 L 705.4,78.4" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4"/>
+<circle cx="150.3" cy="371.6" r="4.5" fill="#64748b"/>
+<text x="150.3" y="387.6" text-anchor="middle" font-size="10" fill="#64748b">25n</text>
+<circle cx="208.8" cy="330.0" r="4.5" fill="#64748b"/>
+<text x="208.8" y="346.0" text-anchor="middle" font-size="10" fill="#64748b">50n</text>
+<circle cx="306.8" cy="204.2" r="4.5" fill="#64748b"/>
+<text x="306.8" y="220.2" text-anchor="middle" font-size="10" fill="#64748b">100n</text>
+<circle cx="496.9" cy="204.2" r="4.5" fill="#64748b"/>
+<text x="496.9" y="220.2" text-anchor="middle" font-size="10" fill="#64748b">200n</text>
+<circle cx="705.4" cy="78.4" r="4.5" fill="#64748b"/>
+<text x="705.4" y="94.4" text-anchor="middle" font-size="10" fill="#64748b">400n</text>
+<circle cx="449.8" cy="182.9" r="7.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="449.8" y="170.9" text-anchor="middle" font-size="11" font-weight="bold" fill="#0284c7">Ctrl A (35.7)</text>
+<circle cx="474.9" cy="162.1" r="7.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<text x="474.9" y="150.1" text-anchor="middle" font-size="11" font-weight="bold" fill="#7c3aed">Ctrl B (36.0)</text>
+<circle cx="473.7" cy="141.3" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+<text x="473.7" y="129.3" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">Ctrl C (Combined) (36.3)</text>
+<rect x="545" y="65" width="200" height="95" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="555" y1="85" x2="580" y2="85" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+<circle cx="567.5" cy="85" r="3.5" fill="#64748b"/>
+<text x="590" y="89" font-size="11" fill="#334155">Fixed Compute Frontier</text>
+<circle cx="567.5" cy="104" r="5" fill="#0284c7"/>
+<text x="590" y="107" font-size="11" font-weight="600" fill="#0284c7">Ctrl A (Disagreement)</text>
+<circle cx="567.5" cy="122" r="5" fill="#7c3aed"/>
+<text x="590" y="125" font-size="11" font-weight="600" fill="#7c3aed">Ctrl B (Tactical)</text>
+<circle cx="567.5" cy="140" r="5" fill="#16a34a"/>
+<text x="590" y="143" font-size="11" font-weight="600" fill="#16a34a">Ctrl C (Combined)</text>
+</svg>

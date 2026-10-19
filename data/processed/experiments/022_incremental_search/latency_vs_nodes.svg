@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="100%" height="100%" style="font-family: -apple-system, sans-serif; background: #ffffff;">
+<text x="400.0" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">MOSAIC Exp 022: Mean Latency vs Mean Traversed Nodes (Independent N=300)</text>
+<line x1="85" y1="395.0" x2="755" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="399.0" text-anchor="end" font-size="11" fill="#64748b">0.0</text>
+<line x1="85" y1="327.0" x2="755" y2="327.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="331.0" text-anchor="end" font-size="11" fill="#64748b">41.1</text>
+<line x1="85" y1="259.0" x2="755" y2="259.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="263.0" text-anchor="end" font-size="11" fill="#64748b">82.2</text>
+<line x1="85" y1="191.0" x2="755" y2="191.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="195.0" text-anchor="end" font-size="11" fill="#64748b">123.3</text>
+<line x1="85" y1="123.0" x2="755" y2="123.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="127.0" text-anchor="end" font-size="11" fill="#64748b">164.4</text>
+<line x1="85" y1="55.0" x2="755" y2="55.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="59.0" text-anchor="end" font-size="11" fill="#64748b">205.4</text>
+<line x1="85.0" y1="395" x2="85.0" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="85.0" y="415" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+<line x1="216.8" y1="395" x2="216.8" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="216.8" y="415" text-anchor="middle" font-size="11" fill="#64748b">50</text>
+<line x1="348.6" y1="395" x2="348.6" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="348.6" y="415" text-anchor="middle" font-size="11" fill="#64748b">100</text>
+<line x1="480.4" y1="395" x2="480.4" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="480.4" y="415" text-anchor="middle" font-size="11" fill="#64748b">150</text>
+<line x1="612.2" y1="395" x2="612.2" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="612.2" y="415" text-anchor="middle" font-size="11" fill="#64748b">200</text>
+<line x1="744.0" y1="395" x2="744.0" y2="400" stroke="#94a3b8" stroke-width="1"/>
+<text x="744.0" y="415" text-anchor="middle" font-size="11" fill="#64748b">250</text>
+<text x="400.0" y="445" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Mean Traversed Nodes</text>
+<text x="22" y="230.0" text-anchor="middle" transform="rotate(-90 22 230.0)" font-size="13" font-weight="600" fill="#475569">Mean Latency (ms)</text>
+<line x1="85" y1="270.9" x2="755" y2="270.9" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="745" y="264.9" text-anchor="end" font-size="11" font-weight="bold" fill="#ef4444">Budget Target (75 ms)</text>
+<path d="M 302.8,218.8 L 489.4,186.5 L 694.1,154.3" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4"/>
+<circle cx="302.8" cy="218.8" r="4.5" fill="#64748b"/>
+<text x="302.8" y="234.8" text-anchor="middle" font-size="10" fill="#64748b">Fixed 100 (106.4ms)</text>
+<circle cx="489.4" cy="186.5" r="4.5" fill="#64748b"/>
+<text x="489.4" y="202.5" text-anchor="middle" font-size="10" fill="#64748b">Fixed 200 (126.0ms)</text>
+<circle cx="694.1" cy="154.3" r="4.5" fill="#64748b"/>
+<text x="694.1" y="170.3" text-anchor="middle" font-size="10" fill="#64748b">Fixed 400 (145.5ms)</text>
+<circle cx="466.6" cy="99.3" r="7.5" fill="#ef4444" stroke="#ffffff" stroke-width="2"/>
+<text x="466.6" y="87.3" text-anchor="middle" font-size="11" font-weight="bold" fill="#ef4444">Staged Ref (178.7ms)</text>
+<circle cx="392.4" cy="187.6" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="392.4" y="175.6" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">Incremental (125.3ms)</text>
+<circle cx="367.5" cy="199.1" r="7.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
+<text x="367.5" y="187.1" text-anchor="middle" font-size="11" font-weight="bold" fill="#8b5cf6">Single Inv (118.4ms)</text>
+<rect x="100" y="65" width="220" height="95" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="85" x2="135" y2="85" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+<circle cx="122.5" cy="85" r="3.5" fill="#64748b"/>
+<text x="145" y="89" font-size="11" fill="#334155">Fixed Compute Frontier</text>
+<circle cx="122.5" cy="104" r="5" fill="#ef4444"/>
+<text x="145" y="107" font-size="11" font-weight="600" fill="#ef4444">Staged Restart Ref</text>
+<circle cx="122.5" cy="122" r="5" fill="#2563eb"/>
+<text x="145" y="125" font-size="11" font-weight="600" fill="#2563eb">Incremental Controller C</text>
+<circle cx="122.5" cy="140" r="5" fill="#8b5cf6"/>
+<text x="145" y="143" font-size="11" font-weight="600" fill="#8b5cf6">Single Invocation</text>
+</svg>

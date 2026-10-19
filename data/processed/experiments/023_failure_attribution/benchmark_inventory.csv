@@ -1,0 +1,7 @@
+dataset_name,file_path,total_records,unique_normalized_fens,unique_game_ids,strata
+multi_source_corpus,data\processed\experiments\008_multi_source_curation\multi_source_curated_positions.jsonl,145631,144705,71640,elite; human_standard; opening_reference; puzzle
+dragon_sample,data\processed\experiments\009a_dragon_dry_run\sampled_positions.jsonl,300,300,300,elite; human_standard; opening_reference; puzzle
+historical_benchmark,data\processed\experiments\012_compositional_generalization\benchmark_positions.jsonl,160,160,116,counterfactual_paired; human_standard; puzzle
+independent_benchmark,data\processed\experiments\017_tactical_generalization\independent_benchmark_positions.jsonl,300,300,280,counterfactual_paired; puzzle
+tactical_train,data\processed\experiments\018_transposition_tactical\tactical_train.jsonl,1752,1752,0,deflection_pin_fork; forcing; multi_motif; quiet; sacrifice
+tactical_val,data\processed\experiments\018_transposition_tactical\tactical_val.jsonl,450,450,0,deflection_pin_fork; forcing; multi_motif; quiet; sacrifice

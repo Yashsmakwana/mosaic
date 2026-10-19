@@ -1,0 +1,17 @@
+game_id,opening,white,black,result,winner,prime_score,moves,termination
+1,Italian Game,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+2,Italian Game,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+3,Ruy Lopez,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1-0,White,1.0,5,Checkmate
+4,Ruy Lopez,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+5,Sicilian Defense,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1-0,White,1.0,59,Checkmate
+6,Sicilian Defense,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+7,Queen's Gambit,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1-0,White,1.0,45,Checkmate
+8,Queen's Gambit,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+9,French Defense,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+10,French Defense,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+11,Caro-Kann,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1-0,White,1.0,71,Checkmate
+12,Caro-Kann,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+13,King's Indian,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+14,King's Indian,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,1/2-1/2,Draw,0.5,80,Move Limit (80 plies reached)
+15,English Opening,MOSAIC Prime v1.0.0,Frozen MOSAIC v1.0.0,0-1,Black,0.0,71,Checkmate
+16,English Opening,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.0.0,0-1,Black,1.0,37,Checkmate

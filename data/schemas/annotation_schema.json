@@ -1,0 +1,321 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mosaic.research/schemas/v1/annotation_schema.json",
+  "title": "MOSAICAnnotationExample",
+  "description": "Versioned schema for multi-perspective chess intelligence position evaluations.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "game_id",
+    "position_id",
+    "ply",
+    "fen",
+    "played_move",
+    "game_context",
+    "engine_analyses",
+    "derived_features",
+    "meta_evaluation",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"],
+      "description": "Explicit version of the MOSAIC annotation schema."
+    },
+    "game_id": {
+      "type": "string",
+      "description": "Deterministic identifier of the source game."
+    },
+    "position_id": {
+      "type": "string",
+      "description": "Cryptographic hash or deterministic ID of the board position."
+    },
+    "ply": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Ply count from starting position (0-indexed)."
+    },
+    "fen": {
+      "type": "string",
+      "description": "Full FEN string of the position."
+    },
+    "played_move": {
+      "type": ["string", "null"],
+      "description": "The move actually played in the game in UCI format (e.g. 'e2e4'), or null if unplayed/root."
+    },
+    "game_context": {
+      "type": "object",
+      "required": ["move_history", "white_clock", "black_clock"],
+      "properties": {
+        "move_history": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Sequential history of moves leading to this position in UCI notation."
+        },
+        "white_clock": {
+          "type": ["number", "null"],
+          "description": "Remaining time in seconds for White, or null if unrecorded."
+        },
+        "black_clock": {
+          "type": ["number", "null"],
+          "description": "Remaining time in seconds for Black, or null if unrecorded."
+        },
+        "event": { "type": ["string", "null"] },
+        "white_elo": { "type": ["integer", "null"] },
+        "black_elo": { "type": ["integer", "null"] },
+        "time_control": { "type": ["string", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "engine_analyses": {
+      "type": "object",
+      "description": "Multi-engine analysis results mapped by specialist name (stockfish, lc0, maia, otter).",
+      "properties": {
+        "stockfish": { "$ref": "#/$defs/EngineAnalysis" },
+        "lc0": { "$ref": "#/$defs/EngineAnalysis" },
+        "maia": { "$ref": "#/$defs/EngineAnalysis" },
+        "otter": { "$ref": "#/$defs/EngineAnalysis" }
+      },
+      "additionalProperties": { "$ref": "#/$defs/EngineAnalysis" }
+    },
+    "permutation_experiment": {
+      "type": ["object", "null"],
+      "description": "Optional sequential permutation execution record.",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["independent", "sequential"]
+        },
+        "permutation": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sequential_chain": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["step", "engine", "input_summary", "output"],
+            "properties": {
+              "step": { "type": "integer" },
+              "engine": { "type": "string" },
+              "input_summary": { "type": "object" },
+              "output": { "$ref": "#/$defs/EngineAnalysis" }
+            }
+          }
+        }
+      }
+    },
+    "derived_features": {
+      "type": "object",
+      "description": "Objective board and divergence features strictly separated from raw engine outputs.",
+      "required": [
+        "turn",
+        "halfmove_clock",
+        "fullmove_number",
+        "legal_move_count",
+        "is_check",
+        "disagreement"
+      ],
+      "properties": {
+        "turn": { "type": "string", "enum": ["white", "black"] },
+        "halfmove_clock": { "type": "integer", "minimum": 0 },
+        "fullmove_number": { "type": "integer", "minimum": 1 },
+        "legal_move_count": { "type": "integer", "minimum": 0 },
+        "is_check": { "type": "boolean" },
+        "is_capture": { "type": ["boolean", "null"] },
+        "material_balance": { "type": "integer" },
+        "disagreement": {
+          "type": "object",
+          "required": ["models_evaluated", "unanimous_move", "unique_moves_count"],
+          "properties": {
+            "models_evaluated": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "unanimous_move": { "type": "boolean" },
+            "unique_moves_count": { "type": "integer", "minimum": 1 },
+            "candidate_moves_by_engine": {
+              "type": "object",
+              "additionalProperties": { "type": "string" }
+            },
+            "top_moves_jaccard_overlap": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "meta_evaluation": {
+      "type": "object",
+      "description": "Structured research meta-evaluation from LLM meta-evaluator.",
+      "required": [
+        "model",
+        "model_version",
+        "prompt_version",
+        "input_hash",
+        "timestamp",
+        "dimensions",
+        "raw_response",
+        "parsed_response"
+      ],
+      "properties": {
+        "model": { "type": "string" },
+        "model_version": { "type": "string" },
+        "prompt_version": { "type": "string" },
+        "input_hash": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "dimensions": {
+          "type": "object",
+          "required": [
+            "objective_quality",
+            "human_plausibility",
+            "strategic_interest",
+            "tactical_tension",
+            "novelty",
+            "decision_richness",
+            "opponent_difficulty",
+            "computational_pressure",
+            "game_engagement",
+            "coherence"
+          ],
+          "properties": {
+            "objective_quality": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "human_plausibility": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "strategic_interest": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "tactical_tension": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "novelty": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "decision_richness": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "opponent_difficulty": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "computational_pressure": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "game_engagement": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "coherence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+          },
+          "additionalProperties": { "type": "number" }
+        },
+        "qualitative_assessment": { "type": "string" },
+        "raw_response": { "type": ["string", "object"] },
+        "parsed_response": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Full audit trail ensuring no anonymous labels.",
+      "required": [
+        "dataset_version",
+        "engine_versions",
+        "engine_settings",
+        "prompt_version",
+        "source_game",
+        "created_at"
+      ],
+      "properties": {
+        "dataset_version": { "type": "string" },
+        "engine_versions": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "engine_settings": {
+          "type": "object",
+          "additionalProperties": { "type": "object" }
+        },
+        "prompt_version": { "type": "string" },
+        "source_game": {
+          "type": "object",
+          "required": ["game_id", "source_file"],
+          "properties": {
+            "game_id": { "type": "string" },
+            "source_file": { "type": "string" }
+          },
+          "additionalProperties": true
+        },
+        "permutation": {
+          "type": ["array", "null"],
+          "items": { "type": "string" }
+        },
+        "analysis_depth_time": {
+          "type": "object",
+          "additionalProperties": { "type": "object" }
+        },
+        "created_at": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "EngineAnalysis": {
+      "type": "object",
+      "required": [
+        "engine",
+        "engine_version",
+        "position_fen",
+        "candidate_move",
+        "evaluation",
+        "depth",
+        "nodes",
+        "time_ms",
+        "principal_variation",
+        "top_moves",
+        "raw_output"
+      ],
+      "properties": {
+        "engine": { "type": "string" },
+        "engine_version": { "type": "string" },
+        "position_fen": { "type": "string" },
+        "candidate_move": { "type": ["string", "null"] },
+        "evaluation": {
+          "type": "object",
+          "required": ["type", "value"],
+          "properties": {
+            "type": { "type": "string", "enum": ["cp", "mate", "win_rate", "probability", "score"] },
+            "value": { "type": ["number", "integer"] },
+            "wdl": {
+              "type": "array",
+              "items": { "type": "number" }
+            }
+          },
+          "additionalProperties": true
+        },
+        "depth": { "type": ["integer", "null"] },
+        "nodes": { "type": ["integer", "null"] },
+        "time_ms": { "type": ["number", "null"] },
+        "principal_variation": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "top_moves": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["move", "score"],
+            "properties": {
+              "move": { "type": "string" },
+              "score": { "type": ["number", "string", "object"] },
+              "pv": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "nodes": { "type": ["integer", "null"] },
+              "probability": { "type": ["number", "null"] }
+            },
+            "additionalProperties": true
+          }
+        },
+        "engine_specific": {
+          "type": "object",
+          "description": "Engine-specific metrics preserved rather than discarded."
+        },
+        "raw_output": {
+          "description": "Original, unaltered engine output."
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

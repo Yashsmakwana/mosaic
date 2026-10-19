@@ -1,0 +1,46 @@
+{
+  "engine_name": "MOSAIC",
+  "version": "1.0.0",
+  "release_status": "CONDITIONAL GO (Claims Restricted)",
+  "model_file": "model/MOSAIC-v1.0.0.pt",
+  "model_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "model_architecture": {
+    "name": "SoftMoEMosaicModel",
+    "num_experts": 16,
+    "d_model": 128,
+    "num_layers": 4,
+    "total_parameters": 1939078,
+    "moe_type": "soft_gating"
+  },
+  "selector_configuration": {
+    "name": "ConfidenceAwareRanker_S3",
+    "S3_ConfidenceAware": {
+      "dispersion_threshold": 0.25,
+      "margin_threshold": 0.1
+    },
+    "S2_ImprovedLearned": {
+      "w_neural_val": 1.0,
+      "w_mat_norm": 0.5,
+      "w_policy_prob": 0.5,
+      "w_see_safety": 0.5
+    },
+    "S1_StaticHeuristic": {
+      "w_capture": 1.0,
+      "w_see": 1.0,
+      "w_defense": 100.0,
+      "w_check": 50.0,
+      "w_center": 20.0
+    }
+  },
+  "candidate_generator": {
+    "type": "tactical_forcing_g1",
+    "max_candidates_k": 5
+  },
+  "performance_profile": {
+    "mean_latency_ms": 28.5,
+    "median_cpl_sealed_test": 165.0,
+    "sound_move_rate_pct": 34.67,
+    "exact_best_rate_pct": 26.67,
+    "mate_blunder_rate_pct": 30.67
+  }
+}

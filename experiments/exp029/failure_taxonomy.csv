@@ -1,0 +1,5 @@
+failure_category,count,percentage,primary_manifestation,affected_component
+NONE,59,49.2,Sound move selected,None
+GENERATION_FAILURE,51,42.5,Candidate generator G1 (K=5) omitted sound moves,Candidate Generator G1
+RANKING_FAILURE,8,6.7,Tactical defense candidate was outranked by blunder,SoftMoE Value Head
+POSITION_EVALUATION_FAILURE,2,1.7,Positional value miscalculated in quiet/closed positions,SoftMoE Value Head

@@ -1,0 +1,50 @@
+{
+  "experiment_id": "003_smoke_test",
+  "timestamp_utc": "2026-10-04T09:11:29.893292+00:00",
+  "source_archive": "D:\\Projects\\mosaic\\Assets\\lichess_db_standard_rated_2013-01.pgn.zst",
+  "target_positions": 10,
+  "positions_sampled": 10,
+  "candidates_evaluated": 52,
+  "transitions_recorded": 74,
+  "response_branches_recorded": 25,
+  "search_parameters": {
+    "root_depth": 6,
+    "root_multipv": 5,
+    "response_depth": 4,
+    "response_k": 3,
+    "max_candidates_per_pos": 3
+  },
+  "elapsed_seconds": 0.73,
+  "phase_timings": {
+    "sampling_seconds": 0.01,
+    "tree_expansion_seconds": 0.72
+  },
+  "validation_passed": true,
+  "validation_errors": [],
+  "summary_statistics": {
+    "total_positions": 10,
+    "total_candidates": 52,
+    "avg_candidates_per_pos": 5.2,
+    "total_transitions": 74,
+    "avg_transitions_per_pos": 7.4,
+    "unique_resulting_states": 74,
+    "mean_candidate_cpl": 184.12,
+    "sound_alternatives_count": 11,
+    "validation_passed": true,
+    "error_count": 0
+  },
+  "quality_band_distribution": {
+    "cpl_0_optimal": 10,
+    "cpl_le_25": 8,
+    "cpl_le_50": 11,
+    "cpl_gt_100_blunder": 18,
+    "cpl_le_10": 3,
+    "cpl_le_100": 2
+  },
+  "cluster_archetypes": {
+    "0": "Tactically Open / Dynamic Branching",
+    "1": "Standard Middlegame Tension",
+    "2": "Standard Middlegame Tension",
+    "3": "Standard Middlegame Tension"
+  }
+}

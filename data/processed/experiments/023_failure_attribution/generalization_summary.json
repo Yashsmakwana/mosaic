@@ -1,0 +1,211 @@
+{
+  "experiment": "023_failure_attribution",
+  "phase": "E_generalization_audit",
+  "sample_size_per_stratum": 50,
+  "total_evaluations": 150,
+  "seed": 42,
+  "stratum_metrics": {
+    "elite": {
+      "stratum": "elite",
+      "num_positions": 50,
+      "sound_moves_pct": 32.0,
+      "sound_ci95": [
+        20.0,
+        46.0
+      ],
+      "median_cpl": 119.5,
+      "capped_cpl": 307.46,
+      "mean_cpl": 473.42,
+      "inaccuracy_rate_pct": 14.0,
+      "blunder_rate_pct": 46.0,
+      "mate_blunder_rate_pct": 2.0,
+      "mean_latency_ms": 131.25,
+      "median_latency_ms": 131.03,
+      "p95_latency_ms": 177.08,
+      "mean_total_nodes": 80.72,
+      "legal_moves_pct": 100.0
+    },
+    "human_standard": {
+      "stratum": "human_standard",
+      "num_positions": 50,
+      "sound_moves_pct": 26.0,
+      "sound_ci95": [
+        14.0,
+        38.0
+      ],
+      "median_cpl": 167.5,
+      "capped_cpl": 308.12,
+      "mean_cpl": 317.06,
+      "inaccuracy_rate_pct": 10.0,
+      "blunder_rate_pct": 48.0,
+      "mate_blunder_rate_pct": 6.0,
+      "mean_latency_ms": 130.83,
+      "median_latency_ms": 128.04,
+      "p95_latency_ms": 203.76,
+      "mean_total_nodes": 93.42,
+      "legal_moves_pct": 100.0
+    },
+    "puzzle": {
+      "stratum": "puzzle",
+      "num_positions": 50,
+      "sound_moves_pct": 34.0,
+      "sound_ci95": [
+        20.0,
+        48.0
+      ],
+      "median_cpl": 1043.5,
+      "capped_cpl": 615.5,
+      "mean_cpl": 4323.04,
+      "inaccuracy_rate_pct": 0.0,
+      "blunder_rate_pct": 66.0,
+      "mate_blunder_rate_pct": 54.0,
+      "mean_latency_ms": 125.79,
+      "median_latency_ms": 130.79,
+      "p95_latency_ms": 183.66,
+      "mean_total_nodes": 111.66,
+      "legal_moves_pct": 100.0
+    },
+    "overall_sampled": {
+      "stratum": "overall_sampled",
+      "num_positions": 150,
+      "sound_moves_pct": 30.67,
+      "sound_ci95": [
+        23.33,
+        38.67
+      ],
+      "median_cpl": 269.5,
+      "capped_cpl": 410.36,
+      "mean_cpl": 1704.51,
+      "inaccuracy_rate_pct": 8.0,
+      "blunder_rate_pct": 53.33,
+      "mate_blunder_rate_pct": 20.67,
+      "mean_latency_ms": 129.29,
+      "median_latency_ms": 130.47,
+      "p95_latency_ms": 187.59,
+      "mean_total_nodes": 95.27,
+      "legal_moves_pct": 100.0
+    }
+  },
+  "overlaps": {
+    "multi_source_corpus__vs__dragon_sample": {
+      "dataset_1": "multi_source_corpus",
+      "dataset_2": "dragon_sample",
+      "common_fen_count": 300,
+      "pct_of_d1": 0.21,
+      "pct_of_d2": 100.0,
+      "common_game_id_count": 300
+    },
+    "multi_source_corpus__vs__historical_benchmark": {
+      "dataset_1": "multi_source_corpus",
+      "dataset_2": "historical_benchmark",
+      "common_fen_count": 121,
+      "pct_of_d1": 0.08,
+      "pct_of_d2": 75.62,
+      "common_game_id_count": 116
+    },
+    "multi_source_corpus__vs__independent_benchmark": {
+      "dataset_1": "multi_source_corpus",
+      "dataset_2": "independent_benchmark",
+      "common_fen_count": 260,
+      "pct_of_d1": 0.18,
+      "pct_of_d2": 86.67,
+      "common_game_id_count": 260
+    },
+    "multi_source_corpus__vs__tactical_train": {
+      "dataset_1": "multi_source_corpus",
+      "dataset_2": "tactical_train",
+      "common_fen_count": 1310,
+      "pct_of_d1": 0.91,
+      "pct_of_d2": 74.77,
+      "common_game_id_count": 0
+    },
+    "multi_source_corpus__vs__tactical_val": {
+      "dataset_1": "multi_source_corpus",
+      "dataset_2": "tactical_val",
+      "common_fen_count": 327,
+      "pct_of_d1": 0.23,
+      "pct_of_d2": 72.67,
+      "common_game_id_count": 0
+    },
+    "dragon_sample__vs__historical_benchmark": {
+      "dataset_1": "dragon_sample",
+      "dataset_2": "historical_benchmark",
+      "common_fen_count": 40,
+      "pct_of_d1": 13.33,
+      "pct_of_d2": 25.0,
+      "common_game_id_count": 40
+    },
+    "dragon_sample__vs__independent_benchmark": {
+      "dataset_1": "dragon_sample",
+      "dataset_2": "independent_benchmark",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "dragon_sample__vs__tactical_train": {
+      "dataset_1": "dragon_sample",
+      "dataset_2": "tactical_train",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "dragon_sample__vs__tactical_val": {
+      "dataset_1": "dragon_sample",
+      "dataset_2": "tactical_val",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "historical_benchmark__vs__independent_benchmark": {
+      "dataset_1": "historical_benchmark",
+      "dataset_2": "independent_benchmark",
+      "common_fen_count": 8,
+      "pct_of_d1": 5.0,
+      "pct_of_d2": 2.67,
+      "common_game_id_count": 0
+    },
+    "historical_benchmark__vs__tactical_train": {
+      "dataset_1": "historical_benchmark",
+      "dataset_2": "tactical_train",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "historical_benchmark__vs__tactical_val": {
+      "dataset_1": "historical_benchmark",
+      "dataset_2": "tactical_val",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "independent_benchmark__vs__tactical_train": {
+      "dataset_1": "independent_benchmark",
+      "dataset_2": "tactical_train",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "independent_benchmark__vs__tactical_val": {
+      "dataset_1": "independent_benchmark",
+      "dataset_2": "tactical_val",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    },
+    "tactical_train__vs__tactical_val": {
+      "dataset_1": "tactical_train",
+      "dataset_2": "tactical_val",
+      "common_fen_count": 0,
+      "pct_of_d1": 0.0,
+      "pct_of_d2": 0.0,
+      "common_game_id_count": 0
+    }
+  }
+}

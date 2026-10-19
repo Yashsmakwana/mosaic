@@ -1,0 +1,35 @@
+{
+  "configuration_id": "cfg_mosaic_v1_frozen",
+  "configuration_name": "MOSAIC Frozen Best Configuration (Value-Distilled + Optimized Tactical Search)",
+  "model_checkpoint": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+  "model_architecture": "SoftMoEMosaicModel (18-Plane Input, 4,544 Move Vocabulary, 4 Experts, Soft-Gated)",
+  "search_parameters": {
+    "search_algorithm": "TacticalBoundedSearch",
+    "max_depth": 2,
+    "beam_width": 3,
+    "branch_k": 2,
+    "max_nodes": 30,
+    "enable_quiescence": true,
+    "qsearch_include_checks": true,
+    "max_q_depth": 4,
+    "max_q_nodes": 20,
+    "tactical_leaf_eval": true,
+    "tactical_eval_weight": 0.5,
+    "expand_tactical_candidates": true,
+    "max_tactical_candidates": 3,
+    "transposition_table_enabled": false,
+    "check_extensions_enabled": true,
+    "max_check_extension_plies": 2
+  },
+  "runtime_optimizations": [
+    "Fast 64-bit integer bitwise popcount for material evaluation",
+    "O(1) is_repetition(3) and is_fifty_moves() for draw detection",
+    "Single-pass candidate generation and pre-scoring",
+    "Tuned 4-thread PyTorch CPU execution for Intel P-cores"
+  ],
+  "hardware_target": "Dell Inspiron 7420 (Intel Core i7-1255U, 16 GB RAM)",
+  "interactive_latency_budget_ms": 75.0,
+  "verified_mean_latency_ms": 39.17,
+  "verified_soundness_pct": 35.33,
+  "verified_median_cpl": 604.0
+}

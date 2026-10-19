@@ -1,0 +1,980 @@
+{
+  "experiment_id": "010_moe_routing",
+  "sample_size": 300,
+  "runtime_seconds": 1.37,
+  "config": {
+    "seed": 42,
+    "train_ratio": 0.6,
+    "val_ratio": 0.2,
+    "test_ratio": 0.2,
+    "quality_threshold": 25.0
+  },
+  "splits": {
+    "train_positions": 183,
+    "val_positions": 59,
+    "test_positions": 58,
+    "test_disjoint_player_positions": 51
+  },
+  "validation_results": {
+    "Stockfish Only": {
+      "router_name": "Stockfish Only",
+      "is_learned": false,
+      "sample_size": 59,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 49.15,
+      "human_top3_match_pct": 69.49,
+      "mean_specialists_active": 1.0,
+      "mean_compute_ms": 150.0,
+      "mean_routing_latency_ms": 0.0003,
+      "routing_misses": {
+        "count": 15,
+        "pct": 25.42
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 0.0,
+        "maia": 0.0,
+        "otter": 0.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed 4-Ensemble": {
+      "router_name": "Fixed 4-Ensemble",
+      "is_learned": false,
+      "sample_size": 59,
+      "mean_cpl": 3.32,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 42.37,
+      "human_top1_match_pct": 45.76,
+      "human_top3_match_pct": 88.14,
+      "mean_specialists_active": 4.0,
+      "mean_compute_ms": 1430.0,
+      "mean_routing_latency_ms": 0.0003,
+      "routing_misses": {
+        "count": 3,
+        "pct": 5.08
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed Ensemble + Conditional Dragon": {
+      "router_name": "Fixed Ensemble + Conditional Dragon",
+      "is_learned": false,
+      "sample_size": 59,
+      "mean_cpl": 3.75,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.07,
+      "human_top1_match_pct": 45.76,
+      "human_top3_match_pct": 88.14,
+      "mean_specialists_active": 4.56,
+      "mean_compute_ms": 1474.7,
+      "mean_routing_latency_ms": 0.0008,
+      "routing_misses": {
+        "count": 2,
+        "pct": 3.39
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 55.9
+      }
+    },
+    "Rule-Based Routing": {
+      "router_name": "Rule-Based Routing",
+      "is_learned": false,
+      "sample_size": 59,
+      "mean_cpl": 3.32,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 42.37,
+      "human_top1_match_pct": 45.76,
+      "human_top3_match_pct": 88.14,
+      "mean_specialists_active": 3.58,
+      "mean_compute_ms": 1174.9,
+      "mean_routing_latency_ms": 0.0016,
+      "routing_misses": {
+        "count": 3,
+        "pct": 5.08
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 47.5,
+        "maia": 93.2,
+        "otter": 86.4,
+        "dragon": 30.5
+      }
+    },
+    "Learned MoE Router": {
+      "router_name": "Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 59,
+      "mean_cpl": 3.63,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.07,
+      "human_top1_match_pct": 45.76,
+      "human_top3_match_pct": 86.44,
+      "mean_specialists_active": 4.12,
+      "mean_compute_ms": 1185.4,
+      "mean_routing_latency_ms": 0.2018,
+      "routing_misses": {
+        "count": 1,
+        "pct": 1.69
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 89.8,
+        "maia": 64.4,
+        "otter": 76.3,
+        "dragon": 81.4
+      }
+    },
+    "Sparse Learned MoE Router": {
+      "router_name": "Sparse Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 59,
+      "mean_cpl": 3.63,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.07,
+      "human_top1_match_pct": 45.76,
+      "human_top3_match_pct": 86.44,
+      "mean_specialists_active": 2.83,
+      "mean_compute_ms": 806.8,
+      "mean_routing_latency_ms": 0.205,
+      "routing_misses": {
+        "count": 5,
+        "pct": 8.47
+      },
+      "quality_bands": {
+        "sound_le_25": 59,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 45.8,
+        "maia": 44.1,
+        "otter": 55.9,
+        "dragon": 37.3
+      }
+    }
+  },
+  "test_results_mosaic": {
+    "Stockfish Only": {
+      "router_name": "Stockfish Only",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 62.07,
+      "mean_specialists_active": 1.0,
+      "mean_compute_ms": 150.0,
+      "mean_routing_latency_ms": 0.0003,
+      "routing_misses": {
+        "count": 24,
+        "pct": 41.38
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 0.0,
+        "maia": 0.0,
+        "otter": 0.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed 4-Ensemble": {
+      "router_name": "Fixed 4-Ensemble",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 4.53,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.83,
+      "human_top1_match_pct": 31.03,
+      "human_top3_match_pct": 91.38,
+      "mean_specialists_active": 4.0,
+      "mean_compute_ms": 1430.0,
+      "mean_routing_latency_ms": 0.0003,
+      "routing_misses": {
+        "count": 3,
+        "pct": 5.17
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed Ensemble + Conditional Dragon": {
+      "router_name": "Fixed Ensemble + Conditional Dragon",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 4.53,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.83,
+      "human_top1_match_pct": 31.03,
+      "human_top3_match_pct": 91.38,
+      "mean_specialists_active": 4.33,
+      "mean_compute_ms": 1456.2,
+      "mean_routing_latency_ms": 0.0007,
+      "routing_misses": {
+        "count": 2,
+        "pct": 3.45
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 32.8
+      }
+    },
+    "Rule-Based Routing": {
+      "router_name": "Rule-Based Routing",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 4.12,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 41.38,
+      "human_top1_match_pct": 31.03,
+      "human_top3_match_pct": 87.93,
+      "mean_specialists_active": 3.62,
+      "mean_compute_ms": 1226.4,
+      "mean_routing_latency_ms": 0.0015,
+      "routing_misses": {
+        "count": 6,
+        "pct": 10.34
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 58.6,
+        "maia": 98.3,
+        "otter": 86.2,
+        "dragon": 19.0
+      }
+    },
+    "Learned MoE Router": {
+      "router_name": "Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 58,
+      "mean_cpl": 4.81,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 44.83,
+      "human_top1_match_pct": 31.03,
+      "human_top3_match_pct": 89.66,
+      "mean_specialists_active": 4.14,
+      "mean_compute_ms": 1209.8,
+      "mean_routing_latency_ms": 0.1336,
+      "routing_misses": {
+        "count": 1,
+        "pct": 1.72
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 87.9,
+        "maia": 72.4,
+        "otter": 75.9,
+        "dragon": 77.6
+      }
+    },
+    "Sparse Learned MoE Router": {
+      "router_name": "Sparse Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 58,
+      "mean_cpl": 4.24,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 41.38,
+      "human_top1_match_pct": 31.03,
+      "human_top3_match_pct": 86.21,
+      "mean_specialists_active": 2.79,
+      "mean_compute_ms": 818.4,
+      "mean_routing_latency_ms": 0.091,
+      "routing_misses": {
+        "count": 7,
+        "pct": 12.07
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 39.7,
+        "maia": 55.2,
+        "otter": 53.4,
+        "dragon": 31.0
+      }
+    }
+  },
+  "test_results_sf_top1": {
+    "Stockfish Only": {
+      "router_name": "Stockfish Only",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 62.07,
+      "mean_specialists_active": 1.0,
+      "mean_compute_ms": 150.0,
+      "mean_routing_latency_ms": 0.0002,
+      "routing_misses": {
+        "count": 24,
+        "pct": 41.38
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 0.0,
+        "maia": 0.0,
+        "otter": 0.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed 4-Ensemble": {
+      "router_name": "Fixed 4-Ensemble",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 91.38,
+      "mean_specialists_active": 4.0,
+      "mean_compute_ms": 1430.0,
+      "mean_routing_latency_ms": 0.0002,
+      "routing_misses": {
+        "count": 3,
+        "pct": 5.17
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed Ensemble + Conditional Dragon": {
+      "router_name": "Fixed Ensemble + Conditional Dragon",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 91.38,
+      "mean_specialists_active": 4.33,
+      "mean_compute_ms": 1456.2,
+      "mean_routing_latency_ms": 0.0006,
+      "routing_misses": {
+        "count": 2,
+        "pct": 3.45
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 32.8
+      }
+    },
+    "Rule-Based Routing": {
+      "router_name": "Rule-Based Routing",
+      "is_learned": false,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 87.93,
+      "mean_specialists_active": 3.62,
+      "mean_compute_ms": 1226.4,
+      "mean_routing_latency_ms": 0.0013,
+      "routing_misses": {
+        "count": 6,
+        "pct": 10.34
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 58.6,
+        "maia": 98.3,
+        "otter": 86.2,
+        "dragon": 19.0
+      }
+    },
+    "Learned MoE Router": {
+      "router_name": "Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 89.66,
+      "mean_specialists_active": 4.14,
+      "mean_compute_ms": 1209.8,
+      "mean_routing_latency_ms": 0.0721,
+      "routing_misses": {
+        "count": 1,
+        "pct": 1.72
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 87.9,
+        "maia": 72.4,
+        "otter": 75.9,
+        "dragon": 77.6
+      }
+    },
+    "Sparse Learned MoE Router": {
+      "router_name": "Sparse Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 58,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 39.66,
+      "human_top3_match_pct": 86.21,
+      "mean_specialists_active": 2.79,
+      "mean_compute_ms": 818.4,
+      "mean_routing_latency_ms": 0.101,
+      "routing_misses": {
+        "count": 7,
+        "pct": 12.07
+      },
+      "quality_bands": {
+        "sound_le_25": 58,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 39.7,
+        "maia": 55.2,
+        "otter": 53.4,
+        "dragon": 31.0
+      }
+    }
+  },
+  "player_disjoint_results": {
+    "Stockfish Only": {
+      "router_name": "Stockfish Only",
+      "is_learned": false,
+      "sample_size": 51,
+      "mean_cpl": 0.0,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 0.0,
+      "human_top1_match_pct": 35.29,
+      "human_top3_match_pct": 60.78,
+      "mean_specialists_active": 1.0,
+      "mean_compute_ms": 150.0,
+      "mean_routing_latency_ms": 0.0002,
+      "routing_misses": {
+        "count": 21,
+        "pct": 41.18
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 0.0,
+        "maia": 0.0,
+        "otter": 0.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed 4-Ensemble": {
+      "router_name": "Fixed 4-Ensemble",
+      "is_learned": false,
+      "sample_size": 51,
+      "mean_cpl": 4.39,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 43.14,
+      "human_top1_match_pct": 29.41,
+      "human_top3_match_pct": 92.16,
+      "mean_specialists_active": 4.0,
+      "mean_compute_ms": 1430.0,
+      "mean_routing_latency_ms": 0.0002,
+      "routing_misses": {
+        "count": 2,
+        "pct": 3.92
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 0.0
+      }
+    },
+    "Fixed Ensemble + Conditional Dragon": {
+      "router_name": "Fixed Ensemble + Conditional Dragon",
+      "is_learned": false,
+      "sample_size": 51,
+      "mean_cpl": 4.39,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 43.14,
+      "human_top1_match_pct": 29.41,
+      "human_top3_match_pct": 92.16,
+      "mean_specialists_active": 4.31,
+      "mean_compute_ms": 1455.1,
+      "mean_routing_latency_ms": 0.0005,
+      "routing_misses": {
+        "count": 1,
+        "pct": 1.96
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 100.0,
+        "maia": 100.0,
+        "otter": 100.0,
+        "dragon": 31.4
+      }
+    },
+    "Rule-Based Routing": {
+      "router_name": "Rule-Based Routing",
+      "is_learned": false,
+      "sample_size": 51,
+      "mean_cpl": 4.37,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 41.18,
+      "human_top1_match_pct": 29.41,
+      "human_top3_match_pct": 88.24,
+      "mean_specialists_active": 3.65,
+      "mean_compute_ms": 1228.4,
+      "mean_routing_latency_ms": 0.0009,
+      "routing_misses": {
+        "count": 4,
+        "pct": 7.84
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 58.8,
+        "maia": 98.0,
+        "otter": 86.3,
+        "dragon": 21.6
+      }
+    },
+    "Learned MoE Router": {
+      "router_name": "Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 51,
+      "mean_cpl": 4.71,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 43.14,
+      "human_top1_match_pct": 29.41,
+      "human_top3_match_pct": 90.2,
+      "mean_specialists_active": 4.02,
+      "mean_compute_ms": 1168.6,
+      "mean_routing_latency_ms": 0.0989,
+      "routing_misses": {
+        "count": 1,
+        "pct": 1.96
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 86.3,
+        "maia": 68.6,
+        "otter": 72.5,
+        "dragon": 74.5
+      }
+    },
+    "Sparse Learned MoE Router": {
+      "router_name": "Sparse Learned MoE Router",
+      "is_learned": true,
+      "sample_size": 51,
+      "mean_cpl": 4.06,
+      "pct_sound": 100.0,
+      "sound_alternative_discovery_pct": 39.22,
+      "human_top1_match_pct": 29.41,
+      "human_top3_match_pct": 86.27,
+      "mean_specialists_active": 2.76,
+      "mean_compute_ms": 804.7,
+      "mean_routing_latency_ms": 0.0981,
+      "routing_misses": {
+        "count": 6,
+        "pct": 11.76
+      },
+      "quality_bands": {
+        "sound_le_25": 51,
+        "inaccuracy_25_75": 0,
+        "mistake_75_200": 0,
+        "blunder_gt_200": 0
+      },
+      "specialist_activation_pcts": {
+        "stockfish": 100.0,
+        "lc0": 39.2,
+        "maia": 52.9,
+        "otter": 52.9,
+        "dragon": 31.4
+      }
+    }
+  },
+  "stratified_breakdowns": {
+    "by_phase": {
+      "opening": {
+        "count": 12,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 7.0,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 58.33
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 5.0,
+          "pct_sound": 100.0,
+          "active_specialists": 2.67,
+          "sound_alt_pct": 41.67
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 7.0,
+          "pct_sound": 100.0,
+          "active_specialists": 4.42,
+          "sound_alt_pct": 58.33
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 7.0,
+          "pct_sound": 100.0,
+          "active_specialists": 2.83,
+          "sound_alt_pct": 58.33
+        }
+      },
+      "early_middlegame": {
+        "count": 30,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 3.23,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 40.0
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 3.23,
+          "pct_sound": 100.0,
+          "active_specialists": 3.87,
+          "sound_alt_pct": 40.0
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 3.77,
+          "pct_sound": 100.0,
+          "active_specialists": 4.1,
+          "sound_alt_pct": 40.0
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 2.67,
+          "pct_sound": 100.0,
+          "active_specialists": 2.73,
+          "sound_alt_pct": 33.33
+        }
+      },
+      "late_middlegame": {
+        "count": 8,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 1.25,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 25.0
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 1.25,
+          "pct_sound": 100.0,
+          "active_specialists": 3.88,
+          "sound_alt_pct": 25.0
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 1.25,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 25.0
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 1.25,
+          "pct_sound": 100.0,
+          "active_specialists": 2.75,
+          "sound_alt_pct": 25.0
+        }
+      },
+      "endgame": {
+        "count": 8,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 9.0,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 62.5
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 9.0,
+          "pct_sound": 100.0,
+          "active_specialists": 3.88,
+          "sound_alt_pct": 62.5
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 9.0,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 62.5
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 9.0,
+          "pct_sound": 100.0,
+          "active_specialists": 3.0,
+          "sound_alt_pct": 62.5
+        }
+      }
+    },
+    "by_source": {
+      "human_standard": {
+        "count": 43,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 4.81,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 44.19
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 4.79,
+          "pct_sound": 100.0,
+          "active_specialists": 3.63,
+          "sound_alt_pct": 41.86
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 4.63,
+          "pct_sound": 100.0,
+          "active_specialists": 4.16,
+          "sound_alt_pct": 41.86
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 4.42,
+          "pct_sound": 100.0,
+          "active_specialists": 2.79,
+          "sound_alt_pct": 39.53
+        }
+      },
+      "elite": {
+        "count": 9,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 6.0,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 55.56
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 3.44,
+          "pct_sound": 100.0,
+          "active_specialists": 3.67,
+          "sound_alt_pct": 44.44
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 8.67,
+          "pct_sound": 100.0,
+          "active_specialists": 5.0,
+          "sound_alt_pct": 66.67
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 6.0,
+          "pct_sound": 100.0,
+          "active_specialists": 3.0,
+          "sound_alt_pct": 55.56
+        }
+      },
+      "puzzle": {
+        "count": 6,
+        "Fixed 4-Ensemble": {
+          "mean_cpl": 0.33,
+          "pct_sound": 100.0,
+          "active_specialists": 4.0,
+          "sound_alt_pct": 33.33
+        },
+        "Rule-Based Routing": {
+          "mean_cpl": 0.33,
+          "pct_sound": 100.0,
+          "active_specialists": 3.5,
+          "sound_alt_pct": 33.33
+        },
+        "Learned MoE Router": {
+          "mean_cpl": 0.33,
+          "pct_sound": 100.0,
+          "active_specialists": 2.67,
+          "sound_alt_pct": 33.33
+        },
+        "Sparse Learned MoE Router": {
+          "mean_cpl": 0.33,
+          "pct_sound": 100.0,
+          "active_specialists": 2.5,
+          "sound_alt_pct": 33.33
+        }
+      }
+    }
+  },
+  "verdict": {
+    "decision": "NO-GO",
+    "rationale": "Learned routing failed predefined tolerances. Fixed ensemble or rule-based routing provides superior quality-compute stability without model complexity.",
+    "tolerances": {
+      "cpl_delta": {
+        "value": 0.28,
+        "limit": 1.5,
+        "passed": true
+      },
+      "soundness_pct": {
+        "value": 100.0,
+        "limit": 98.0,
+        "passed": true
+      },
+      "compute_reduction_pct": {
+        "value": -3.5,
+        "limit": 25.0,
+        "passed": false
+      },
+      "sound_alt_drop_pct": {
+        "value": 0.0,
+        "limit": 5.0,
+        "passed": true
+      },
+      "human_coverage_drop_pct": {
+        "value": 1.88,
+        "limit": 3.0,
+        "passed": true
+      }
+    },
+    "comparison_with_rule_based": {
+      "rule_active_specialists": 3.62,
+      "learned_active_specialists": 4.14,
+      "rule_mean_cpl": 4.12,
+      "learned_mean_cpl": 4.81,
+      "rule_sound_alt_pct": 41.38,
+      "learned_sound_alt_pct": 44.83
+    }
+  }
+}

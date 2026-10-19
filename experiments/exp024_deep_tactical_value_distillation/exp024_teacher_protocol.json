@@ -1,0 +1,18 @@
+{
+  "teacher_engine": "Stockfish 19 Universal",
+  "binary_path": "runtime\\engines\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+  "sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+  "engine_parameters": {
+    "Threads": 2,
+    "Hash": 128,
+    "benchmark_limit": "depth=15, time=0.05s, multipv=5",
+    "training_limit": "depth=12, time=0.03s, multipv=3",
+    "continuation_limit": "depth=10, time=0.02s"
+  },
+  "target_normalization": {
+    "formula": "v = tanh(score_cp / 400.0)",
+    "mate_score_convention": 10000.0,
+    "multi_ply_formula": "v_multi = 0.5 * tanh(root_cp / 400.0) + 0.5 * tanh(cont_cp / 400.0)"
+  },
+  "role_boundary": "External engine strictly for offline supervision and evaluation; zero inference-time runtime calls."
+}

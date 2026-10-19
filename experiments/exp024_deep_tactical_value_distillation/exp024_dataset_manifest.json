@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP-024-DEEP-TACTICAL-VALUE-DISTILLATION",
+  "timestamp": "2026-10-10T17:55:00+05:30",
+  "clean_held_out_benchmark": {
+    "path": "experiments\\exp024_deep_tactical_value_distillation\\data\\exp024_clean_held_out_benchmark.jsonl",
+    "sha256": "43d18e6f04eae8848e2408e6af80fd26a6e15f100523a114281929d80ff711c2",
+    "num_positions": 300,
+    "strata": {
+      "unseen_compositional_puzzles": 100,
+      "tactical_sacrifices": 50,
+      "forcing_lines": 50,
+      "quiet_strategic": 50,
+      "elite_human": 50
+    },
+    "leakage_verification": {
+      "historical_train_overlap": 0,
+      "historical_val_overlap": 0,
+      "historical_benchmark_overlap": 0,
+      "teacher_train_overlap": 0,
+      "teacher_val_overlap": 0
+    }
+  },
+  "teacher_datasets": {
+    "train": {
+      "path": "experiments\\exp024_deep_tactical_value_distillation\\data\\exp024_teacher_train.jsonl",
+      "sha256": "ccfd8d0053af810186829dc412a1b960f580b5c281e20676ba883c2764118c83",
+      "num_positions": 1760
+    },
+    "val": {
+      "path": "experiments\\exp024_deep_tactical_value_distillation\\data\\exp024_teacher_val.jsonl",
+      "sha256": "8691363ef6a23232ad1a4f00b17de10a54b83bdff89d659911962845784cd652",
+      "num_positions": 440
+    },
+    "target_formulations": [
+      "target_value_baseline (fixed 0.90)",
+      "target_value_deep_scalar (tanh(E_root / 400))",
+      "target_value_multi_ply (0.5 * tanh(E_root/400) + 0.5 * tanh(E_cont/400))",
+      "target_value_dispersion (candidate score stdev)"
+    ]
+  }
+}

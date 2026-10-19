@@ -1,0 +1,721 @@
+{
+  "candidate_file": "experiments/exp027/checkpoints/MOSAIC-v1-candidate-exp027.pt",
+  "file_size_bytes": 7788901,
+  "expected_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "observed_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "hash_verified": true,
+  "torch_version": "2.14.1+cpu",
+  "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "total_parameters": 1939078,
+  "module_breakdown": {
+    "backbone": {
+      "params": 759616,
+      "type": "BoardBackbone"
+    },
+    "router": {
+      "params": 1028,
+      "type": "Linear"
+    },
+    "experts": {
+      "params": 526336,
+      "type": "ModuleList"
+    },
+    "policy_head": {
+      "params": 619072,
+      "type": "PolicyHead"
+    },
+    "value_head": {
+      "params": 16513,
+      "type": "ValueHead"
+    },
+    "challenge_head": {
+      "params": 16513,
+      "type": "ChallengeHead"
+    }
+  },
+  "metadata_keys": [],
+  "extra_metadata": {},
+  "tensor_count": 82,
+  "tensor_shapes": {
+    "backbone.conv_in.weight": {
+      "shape": [
+        64,
+        18,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000328,
+      "std": 0.045759
+    },
+    "backbone.bn_in.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000027,
+      "std": 0.003415
+    },
+    "backbone.bn_in.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000178,
+      "std": 0.00308
+    },
+    "backbone.bn_in.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.003237,
+      "std": 0.065277
+    },
+    "backbone.bn_in.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.014283,
+      "std": 0.006663
+    },
+    "backbone.bn_in.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.0.conv1.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": -9.6e-05,
+      "std": 0.024272
+    },
+    "backbone.blocks.0.bn1.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000275,
+      "std": 0.003197
+    },
+    "backbone.blocks.0.bn1.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -9e-06,
+      "std": 0.003186
+    },
+    "backbone.blocks.0.bn1.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.018701,
+      "std": 0.180904
+    },
+    "backbone.blocks.0.bn1.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.156435,
+      "std": 0.068784
+    },
+    "backbone.blocks.0.bn1.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.0.conv2.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000132,
+      "std": 0.024264
+    },
+    "backbone.blocks.0.bn2.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.999678,
+      "std": 0.002783
+    },
+    "backbone.blocks.0.bn2.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000102,
+      "std": 0.003036
+    },
+    "backbone.blocks.0.bn2.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.027339,
+      "std": 0.221528
+    },
+    "backbone.blocks.0.bn2.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.174742,
+      "std": 0.066876
+    },
+    "backbone.blocks.0.bn2.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.1.conv1.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": 7e-06,
+      "std": 0.024281
+    },
+    "backbone.blocks.1.bn1.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.999679,
+      "std": 0.002684
+    },
+    "backbone.blocks.1.bn1.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -4.4e-05,
+      "std": 0.002763
+    },
+    "backbone.blocks.1.bn1.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.009438,
+      "std": 0.375276
+    },
+    "backbone.blocks.1.bn1.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.37145,
+      "std": 0.165538
+    },
+    "backbone.blocks.1.bn1.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.1.conv2.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000194,
+      "std": 0.02433
+    },
+    "backbone.blocks.1.bn2.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000344,
+      "std": 0.002834
+    },
+    "backbone.blocks.1.bn2.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.000314,
+      "std": 0.002988
+    },
+    "backbone.blocks.1.bn2.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.026994,
+      "std": 0.187784
+    },
+    "backbone.blocks.1.bn2.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.166734,
+      "std": 0.091942
+    },
+    "backbone.blocks.1.bn2.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.2.conv1.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": 9.5e-05,
+      "std": 0.024272
+    },
+    "backbone.blocks.2.bn1.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000127,
+      "std": 0.00303
+    },
+    "backbone.blocks.2.bn1.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 6.6e-05,
+      "std": 0.002839
+    },
+    "backbone.blocks.2.bn1.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.058234,
+      "std": 0.503671
+    },
+    "backbone.blocks.2.bn1.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.553818,
+      "std": 0.277519
+    },
+    "backbone.blocks.2.bn1.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.blocks.2.conv2.weight": {
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000204,
+      "std": 0.024289
+    },
+    "backbone.blocks.2.bn2.weight": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000165,
+      "std": 0.002623
+    },
+    "backbone.blocks.2.bn2.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 9.4e-05,
+      "std": 0.003032
+    },
+    "backbone.blocks.2.bn2.running_mean": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.043341,
+      "std": 0.20968
+    },
+    "backbone.blocks.2.bn2.running_var": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.151664,
+      "std": 0.081745
+    },
+    "backbone.blocks.2.bn2.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.conv_out.weight": {
+      "shape": [
+        32,
+        64,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.00147,
+      "std": 0.072085
+    },
+    "backbone.bn_out.weight": {
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.000222,
+      "std": 0.003223
+    },
+    "backbone.bn_out.bias": {
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000428,
+      "std": 0.002926
+    },
+    "backbone.bn_out.running_mean": {
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.094097,
+      "std": 0.5577
+    },
+    "backbone.bn_out.running_var": {
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.708117,
+      "std": 0.396053
+    },
+    "backbone.bn_out.num_batches_tracked": {
+      "shape": [],
+      "dtype": "torch.int64",
+      "mean": 1021.0,
+      "std": NaN
+    },
+    "backbone.fc.weight": {
+      "shape": [
+        256,
+        2048
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000237,
+      "std": 0.013109
+    },
+    "backbone.fc.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000537,
+      "std": 0.012996
+    },
+    "backbone.ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.999311,
+      "std": 0.00271
+    },
+    "backbone.ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000546,
+      "std": 0.002729
+    },
+    "router.weight": {
+      "shape": [
+        4,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.002314,
+      "std": 0.03591
+    },
+    "router.bias": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.024094,
+      "std": 0.03712
+    },
+    "experts.0.net.0.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.000188,
+      "std": 0.036171
+    },
+    "experts.0.net.0.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000297,
+      "std": 0.035498
+    },
+    "experts.0.net.2.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000229,
+      "std": 0.036238
+    },
+    "experts.0.net.2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000593,
+      "std": 0.035715
+    },
+    "experts.1.net.0.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000143,
+      "std": 0.036218
+    },
+    "experts.1.net.0.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.00012,
+      "std": 0.036346
+    },
+    "experts.1.net.2.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000209,
+      "std": 0.036209
+    },
+    "experts.1.net.2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.00148,
+      "std": 0.034273
+    },
+    "experts.2.net.0.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000193,
+      "std": 0.036219
+    },
+    "experts.2.net.0.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000135,
+      "std": 0.035963
+    },
+    "experts.2.net.2.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 1.7e-05,
+      "std": 0.036229
+    },
+    "experts.2.net.2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.00081,
+      "std": 0.037136
+    },
+    "experts.3.net.0.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000351,
+      "std": 0.036113
+    },
+    "experts.3.net.0.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000871,
+      "std": 0.036135
+    },
+    "experts.3.net.2.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 3.1e-05,
+      "std": 0.036144
+    },
+    "experts.3.net.2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.003707,
+      "std": 0.034012
+    },
+    "policy_head.net.0.weight": {
+      "shape": [
+        128,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000216,
+      "std": 0.043814
+    },
+    "policy_head.net.0.bias": {
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.003904,
+      "std": 0.038883
+    },
+    "policy_head.net.2.weight": {
+      "shape": [
+        4544,
+        128
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.036827,
+      "std": 0.069461
+    },
+    "policy_head.net.2.bias": {
+      "shape": [
+        4544
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.060225,
+      "std": 0.058255
+    },
+    "value_head.net.0.weight": {
+      "shape": [
+        64,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.001899,
+      "std": 0.037745
+    },
+    "value_head.net.0.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.0008,
+      "std": 0.033415
+    },
+    "value_head.net.2.weight": {
+      "shape": [
+        1,
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.009191,
+      "std": 0.063805
+    },
+    "value_head.net.2.bias": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.086141,
+      "std": NaN
+    },
+    "challenge_head.net.0.weight": {
+      "shape": [
+        64,
+        256
+      ],
+      "dtype": "torch.float32",
+      "mean": -0.000694,
+      "std": 0.035836
+    },
+    "challenge_head.net.0.bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.000371,
+      "std": 0.03399
+    },
+    "challenge_head.net.2.weight": {
+      "shape": [
+        1,
+        64
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.007165,
+      "std": 0.073123
+    },
+    "challenge_head.net.2.bias": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "mean": 0.017232,
+      "std": NaN
+    }
+  }
+}

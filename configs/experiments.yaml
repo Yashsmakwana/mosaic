@@ -1,0 +1,73 @@
+# MOSAIC Experiment Modes Configuration
+# Explicitly separates FAST iteration mode from publication-quality FULL research mode.
+
+modes:
+  fast:
+    name: "fast_iteration"
+    description: "Rapid iteration mode with reduced search budgets, small sample, and single canonical order"
+    sample_size: 10
+    permutation_mode: "canonical_only"  # Only 1 permutation [stockfish, lc0, maia, otter]
+    run_meta_evaluation: true
+    run_schema_validation: true
+    use_cache: true
+    allow_synthetic_fallback: false
+    budgets:
+      stockfish:
+        depth: 8
+        multipv: 3
+        threads: 2
+        hash_mb: 64
+        timeout_seconds: 5.0
+      lc0:
+        nodes: 15
+        multipv: 3
+        backend: "cuda-fp16"
+        timeout_seconds: 10.0
+      maia:
+        multipv: 3
+        device: "cpu"
+        self_elo: 1500
+        oppo_elo: 1500
+        timeout_seconds: 5.0
+      otter:
+        multipv: 3
+        device: "cpu"
+        history_window: 20
+        default_elo: 1500
+        time_control: "600+0"
+        timeout_seconds: 5.0
+
+  full:
+    name: "full_research"
+    description: "Publication-quality research mode with full search budgets, full sample, all 24 permutations"
+    sample_size: 100
+    permutation_mode: "all_24"          # All 24 permutations (4!)
+    run_meta_evaluation: true
+    run_schema_validation: true
+    use_cache: true
+    allow_synthetic_fallback: false
+    budgets:
+      stockfish:
+        depth: 15
+        multipv: 5
+        threads: 2
+        hash_mb: 128
+        timeout_seconds: 15.0
+      lc0:
+        nodes: 150
+        multipv: 5
+        backend: "cuda-fp16"
+        timeout_seconds: 25.0
+      maia:
+        multipv: 5
+        device: "cpu"
+        self_elo: 1500
+        oppo_elo: 1500
+        timeout_seconds: 10.0
+      otter:
+        multipv: 5
+        device: "cpu"
+        history_window: 20
+        default_elo: 1500
+        time_control: "600+0"
+        timeout_seconds: 10.0

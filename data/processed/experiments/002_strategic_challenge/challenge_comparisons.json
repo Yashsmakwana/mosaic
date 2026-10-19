@@ -1,0 +1,237 @@
+{
+  "category_comparison": {
+    "group_a_engine_optimal": {
+      "name": "Group A: Engine-Optimal (SF #1)",
+      "count": 100,
+      "cpl_mean": 0.0,
+      "cpl_median": 0.0,
+      "composite_challenge_mean": 0.2126,
+      "composite_challenge_median": 0.1702,
+      "challenge_d_constraint_mean": 0.1595,
+      "challenge_b_disruption_mean": 0.1755,
+      "challenge_e_tension_mean": 0.1791,
+      "challenge_a_uncertainty_mean": 0.4517,
+      "challenge_g_divergence_mean": 0.0014,
+      "direct_threats_mean": 0.48,
+      "king_zone_attacks_delta_mean": 0.23,
+      "gives_check_pct": 12.0,
+      "human_played_replication_rate": 36.0
+    },
+    "group_b_behavioral": {
+      "name": "Group B: Behavioral Top-1 (Maia/Otter #1, divergent)",
+      "count": 60,
+      "cpl_mean": 233.62,
+      "cpl_median": 37.0,
+      "composite_challenge_mean": 0.232,
+      "composite_challenge_median": 0.1946,
+      "challenge_d_constraint_mean": 0.1433,
+      "challenge_b_disruption_mean": 0.1783,
+      "challenge_e_tension_mean": 0.1692,
+      "challenge_a_uncertainty_mean": 0.4581,
+      "challenge_g_divergence_mean": 0.1898,
+      "direct_threats_mean": 0.48,
+      "king_zone_attacks_delta_mean": 0.3,
+      "gives_check_pct": 5.0,
+      "human_played_replication_rate": 43.33
+    },
+    "group_c_sound_alternatives": {
+      "name": "Group C: Strategically Sound Alternatives (CPL <= 25, non-SF#1)",
+      "count": 236,
+      "cpl_mean": 6.95,
+      "cpl_median": 1.0,
+      "composite_challenge_mean": 0.2016,
+      "composite_challenge_median": 0.1715,
+      "challenge_d_constraint_mean": 0.1294,
+      "challenge_b_disruption_mean": 0.1076,
+      "challenge_e_tension_mean": 0.1454,
+      "challenge_a_uncertainty_mean": 0.3928,
+      "challenge_g_divergence_mean": 0.0711,
+      "direct_threats_mean": 0.35,
+      "king_zone_attacks_delta_mean": 0.17,
+      "gives_check_pct": 7.63,
+      "human_played_replication_rate": 11.02
+    }
+  },
+  "valuable_mosaic_alternatives_sample": [
+    {
+      "position_id": "f19bcbbf56fb0938",
+      "fen": "1r1q1rk1/p4pp1/Bb1pb2p/5n2/3P4/P3BN1P/1P3PP1/R2Q1RK1 b - - 2 17",
+      "sf1_move": "f8e8",
+      "sf1_cpl": 0.0,
+      "sf1_challenge": 0.1922,
+      "alt_move": "f5e3",
+      "alt_sources": [
+        "stockfish",
+        "lc0",
+        "maia",
+        "otter"
+      ],
+      "alt_cpl": 16.0,
+      "alt_challenge": 0.5699,
+      "challenge_gain": 0.3777,
+      "alt_threats": 2,
+      "alt_gives_check": false
+    },
+    {
+      "position_id": "7f81acb145c41209",
+      "fen": "r2k1r2/ppp3p1/5n1p/4n3/4PBb1/1BN5/PPP2PPP/R4RK1 b - - 5 13",
+      "sf1_move": "f6d7",
+      "sf1_cpl": 0.0,
+      "sf1_challenge": 0.1195,
+      "alt_move": "e5f3",
+      "alt_sources": [
+        "otter"
+      ],
+      "alt_cpl": 0.0,
+      "alt_challenge": 0.4385,
+      "challenge_gain": 0.319,
+      "alt_threats": 0,
+      "alt_gives_check": true
+    },
+    {
+      "position_id": "ca3ce665e14f355e",
+      "fen": "4Rbnr/r2Q1ppp/k1n5/1p6/8/4B3/PP3PPP/R5K1 w - - 5 24",
+      "sf1_move": "d7c6",
+      "sf1_cpl": 0.0,
+      "sf1_challenge": 0.478,
+      "alt_move": "d7a7",
+      "alt_sources": [
+        "maia",
+        "otter"
+      ],
+      "alt_cpl": 0.0,
+      "alt_challenge": 0.7536,
+      "challenge_gain": 0.2756,
+      "alt_threats": 2,
+      "alt_gives_check": true
+    },
+    {
+      "position_id": "2397699f48bac367",
+      "fen": "5N2/8/7p/pp2kPp1/n3p1P1/P6r/8/2K5 b - - 1 47",
+      "sf1_move": "e4e3",
+      "sf1_cpl": 0.0,
+      "sf1_challenge": 0.106,
+      "alt_move": "h3c3",
+      "alt_sources": [
+        "stockfish"
+      ],
+      "alt_cpl": 12.0,
+      "alt_challenge": 0.4853,
+      "challenge_gain": 0.3793,
+      "alt_threats": 2,
+      "alt_gives_check": true
+    },
+    {
+      "position_id": "566cf817671798b8",
+      "fen": "r1bqk2r/ppp1bppp/2np1n2/8/2P5/P1N2N2/1P2PPPP/R1BQKB1R b KQkq - 0 7",
+      "sf1_move": "e8g8",
+      "sf1_cpl": 0.0,
+      "sf1_challenge": 0.0742,
+      "alt_move": "c6e5",
+      "alt_sources": [
+        "stockfish",
+        "lc0"
+      ],
+      "alt_cpl": 18.0,
+      "alt_challenge": 0.334,
+      "challenge_gain": 0.2598,
+      "alt_threats": 2,
+      "alt_gives_check": false
+    }
+  ],
+  "tactical_blunder_failure_cases_sample": [
+    {
+      "position_id": "2c02288326ee5655",
+      "fen": "4rr1k/1p2Np2/p2p2p1/2p1n3/2P1P3/2K2Pqp/PP6/R2Q1B1R w - - 8 29",
+      "blunder_move": "e7g6",
+      "blunder_sources": [
+        "stockfish",
+        "maia"
+      ],
+      "blunder_cpl": 740.0,
+      "blunder_challenge": 0.6731,
+      "blunder_threats": 2,
+      "blunder_gives_check": true
+    },
+    {
+      "position_id": "0a3dcc4d70538f98",
+      "fen": "3r4/1p1Brpk1/2n3p1/p1Q5/2P1P3/2K2P2/PP6/7R w - - 2 35",
+      "blunder_move": "c5d4",
+      "blunder_sources": [
+        "maia"
+      ],
+      "blunder_cpl": 1702.0,
+      "blunder_challenge": 0.554,
+      "blunder_threats": 1,
+      "blunder_gives_check": true
+    },
+    {
+      "position_id": "30ceb1a6bb46558c",
+      "fen": "r4r1k/1Q4p1/p6p/4n3/4p2q/3p2PB/PP3P1K/R4R2 b - - 0 31",
+      "blunder_move": "e5g4",
+      "blunder_sources": [
+        "maia",
+        "otter"
+      ],
+      "blunder_cpl": 599.0,
+      "blunder_challenge": 0.5815,
+      "blunder_threats": 1,
+      "blunder_gives_check": true
+    },
+    {
+      "position_id": "9b168471d7f13309",
+      "fen": "rn2kbnr/3b1ppp/p2pp3/1p1P4/4q3/1Q1BNN2/PP1B1PPP/R3K2R b KQkq - 1 12",
+      "blunder_move": "e4d3",
+      "blunder_sources": [
+        "stockfish",
+        "lc0"
+      ],
+      "blunder_cpl": 289.0,
+      "blunder_challenge": 0.6439,
+      "blunder_threats": 1,
+      "blunder_gives_check": false
+    },
+    {
+      "position_id": "9b168471d7f13309",
+      "fen": "rn2kbnr/3b1ppp/p2pp3/1p1P4/4q3/1Q1BNN2/PP1B1PPP/R3K2R b KQkq - 1 12",
+      "blunder_move": "e4f3",
+      "blunder_sources": [
+        "stockfish",
+        "lc0"
+      ],
+      "blunder_cpl": 294.0,
+      "blunder_challenge": 0.5632,
+      "blunder_threats": 0,
+      "blunder_gives_check": false
+    },
+    {
+      "position_id": "023a970db4ece264",
+      "fen": "r2k1bnr/2Nb1ppp/p7/1B2p3/3n4/1Q6/PP1B1PPP/R4RK1 w - - 3 18",
+      "blunder_move": "d2g5",
+      "blunder_sources": [
+        "stockfish",
+        "lc0"
+      ],
+      "blunder_cpl": 233.0,
+      "blunder_challenge": 0.6154,
+      "blunder_threats": 0,
+      "blunder_gives_check": true
+    },
+    {
+      "position_id": "6b5d35c50efa7f9c",
+      "fen": "rnb2bnr/p2k2pp/p7/5p2/8/1P1q4/1B1PQPPP/RN2K1NR w KQ - 2 13",
+      "blunder_move": "e2e4",
+      "blunder_sources": [
+        "lc0"
+      ],
+      "blunder_cpl": 2151.0,
+      "blunder_challenge": 0.5502,
+      "blunder_threats": 3,
+      "blunder_gives_check": false
+    }
+  ],
+  "summary_counts": {
+    "total_valuable_alternatives": 5,
+    "total_failure_cases": 7
+  }
+}

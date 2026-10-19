@@ -1,0 +1,17 @@
+benchmark,condition_id,condition_name,mean_latency_ms,p50_latency_ms,p90_latency_ms,p95_latency_ms,max_latency_ms,mean_total_nodes
+sealed_test,S0,Frozen_Baseline,100.84,101.02,158.23,174.84,294.07,83.3
+sealed_test,S1,Static_Heuristic_Ranker,0.59,0.45,1.21,2.01,2.67,0.0
+sealed_test,S2,Improved_Learned_Ranker,0.97,0.77,1.17,3.61,5.98,5.6
+sealed_test,S3,Confidence_Aware_Ranker,1.06,0.98,1.54,1.97,3.18,5.6
+sealed_test,S4a,Ranking_Only,0.64,0.6,1.0,1.09,1.33,5.6
+sealed_test,S4b,Ranking_Frozen_Search,15.27,15.31,24.71,27.15,37.03,83.3
+sealed_test,S4c,Ranking_Bounded_Minimax,63.03,58.52,101.19,117.75,215.0,115.6
+sealed_test,S5,Diagnostic_Oracle,0.11,0.08,0.24,0.37,0.56,0.0
+calibrated_historical,S0,Frozen_Baseline,100.2,92.47,158.51,185.79,359.81,85.6
+calibrated_historical,S1,Static_Heuristic_Ranker,0.56,0.43,0.98,1.89,3.15,0.0
+calibrated_historical,S2,Improved_Learned_Ranker,0.95,0.76,1.37,2.16,7.44,5.6
+calibrated_historical,S3,Confidence_Aware_Ranker,1.46,1.14,3.04,4.22,6.11,5.6
+calibrated_historical,S4a,Ranking_Only,0.89,0.72,1.24,2.77,4.5,5.6
+calibrated_historical,S4b,Ranking_Frozen_Search,15.42,15.17,25.79,28.0,49.43,85.6
+calibrated_historical,S4c,Ranking_Bounded_Minimax,59.39,58.72,93.45,110.58,138.59,118.2
+calibrated_historical,S5,Diagnostic_Oracle,0.11,0.07,0.25,0.36,0.59,0.0

@@ -1,0 +1,3321 @@
+{
+  "experiment": "MOSAIC Experiment 019",
+  "description": "Controlled Search Ablation and Distilled-Value Integration",
+  "timestamp": "2026-10-09T22:29:51.487566",
+  "total_runtime_s": 589.19,
+  "total_evaluations": 4140,
+  "configurations_evaluated": 9,
+  "benchmarks": {
+    "historical": {
+      "num_positions": 160,
+      "by_config": {
+        "cfg_baseline_neural_l0": {
+          "config_id": "cfg_baseline_neural_l0",
+          "config_name": "Neural Baseline L0 (SoftMoE, 0 search)",
+          "group": "baseline",
+          "description": "Direct policy network prior (greedy argmax, 1 forward pass, 0 search)",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1747.65,
+            "cpl_ci95_raw": [
+              1217.7,
+              2437.69
+            ],
+            "median_cpl": 315.0,
+            "capped_cpl_1000": 463.55,
+            "sound_moves_pct": 18.1,
+            "sound_ci95": [
+              0.12,
+              0.24
+            ],
+            "sound_alternatives_pct": 8.1,
+            "ref_top1_match_pct": 10.0,
+            "blunder_rate_200_pct": 58.1,
+            "mate_blunder_rate_1000_pct": 23.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 3.7,
+            "median_latency_ms": 3.45,
+            "p90_latency_ms": 4.06,
+            "p95_latency_ms": 4.35,
+            "mean_nodes_evaluated": 1.0,
+            "mean_quiescence_nodes": 0.0,
+            "mean_total_nodes": 1.0,
+            "mean_neural_forward_passes": 1.0,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 100.0,
+              "L1": 0.0,
+              "L2": 0.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 362.55,
+              "cpl_ci95_raw": [
+                268.55,
+                476.98
+              ],
+              "median_cpl": 237.5,
+              "capped_cpl_1000": 342.4,
+              "sound_moves_pct": 5.0,
+              "sound_ci95": [
+                0.0,
+                0.12
+              ],
+              "sound_alternatives_pct": 2.5,
+              "ref_top1_match_pct": 2.5,
+              "blunder_rate_200_pct": 55.0,
+              "mate_blunder_rate_1000_pct": 5.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 4.8,
+              "median_latency_ms": 3.68,
+              "p90_latency_ms": 4.38,
+              "p95_latency_ms": 7.12,
+              "mean_nodes_evaluated": 1.0,
+              "mean_quiescence_nodes": 0.0,
+              "mean_total_nodes": 1.0,
+              "mean_neural_forward_passes": 1.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 100.0,
+                "L1": 0.0,
+                "L2": 0.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 508.55,
+              "cpl_ci95_raw": [
+                203.08,
+                1055.46
+              ],
+              "median_cpl": 160.5,
+              "capped_cpl_1000": 282.12,
+              "sound_moves_pct": 30.0,
+              "sound_ci95": [
+                0.17,
+                0.43
+              ],
+              "sound_alternatives_pct": 20.0,
+              "ref_top1_match_pct": 10.0,
+              "blunder_rate_200_pct": 42.5,
+              "mate_blunder_rate_1000_pct": 5.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 3.21,
+              "median_latency_ms": 3.37,
+              "p90_latency_ms": 3.66,
+              "p95_latency_ms": 3.85,
+              "mean_nodes_evaluated": 1.0,
+              "mean_quiescence_nodes": 0.0,
+              "mean_total_nodes": 1.0,
+              "mean_neural_forward_passes": 1.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 100.0,
+                "L1": 0.0,
+                "L2": 0.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 4267.75,
+              "cpl_ci95_raw": [
+                2809.93,
+                5815.02
+              ],
+              "median_cpl": 1124.5,
+              "capped_cpl_1000": 834.23,
+              "sound_moves_pct": 5.0,
+              "sound_ci95": [
+                0.0,
+                0.12
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 5.0,
+              "blunder_rate_200_pct": 92.5,
+              "mate_blunder_rate_1000_pct": 62.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 3.45,
+              "median_latency_ms": 3.47,
+              "p90_latency_ms": 3.89,
+              "p95_latency_ms": 3.94,
+              "mean_nodes_evaluated": 1.0,
+              "mean_quiescence_nodes": 0.0,
+              "mean_total_nodes": 1.0,
+              "mean_neural_forward_passes": 1.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 100.0,
+                "L1": 0.0,
+                "L2": 0.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1851.75,
+              "cpl_ci95_raw": [
+                720.62,
+                3309.57
+              ],
+              "median_cpl": 143.5,
+              "capped_cpl_1000": 395.45,
+              "sound_moves_pct": 32.5,
+              "sound_ci95": [
+                0.2,
+                0.47
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 22.5,
+              "blunder_rate_200_pct": 42.5,
+              "mate_blunder_rate_1000_pct": 22.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 3.32,
+              "median_latency_ms": 3.36,
+              "p90_latency_ms": 4.07,
+              "p95_latency_ms": 4.15,
+              "mean_nodes_evaluated": 1.0,
+              "mean_quiescence_nodes": 0.0,
+              "mean_total_nodes": 1.0,
+              "mean_neural_forward_passes": 1.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 100.0,
+                "L1": 0.0,
+                "L2": 0.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 90.0
+          }
+        },
+        "cfg_2x2_A_tt_off_ext_off": {
+          "config_id": "cfg_2x2_A_tt_off_ext_off",
+          "config_name": "Factorial Cell A: TT OFF + Check Ext OFF",
+          "group": "factorial_2x2",
+          "description": "Factorial A: Base search with QS checks+captures, no TT, no check extensions",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1026.64,
+            "cpl_ci95_raw": [
+              617.84,
+              1484.35
+            ],
+            "median_cpl": 68.0,
+            "capped_cpl_1000": 300.47,
+            "sound_moves_pct": 43.8,
+            "sound_ci95": [
+              0.36,
+              0.52
+            ],
+            "sound_alternatives_pct": 11.9,
+            "ref_top1_match_pct": 31.9,
+            "blunder_rate_200_pct": 40.6,
+            "mate_blunder_rate_1000_pct": 12.5,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 158.2,
+            "median_latency_ms": 162.09,
+            "p90_latency_ms": 269.11,
+            "p95_latency_ms": 289.51,
+            "mean_nodes_evaluated": 14.33,
+            "mean_quiescence_nodes": 73.92,
+            "mean_total_nodes": 88.25,
+            "mean_neural_forward_passes": 14.33,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 318.8,
+              "cpl_ci95_raw": [
+                203.5,
+                441.53
+              ],
+              "median_cpl": 105.0,
+              "capped_cpl_1000": 301.35,
+              "sound_moves_pct": 27.5,
+              "sound_ci95": [
+                0.15,
+                0.4
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 17.5,
+              "blunder_rate_200_pct": 45.0,
+              "mate_blunder_rate_1000_pct": 7.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 162.04,
+              "median_latency_ms": 165.33,
+              "p90_latency_ms": 278.03,
+              "p95_latency_ms": 293.66,
+              "mean_nodes_evaluated": 15.18,
+              "mean_quiescence_nodes": 82.4,
+              "mean_total_nodes": 97.58,
+              "mean_neural_forward_passes": 15.18,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 154.53,
+              "cpl_ci95_raw": [
+                81.97,
+                241.93
+              ],
+              "median_cpl": 21.0,
+              "capped_cpl_1000": 152.8,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 22.5,
+              "mate_blunder_rate_1000_pct": 2.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 168.64,
+              "median_latency_ms": 170.91,
+              "p90_latency_ms": 282.13,
+              "p95_latency_ms": 295.52,
+              "mean_nodes_evaluated": 14.88,
+              "mean_quiescence_nodes": 74.03,
+              "mean_total_nodes": 88.9,
+              "mean_neural_forward_passes": 14.88,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2182.25,
+              "cpl_ci95_raw": [
+                1070.38,
+                3408.11
+              ],
+              "median_cpl": 492.5,
+              "capped_cpl_1000": 453.15,
+              "sound_moves_pct": 42.5,
+              "sound_ci95": [
+                0.28,
+                0.57
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 42.5,
+              "blunder_rate_200_pct": 57.5,
+              "mate_blunder_rate_1000_pct": 25.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 177.95,
+              "median_latency_ms": 176.55,
+              "p90_latency_ms": 238.53,
+              "p95_latency_ms": 250.06,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 91.1,
+              "mean_total_nodes": 106.38,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1451.0,
+              "cpl_ci95_raw": [
+                534.69,
+                2512.64
+              ],
+              "median_cpl": 9.5,
+              "capped_cpl_1000": 294.57,
+              "sound_moves_pct": 55.0,
+              "sound_ci95": [
+                0.4,
+                0.7
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 40.0,
+              "blunder_rate_200_pct": 37.5,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 124.18,
+              "median_latency_ms": 123.1,
+              "p90_latency_ms": 221.32,
+              "p95_latency_ms": 228.44,
+              "mean_nodes_evaluated": 12.0,
+              "mean_quiescence_nodes": 48.15,
+              "mean_total_nodes": 60.15,
+              "mean_neural_forward_passes": 12.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 85.0
+          }
+        },
+        "cfg_2x2_B_tt_on_ext_off": {
+          "config_id": "cfg_2x2_B_tt_on_ext_off",
+          "config_name": "Factorial Cell B: TT ON + Check Ext OFF",
+          "group": "factorial_2x2",
+          "description": "Factorial B: TT enabled (root-isolated clean table), check extensions OFF",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1023.22,
+            "cpl_ci95_raw": [
+              614.96,
+              1480.66
+            ],
+            "median_cpl": 68.0,
+            "capped_cpl_1000": 297.04,
+            "sound_moves_pct": 43.8,
+            "sound_ci95": [
+              0.36,
+              0.52
+            ],
+            "sound_alternatives_pct": 11.9,
+            "ref_top1_match_pct": 31.9,
+            "blunder_rate_200_pct": 40.0,
+            "mate_blunder_rate_1000_pct": 12.5,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 199.38,
+            "median_latency_ms": 216.08,
+            "p90_latency_ms": 356.45,
+            "p95_latency_ms": 366.0,
+            "mean_nodes_evaluated": 14.33,
+            "mean_quiescence_nodes": 73.57,
+            "mean_total_nodes": 87.9,
+            "mean_neural_forward_passes": 14.33,
+            "mean_tt_probes": 70.55,
+            "mean_tt_hits": 1.17,
+            "mean_tt_usable_hits": 1.16,
+            "mean_tt_cutoffs": 0.44,
+            "mean_tt_exact_hits": 0.04,
+            "mean_tt_lowerbound_cutoffs": 0.38,
+            "mean_tt_upperbound_cutoffs": 0.02,
+            "mean_evaluations_avoided": 0.44,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 305.1,
+              "cpl_ci95_raw": [
+                195.77,
+                428.59
+              ],
+              "median_cpl": 95.5,
+              "capped_cpl_1000": 287.65,
+              "sound_moves_pct": 27.5,
+              "sound_ci95": [
+                0.15,
+                0.4
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 17.5,
+              "blunder_rate_200_pct": 42.5,
+              "mate_blunder_rate_1000_pct": 7.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 232.52,
+              "median_latency_ms": 250.82,
+              "p90_latency_ms": 366.07,
+              "p95_latency_ms": 372.2,
+              "mean_nodes_evaluated": 15.18,
+              "mean_quiescence_nodes": 81.95,
+              "mean_total_nodes": 97.12,
+              "mean_neural_forward_passes": 15.18,
+              "mean_tt_probes": 78.7,
+              "mean_tt_hits": 1.77,
+              "mean_tt_usable_hits": 1.77,
+              "mean_tt_cutoffs": 0.47,
+              "mean_tt_exact_hits": 0.1,
+              "mean_tt_lowerbound_cutoffs": 0.35,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.47,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 154.53,
+              "cpl_ci95_raw": [
+                81.97,
+                241.93
+              ],
+              "median_cpl": 21.0,
+              "capped_cpl_1000": 152.8,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 22.5,
+              "mate_blunder_rate_1000_pct": 2.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 204.78,
+              "median_latency_ms": 230.08,
+              "p90_latency_ms": 365.07,
+              "p95_latency_ms": 386.1,
+              "mean_nodes_evaluated": 14.88,
+              "mean_quiescence_nodes": 73.4,
+              "mean_total_nodes": 88.28,
+              "mean_neural_forward_passes": 14.88,
+              "mean_tt_probes": 70.67,
+              "mean_tt_hits": 1.27,
+              "mean_tt_usable_hits": 1.25,
+              "mean_tt_cutoffs": 0.88,
+              "mean_tt_exact_hits": 0.05,
+              "mean_tt_lowerbound_cutoffs": 0.8,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.88,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2182.25,
+              "cpl_ci95_raw": [
+                1070.38,
+                3408.11
+              ],
+              "median_cpl": 492.5,
+              "capped_cpl_1000": 453.15,
+              "sound_moves_pct": 42.5,
+              "sound_ci95": [
+                0.28,
+                0.57
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 42.5,
+              "blunder_rate_200_pct": 57.5,
+              "mate_blunder_rate_1000_pct": 25.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 219.34,
+              "median_latency_ms": 227.47,
+              "p90_latency_ms": 317.23,
+              "p95_latency_ms": 349.32,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 90.78,
+              "mean_total_nodes": 106.05,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 86.17,
+              "mean_tt_hits": 0.78,
+              "mean_tt_usable_hits": 0.78,
+              "mean_tt_cutoffs": 0.38,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.33,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.38,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1451.0,
+              "cpl_ci95_raw": [
+                534.69,
+                2512.64
+              ],
+              "median_cpl": 9.5,
+              "capped_cpl_1000": 294.57,
+              "sound_moves_pct": 55.0,
+              "sound_ci95": [
+                0.4,
+                0.7
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 40.0,
+              "blunder_rate_200_pct": 37.5,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 140.89,
+              "median_latency_ms": 141.59,
+              "p90_latency_ms": 287.03,
+              "p95_latency_ms": 315.58,
+              "mean_nodes_evaluated": 12.0,
+              "mean_quiescence_nodes": 48.15,
+              "mean_total_nodes": 60.15,
+              "mean_neural_forward_passes": 12.0,
+              "mean_tt_probes": 46.65,
+              "mean_tt_hits": 0.85,
+              "mean_tt_usable_hits": 0.85,
+              "mean_tt_cutoffs": 0.05,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.05,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.05,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 85.0
+          }
+        },
+        "cfg_2x2_C_tt_off_ext_on": {
+          "config_id": "cfg_2x2_C_tt_off_ext_on",
+          "config_name": "Factorial Cell C: TT OFF + Check Ext ON",
+          "group": "factorial_2x2",
+          "description": "Factorial C: Check extensions enabled (+2 plies on checking lines), TT OFF",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1095.49,
+            "cpl_ci95_raw": [
+              666.84,
+              1556.44
+            ],
+            "median_cpl": 77.0,
+            "capped_cpl_1000": 315.21,
+            "sound_moves_pct": 43.1,
+            "sound_ci95": [
+              0.36,
+              0.51
+            ],
+            "sound_alternatives_pct": 11.9,
+            "ref_top1_match_pct": 31.2,
+            "blunder_rate_200_pct": 41.9,
+            "mate_blunder_rate_1000_pct": 13.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 103.9,
+            "median_latency_ms": 106.56,
+            "p90_latency_ms": 180.78,
+            "p95_latency_ms": 196.36,
+            "mean_nodes_evaluated": 14.33,
+            "mean_quiescence_nodes": 74.77,
+            "mean_total_nodes": 89.1,
+            "mean_neural_forward_passes": 14.33,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 15.34,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 327.12,
+              "cpl_ci95_raw": [
+                213.56,
+                454.59
+              ],
+              "median_cpl": 110.5,
+              "capped_cpl_1000": 309.68,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.38
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 15.0,
+              "blunder_rate_200_pct": 45.0,
+              "mate_blunder_rate_1000_pct": 7.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 124.47,
+              "median_latency_ms": 129.23,
+              "p90_latency_ms": 191.6,
+              "p95_latency_ms": 199.72,
+              "mean_nodes_evaluated": 15.18,
+              "mean_quiescence_nodes": 82.55,
+              "mean_total_nodes": 97.72,
+              "mean_neural_forward_passes": 15.18,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 14.62,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 400.12,
+              "cpl_ci95_raw": [
+                115.17,
+                890.76
+              ],
+              "median_cpl": 23.5,
+              "capped_cpl_1000": 191.82,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 27.5,
+              "mate_blunder_rate_1000_pct": 5.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 104.97,
+              "median_latency_ms": 124.33,
+              "p90_latency_ms": 185.02,
+              "p95_latency_ms": 200.34,
+              "mean_nodes_evaluated": 14.88,
+              "mean_quiescence_nodes": 74.53,
+              "mean_total_nodes": 89.4,
+              "mean_neural_forward_passes": 14.88,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 12.97,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2185.88,
+              "cpl_ci95_raw": [
+                1075.02,
+                3400.12
+              ],
+              "median_cpl": 464.0,
+              "capped_cpl_1000": 446.95,
+              "sound_moves_pct": 45.0,
+              "sound_ci95": [
+                0.33,
+                0.6
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 45.0,
+              "blunder_rate_200_pct": 55.0,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 111.34,
+              "median_latency_ms": 110.17,
+              "p90_latency_ms": 169.78,
+              "p95_latency_ms": 173.19,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 91.7,
+              "mean_total_nodes": 106.97,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 22.45,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1468.83,
+              "cpl_ci95_raw": [
+                552.48,
+                2538.9
+              ],
+              "median_cpl": 12.0,
+              "capped_cpl_1000": 312.4,
+              "sound_moves_pct": 52.5,
+              "sound_ci95": [
+                0.38,
+                0.68
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 37.5,
+              "blunder_rate_200_pct": 40.0,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 74.81,
+              "median_latency_ms": 74.56,
+              "p90_latency_ms": 146.73,
+              "p95_latency_ms": 172.62,
+              "mean_nodes_evaluated": 12.0,
+              "mean_quiescence_nodes": 50.3,
+              "mean_total_nodes": 62.3,
+              "mean_neural_forward_passes": 12.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 11.32,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 85.0
+          }
+        },
+        "cfg_2x2_D_tt_on_ext_on": {
+          "config_id": "cfg_2x2_D_tt_on_ext_on",
+          "config_name": "Factorial Cell D: TT ON + Check Ext ON (Clean TT)",
+          "group": "factorial_2x2",
+          "description": "Factorial D: Both TT and Check Extensions enabled with clean TT per root position",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1095.49,
+            "cpl_ci95_raw": [
+              666.84,
+              1556.44
+            ],
+            "median_cpl": 77.0,
+            "capped_cpl_1000": 315.21,
+            "sound_moves_pct": 43.1,
+            "sound_ci95": [
+              0.36,
+              0.51
+            ],
+            "sound_alternatives_pct": 11.9,
+            "ref_top1_match_pct": 31.2,
+            "blunder_rate_200_pct": 41.9,
+            "mate_blunder_rate_1000_pct": 13.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 198.49,
+            "median_latency_ms": 207.11,
+            "p90_latency_ms": 353.43,
+            "p95_latency_ms": 375.89,
+            "mean_nodes_evaluated": 14.33,
+            "mean_quiescence_nodes": 74.49,
+            "mean_total_nodes": 88.82,
+            "mean_neural_forward_passes": 14.33,
+            "mean_tt_probes": 71.34,
+            "mean_tt_hits": 1.14,
+            "mean_tt_usable_hits": 1.13,
+            "mean_tt_cutoffs": 0.47,
+            "mean_tt_exact_hits": 0.04,
+            "mean_tt_lowerbound_cutoffs": 0.4,
+            "mean_tt_upperbound_cutoffs": 0.03,
+            "mean_evaluations_avoided": 0.47,
+            "mean_check_extensions": 15.37,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 327.12,
+              "cpl_ci95_raw": [
+                213.56,
+                454.59
+              ],
+              "median_cpl": 110.5,
+              "capped_cpl_1000": 309.68,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.38
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 15.0,
+              "blunder_rate_200_pct": 45.0,
+              "mate_blunder_rate_1000_pct": 7.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 232.42,
+              "median_latency_ms": 245.43,
+              "p90_latency_ms": 376.46,
+              "p95_latency_ms": 383.92,
+              "mean_nodes_evaluated": 15.18,
+              "mean_quiescence_nodes": 82.3,
+              "mean_total_nodes": 97.47,
+              "mean_neural_forward_passes": 15.18,
+              "mean_tt_probes": 79.0,
+              "mean_tt_hits": 1.65,
+              "mean_tt_usable_hits": 1.65,
+              "mean_tt_cutoffs": 0.5,
+              "mean_tt_exact_hits": 0.07,
+              "mean_tt_lowerbound_cutoffs": 0.4,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.5,
+              "mean_check_extensions": 14.65,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 400.12,
+              "cpl_ci95_raw": [
+                115.17,
+                890.76
+              ],
+              "median_cpl": 23.5,
+              "capped_cpl_1000": 191.82,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 27.5,
+              "mate_blunder_rate_1000_pct": 5.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 201.0,
+              "median_latency_ms": 237.04,
+              "p90_latency_ms": 370.01,
+              "p95_latency_ms": 386.71,
+              "mean_nodes_evaluated": 14.88,
+              "mean_quiescence_nodes": 73.97,
+              "mean_total_nodes": 88.85,
+              "mean_neural_forward_passes": 14.88,
+              "mean_tt_probes": 71.12,
+              "mean_tt_hits": 1.23,
+              "mean_tt_usable_hits": 1.18,
+              "mean_tt_cutoffs": 0.85,
+              "mean_tt_exact_hits": 0.07,
+              "mean_tt_lowerbound_cutoffs": 0.72,
+              "mean_tt_upperbound_cutoffs": 0.05,
+              "mean_evaluations_avoided": 0.85,
+              "mean_check_extensions": 12.97,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2185.88,
+              "cpl_ci95_raw": [
+                1075.02,
+                3400.12
+              ],
+              "median_cpl": 464.0,
+              "capped_cpl_1000": 446.95,
+              "sound_moves_pct": 45.0,
+              "sound_ci95": [
+                0.33,
+                0.6
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 45.0,
+              "blunder_rate_200_pct": 55.0,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 219.55,
+              "median_latency_ms": 217.2,
+              "p90_latency_ms": 306.41,
+              "p95_latency_ms": 325.79,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 91.38,
+              "mean_total_nodes": 106.65,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 86.72,
+              "mean_tt_hits": 0.82,
+              "mean_tt_usable_hits": 0.82,
+              "mean_tt_cutoffs": 0.45,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.4,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.45,
+              "mean_check_extensions": 22.45,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1468.83,
+              "cpl_ci95_raw": [
+                552.48,
+                2538.9
+              ],
+              "median_cpl": 12.0,
+              "capped_cpl_1000": 312.4,
+              "sound_moves_pct": 52.5,
+              "sound_ci95": [
+                0.38,
+                0.68
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 37.5,
+              "blunder_rate_200_pct": 40.0,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 141.01,
+              "median_latency_ms": 139.42,
+              "p90_latency_ms": 291.11,
+              "p95_latency_ms": 307.93,
+              "mean_nodes_evaluated": 12.0,
+              "mean_quiescence_nodes": 50.3,
+              "mean_total_nodes": 62.3,
+              "mean_neural_forward_passes": 12.0,
+              "mean_tt_probes": 48.52,
+              "mean_tt_hits": 0.88,
+              "mean_tt_usable_hits": 0.88,
+              "mean_tt_cutoffs": 0.07,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.07,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.07,
+              "mean_check_extensions": 11.4,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 85.0
+          }
+        },
+        "cfg_distill_val_tt_on_ext_on": {
+          "config_id": "cfg_distill_val_tt_on_ext_on",
+          "config_name": "Distilled Value: TT ON + Check Ext ON (Clean TT)",
+          "group": "distillation",
+          "description": "Value-distilled model combined with full search (TT ON + Check Ext ON, clean table)",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1206.49,
+            "cpl_ci95_raw": [
+              720.64,
+              1746.58
+            ],
+            "median_cpl": 60.5,
+            "capped_cpl_1000": 292.64,
+            "sound_moves_pct": 46.2,
+            "sound_ci95": [
+              0.39,
+              0.54
+            ],
+            "sound_alternatives_pct": 11.2,
+            "ref_top1_match_pct": 35.0,
+            "blunder_rate_200_pct": 38.8,
+            "mate_blunder_rate_1000_pct": 13.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 247.69,
+            "median_latency_ms": 260.37,
+            "p90_latency_ms": 394.6,
+            "p95_latency_ms": 412.96,
+            "mean_nodes_evaluated": 14.37,
+            "mean_quiescence_nodes": 65.8,
+            "mean_total_nodes": 80.17,
+            "mean_neural_forward_passes": 14.37,
+            "mean_tt_probes": 63.36,
+            "mean_tt_hits": 1.13,
+            "mean_tt_usable_hits": 1.12,
+            "mean_tt_cutoffs": 0.46,
+            "mean_tt_exact_hits": 0.03,
+            "mean_tt_lowerbound_cutoffs": 0.42,
+            "mean_tt_upperbound_cutoffs": 0.01,
+            "mean_evaluations_avoided": 0.46,
+            "mean_check_extensions": 14.66,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 348.02,
+              "cpl_ci95_raw": [
+                226.83,
+                477.62
+              ],
+              "median_cpl": 210.5,
+              "capped_cpl_1000": 322.3,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.4
+              ],
+              "sound_alternatives_pct": 5.0,
+              "ref_top1_match_pct": 20.0,
+              "blunder_rate_200_pct": 50.0,
+              "mate_blunder_rate_1000_pct": 10.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 281.35,
+              "median_latency_ms": 294.32,
+              "p90_latency_ms": 420.32,
+              "p95_latency_ms": 457.35,
+              "mean_nodes_evaluated": 15.2,
+              "mean_quiescence_nodes": 76.62,
+              "mean_total_nodes": 91.83,
+              "mean_neural_forward_passes": 15.2,
+              "mean_tt_probes": 73.83,
+              "mean_tt_hits": 1.75,
+              "mean_tt_usable_hits": 1.75,
+              "mean_tt_cutoffs": 0.42,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.4,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.42,
+              "mean_check_extensions": 15.82,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 154.43,
+              "cpl_ci95_raw": [
+                78.54,
+                244.38
+              ],
+              "median_cpl": 11.0,
+              "capped_cpl_1000": 152.7,
+              "sound_moves_pct": 52.5,
+              "sound_ci95": [
+                0.38,
+                0.7
+              ],
+              "sound_alternatives_pct": 25.0,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 20.0,
+              "mate_blunder_rate_1000_pct": 2.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 237.68,
+              "median_latency_ms": 260.44,
+              "p90_latency_ms": 399.24,
+              "p95_latency_ms": 409.09,
+              "mean_nodes_evaluated": 14.9,
+              "mean_quiescence_nodes": 58.45,
+              "mean_total_nodes": 73.35,
+              "mean_neural_forward_passes": 14.9,
+              "mean_tt_probes": 56.85,
+              "mean_tt_hits": 1.57,
+              "mean_tt_usable_hits": 1.55,
+              "mean_tt_cutoffs": 0.82,
+              "mean_tt_exact_hits": 0.05,
+              "mean_tt_lowerbound_cutoffs": 0.75,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.82,
+              "mean_check_extensions": 11.6,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2381.03,
+              "cpl_ci95_raw": [
+                1131.3,
+                3674.32
+              ],
+              "median_cpl": 329.0,
+              "capped_cpl_1000": 435.07,
+              "sound_moves_pct": 47.5,
+              "sound_ci95": [
+                0.33,
+                0.62
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 47.5,
+              "blunder_rate_200_pct": 52.5,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 288.14,
+              "median_latency_ms": 277.13,
+              "p90_latency_ms": 394.76,
+              "p95_latency_ms": 408.19,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 85.47,
+              "mean_total_nodes": 100.75,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 81.4,
+              "mean_tt_hits": 0.8,
+              "mean_tt_usable_hits": 0.78,
+              "mean_tt_cutoffs": 0.4,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.38,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.4,
+              "mean_check_extensions": 21.68,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1942.47,
+              "cpl_ci95_raw": [
+                650.0,
+                3464.24
+              ],
+              "median_cpl": 3.0,
+              "capped_cpl_1000": 260.48,
+              "sound_moves_pct": 60.0,
+              "sound_ci95": [
+                0.45,
+                0.75
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 45.0,
+              "blunder_rate_200_pct": 32.5,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 183.59,
+              "median_latency_ms": 184.03,
+              "p90_latency_ms": 324.14,
+              "p95_latency_ms": 364.19,
+              "mean_nodes_evaluated": 12.1,
+              "mean_quiescence_nodes": 42.65,
+              "mean_total_nodes": 54.75,
+              "mean_neural_forward_passes": 12.1,
+              "mean_tt_probes": 41.38,
+              "mean_tt_hits": 0.4,
+              "mean_tt_usable_hits": 0.4,
+              "mean_tt_cutoffs": 0.17,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.15,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.17,
+              "mean_check_extensions": 9.53,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 10,
+            "pair_discrimination_accuracy_pct": 50.0,
+            "pair_accuracy_pct": 50.0,
+            "refuted_move_avoidance_pct": 75.0
+          }
+        },
+        "cfg_distill_val_tt_off_ext_on": {
+          "config_id": "cfg_distill_val_tt_off_ext_on",
+          "config_name": "Distilled Value: TT OFF + Check Ext ON",
+          "group": "distillation",
+          "description": "Value-distilled model with Check Ext ON but TT OFF to isolate search-distillation interaction",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1206.49,
+            "cpl_ci95_raw": [
+              720.64,
+              1746.58
+            ],
+            "median_cpl": 60.5,
+            "capped_cpl_1000": 292.64,
+            "sound_moves_pct": 46.2,
+            "sound_ci95": [
+              0.39,
+              0.54
+            ],
+            "sound_alternatives_pct": 11.2,
+            "ref_top1_match_pct": 35.0,
+            "blunder_rate_200_pct": 38.8,
+            "mate_blunder_rate_1000_pct": 13.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 89.59,
+            "median_latency_ms": 95.15,
+            "p90_latency_ms": 148.16,
+            "p95_latency_ms": 162.92,
+            "mean_nodes_evaluated": 14.37,
+            "mean_quiescence_nodes": 65.91,
+            "mean_total_nodes": 80.28,
+            "mean_neural_forward_passes": 14.37,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 14.63,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 348.02,
+              "cpl_ci95_raw": [
+                226.83,
+                477.62
+              ],
+              "median_cpl": 210.5,
+              "capped_cpl_1000": 322.3,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.4
+              ],
+              "sound_alternatives_pct": 5.0,
+              "ref_top1_match_pct": 20.0,
+              "blunder_rate_200_pct": 50.0,
+              "mate_blunder_rate_1000_pct": 10.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 108.45,
+              "median_latency_ms": 119.89,
+              "p90_latency_ms": 155.55,
+              "p95_latency_ms": 181.76,
+              "mean_nodes_evaluated": 15.2,
+              "mean_quiescence_nodes": 76.72,
+              "mean_total_nodes": 91.92,
+              "mean_neural_forward_passes": 15.2,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 15.78,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 154.43,
+              "cpl_ci95_raw": [
+                78.54,
+                244.38
+              ],
+              "median_cpl": 11.0,
+              "capped_cpl_1000": 152.7,
+              "sound_moves_pct": 52.5,
+              "sound_ci95": [
+                0.38,
+                0.7
+              ],
+              "sound_alternatives_pct": 25.0,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 20.0,
+              "mate_blunder_rate_1000_pct": 2.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 77.5,
+              "median_latency_ms": 73.62,
+              "p90_latency_ms": 143.62,
+              "p95_latency_ms": 156.14,
+              "mean_nodes_evaluated": 14.9,
+              "mean_quiescence_nodes": 58.6,
+              "mean_total_nodes": 73.5,
+              "mean_neural_forward_passes": 14.9,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 11.62,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2381.03,
+              "cpl_ci95_raw": [
+                1131.3,
+                3674.32
+              ],
+              "median_cpl": 329.0,
+              "capped_cpl_1000": 435.07,
+              "sound_moves_pct": 47.5,
+              "sound_ci95": [
+                0.33,
+                0.62
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 47.5,
+              "blunder_rate_200_pct": 52.5,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 106.48,
+              "median_latency_ms": 109.21,
+              "p90_latency_ms": 160.08,
+              "p95_latency_ms": 162.95,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 85.5,
+              "mean_total_nodes": 100.78,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 21.65,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1942.47,
+              "cpl_ci95_raw": [
+                650.0,
+                3464.24
+              ],
+              "median_cpl": 3.0,
+              "capped_cpl_1000": 260.48,
+              "sound_moves_pct": 60.0,
+              "sound_ci95": [
+                0.45,
+                0.75
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 45.0,
+              "blunder_rate_200_pct": 32.5,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 65.93,
+              "median_latency_ms": 61.56,
+              "p90_latency_ms": 130.54,
+              "p95_latency_ms": 134.13,
+              "mean_nodes_evaluated": 12.1,
+              "mean_quiescence_nodes": 42.83,
+              "mean_total_nodes": 54.92,
+              "mean_neural_forward_passes": 12.1,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 9.47,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 10,
+            "pair_discrimination_accuracy_pct": 50.0,
+            "pair_accuracy_pct": 50.0,
+            "refuted_move_avoidance_pct": 75.0
+          }
+        },
+        "cfg_distill_val_tt_off_ext_off": {
+          "config_id": "cfg_distill_val_tt_off_ext_off",
+          "config_name": "Distilled Value: TT OFF + Check Ext OFF",
+          "group": "distillation",
+          "description": "Value-distilled model in base search (no TT, no extensions) to measure pure value contribution",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1209.91,
+            "cpl_ci95_raw": [
+              730.85,
+              1752.77
+            ],
+            "median_cpl": 68.0,
+            "capped_cpl_1000": 294.77,
+            "sound_moves_pct": 45.0,
+            "sound_ci95": [
+              0.38,
+              0.53
+            ],
+            "sound_alternatives_pct": 10.6,
+            "ref_top1_match_pct": 34.4,
+            "blunder_rate_200_pct": 39.4,
+            "mate_blunder_rate_1000_pct": 14.4,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 88.96,
+            "median_latency_ms": 91.08,
+            "p90_latency_ms": 154.51,
+            "p95_latency_ms": 170.54,
+            "mean_nodes_evaluated": 14.37,
+            "mean_quiescence_nodes": 64.89,
+            "mean_total_nodes": 79.26,
+            "mean_neural_forward_passes": 14.37,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 351.32,
+              "cpl_ci95_raw": [
+                228.85,
+                487.81
+              ],
+              "median_cpl": 210.5,
+              "capped_cpl_1000": 324.05,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.4
+              ],
+              "sound_alternatives_pct": 5.0,
+              "ref_top1_match_pct": 20.0,
+              "blunder_rate_200_pct": 50.0,
+              "mate_blunder_rate_1000_pct": 12.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 104.26,
+              "median_latency_ms": 114.95,
+              "p90_latency_ms": 172.69,
+              "p95_latency_ms": 177.62,
+              "mean_nodes_evaluated": 15.2,
+              "mean_quiescence_nodes": 75.62,
+              "mean_total_nodes": 90.83,
+              "mean_neural_forward_passes": 15.2,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 155.72,
+              "cpl_ci95_raw": [
+                79.51,
+                244.42
+              ],
+              "median_cpl": 21.0,
+              "capped_cpl_1000": 154.0,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 20.0,
+              "mate_blunder_rate_1000_pct": 2.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 81.38,
+              "median_latency_ms": 82.75,
+              "p90_latency_ms": 151.93,
+              "p95_latency_ms": 165.01,
+              "mean_nodes_evaluated": 14.9,
+              "mean_quiescence_nodes": 58.4,
+              "mean_total_nodes": 73.3,
+              "mean_neural_forward_passes": 14.9,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2407.93,
+              "cpl_ci95_raw": [
+                1179.74,
+                3693.76
+              ],
+              "median_cpl": 481.5,
+              "capped_cpl_1000": 458.38,
+              "sound_moves_pct": 42.5,
+              "sound_ci95": [
+                0.28,
+                0.57
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 42.5,
+              "blunder_rate_200_pct": 57.5,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 109.52,
+              "median_latency_ms": 111.76,
+              "p90_latency_ms": 155.48,
+              "p95_latency_ms": 161.29,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 85.08,
+              "mean_total_nodes": 100.35,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1924.65,
+              "cpl_ci95_raw": [
+                623.49,
+                3462.13
+              ],
+              "median_cpl": 0.5,
+              "capped_cpl_1000": 242.65,
+              "sound_moves_pct": 62.5,
+              "sound_ci95": [
+                0.47,
+                0.75
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 47.5,
+              "blunder_rate_200_pct": 30.0,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 60.68,
+              "median_latency_ms": 57.69,
+              "p90_latency_ms": 112.61,
+              "p95_latency_ms": 123.05,
+              "mean_nodes_evaluated": 12.1,
+              "mean_quiescence_nodes": 40.48,
+              "mean_total_nodes": 52.58,
+              "mean_neural_forward_passes": 12.1,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 10,
+            "pair_discrimination_accuracy_pct": 50.0,
+            "pair_accuracy_pct": 50.0,
+            "refuted_move_avoidance_pct": 75.0
+          }
+        },
+        "cfg_warm_tt_diagnostic": {
+          "config_id": "cfg_warm_tt_diagnostic",
+          "config_name": "Warm Table Diagnostic: TT ON + Ext ON (Persistent Table)",
+          "group": "diagnostic",
+          "description": "Diagnostic replicating Exp 018: TT is preserved across all positions without clearing",
+          "overall": {
+            "num_positions": 160,
+            "mean_cpl_raw": 1095.49,
+            "cpl_ci95_raw": [
+              666.84,
+              1556.44
+            ],
+            "median_cpl": 77.0,
+            "capped_cpl_1000": 315.21,
+            "sound_moves_pct": 43.1,
+            "sound_ci95": [
+              0.36,
+              0.51
+            ],
+            "sound_alternatives_pct": 11.9,
+            "ref_top1_match_pct": 31.2,
+            "blunder_rate_200_pct": 41.9,
+            "mate_blunder_rate_1000_pct": 13.8,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 194.82,
+            "median_latency_ms": 204.31,
+            "p90_latency_ms": 334.45,
+            "p95_latency_ms": 362.46,
+            "mean_nodes_evaluated": 14.33,
+            "mean_quiescence_nodes": 74.42,
+            "mean_total_nodes": 88.76,
+            "mean_neural_forward_passes": 14.33,
+            "mean_tt_probes": 71.28,
+            "mean_tt_hits": 1.19,
+            "mean_tt_usable_hits": 1.16,
+            "mean_tt_cutoffs": 0.49,
+            "mean_tt_exact_hits": 0.05,
+            "mean_tt_lowerbound_cutoffs": 0.41,
+            "mean_tt_upperbound_cutoffs": 0.03,
+            "mean_evaluations_avoided": 0.49,
+            "mean_check_extensions": 15.35,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "track_a": {
+              "num_positions": 40,
+              "mean_cpl_raw": 327.12,
+              "cpl_ci95_raw": [
+                213.56,
+                454.59
+              ],
+              "median_cpl": 110.5,
+              "capped_cpl_1000": 309.68,
+              "sound_moves_pct": 25.0,
+              "sound_ci95": [
+                0.12,
+                0.38
+              ],
+              "sound_alternatives_pct": 10.0,
+              "ref_top1_match_pct": 15.0,
+              "blunder_rate_200_pct": 45.0,
+              "mate_blunder_rate_1000_pct": 7.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 230.0,
+              "median_latency_ms": 242.87,
+              "p90_latency_ms": 354.12,
+              "p95_latency_ms": 368.77,
+              "mean_nodes_evaluated": 15.18,
+              "mean_quiescence_nodes": 82.3,
+              "mean_total_nodes": 97.47,
+              "mean_neural_forward_passes": 15.18,
+              "mean_tt_probes": 79.0,
+              "mean_tt_hits": 1.65,
+              "mean_tt_usable_hits": 1.65,
+              "mean_tt_cutoffs": 0.5,
+              "mean_tt_exact_hits": 0.07,
+              "mean_tt_lowerbound_cutoffs": 0.4,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.5,
+              "mean_check_extensions": 14.65,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_b": {
+              "num_positions": 40,
+              "mean_cpl_raw": 400.12,
+              "cpl_ci95_raw": [
+                115.17,
+                890.76
+              ],
+              "median_cpl": 23.5,
+              "capped_cpl_1000": 191.82,
+              "sound_moves_pct": 50.0,
+              "sound_ci95": [
+                0.35,
+                0.68
+              ],
+              "sound_alternatives_pct": 22.5,
+              "ref_top1_match_pct": 27.5,
+              "blunder_rate_200_pct": 27.5,
+              "mate_blunder_rate_1000_pct": 5.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 196.78,
+              "median_latency_ms": 243.88,
+              "p90_latency_ms": 351.7,
+              "p95_latency_ms": 367.16,
+              "mean_nodes_evaluated": 14.88,
+              "mean_quiescence_nodes": 73.97,
+              "mean_total_nodes": 88.85,
+              "mean_neural_forward_passes": 14.88,
+              "mean_tt_probes": 71.12,
+              "mean_tt_hits": 1.23,
+              "mean_tt_usable_hits": 1.18,
+              "mean_tt_cutoffs": 0.85,
+              "mean_tt_exact_hits": 0.07,
+              "mean_tt_lowerbound_cutoffs": 0.72,
+              "mean_tt_upperbound_cutoffs": 0.05,
+              "mean_evaluations_avoided": 0.85,
+              "mean_check_extensions": 12.97,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_c": {
+              "num_positions": 40,
+              "mean_cpl_raw": 2185.88,
+              "cpl_ci95_raw": [
+                1075.02,
+                3400.12
+              ],
+              "median_cpl": 464.0,
+              "capped_cpl_1000": 446.95,
+              "sound_moves_pct": 45.0,
+              "sound_ci95": [
+                0.33,
+                0.6
+              ],
+              "sound_alternatives_pct": 0.0,
+              "ref_top1_match_pct": 45.0,
+              "blunder_rate_200_pct": 55.0,
+              "mate_blunder_rate_1000_pct": 27.5,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 211.31,
+              "median_latency_ms": 224.06,
+              "p90_latency_ms": 307.7,
+              "p95_latency_ms": 320.2,
+              "mean_nodes_evaluated": 15.28,
+              "mean_quiescence_nodes": 91.38,
+              "mean_total_nodes": 106.65,
+              "mean_neural_forward_passes": 15.28,
+              "mean_tt_probes": 86.72,
+              "mean_tt_hits": 0.82,
+              "mean_tt_usable_hits": 0.82,
+              "mean_tt_cutoffs": 0.45,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.4,
+              "mean_tt_upperbound_cutoffs": 0.03,
+              "mean_evaluations_avoided": 0.45,
+              "mean_check_extensions": 22.45,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            },
+            "track_d": {
+              "num_positions": 40,
+              "mean_cpl_raw": 1468.83,
+              "cpl_ci95_raw": [
+                552.48,
+                2538.9
+              ],
+              "median_cpl": 12.0,
+              "capped_cpl_1000": 312.4,
+              "sound_moves_pct": 52.5,
+              "sound_ci95": [
+                0.38,
+                0.68
+              ],
+              "sound_alternatives_pct": 15.0,
+              "ref_top1_match_pct": 37.5,
+              "blunder_rate_200_pct": 40.0,
+              "mate_blunder_rate_1000_pct": 15.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 141.2,
+              "median_latency_ms": 150.06,
+              "p90_latency_ms": 260.33,
+              "p95_latency_ms": 312.31,
+              "mean_nodes_evaluated": 12.0,
+              "mean_quiescence_nodes": 50.05,
+              "mean_total_nodes": 62.05,
+              "mean_neural_forward_passes": 12.0,
+              "mean_tt_probes": 48.27,
+              "mean_tt_hits": 1.05,
+              "mean_tt_usable_hits": 0.97,
+              "mean_tt_cutoffs": 0.15,
+              "mean_tt_exact_hits": 0.03,
+              "mean_tt_lowerbound_cutoffs": 0.12,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.15,
+              "mean_check_extensions": 11.32,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 85.0
+          }
+        }
+      }
+    },
+    "independent": {
+      "num_positions": 300,
+      "by_config": {
+        "cfg_baseline_neural_l0": {
+          "config_id": "cfg_baseline_neural_l0",
+          "config_name": "Neural Baseline L0 (SoftMoE, 0 search)",
+          "group": "baseline",
+          "description": "Direct policy network prior (greedy argmax, 1 forward pass, 0 search)",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 3637.97,
+            "cpl_ci95_raw": [
+              3105.47,
+              4168.5
+            ],
+            "median_cpl": 1078.5,
+            "capped_cpl_1000": 756.01,
+            "sound_moves_pct": 8.0,
+            "sound_ci95": [
+              0.05,
+              0.11
+            ],
+            "sound_alternatives_pct": 1.7,
+            "ref_top1_match_pct": 6.3,
+            "blunder_rate_200_pct": 87.0,
+            "mate_blunder_rate_1000_pct": 53.3,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 9.01,
+            "median_latency_ms": 9.78,
+            "p90_latency_ms": 11.73,
+            "p95_latency_ms": 12.5,
+            "mean_nodes_evaluated": 1.0,
+            "mean_quiescence_nodes": 0.0,
+            "mean_total_nodes": 1.0,
+            "mean_neural_forward_passes": 1.0,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 100.0,
+              "L1": 0.0,
+              "L2": 0.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 3637.97,
+              "cpl_ci95_raw": [
+                3105.47,
+                4168.5
+              ],
+              "median_cpl": 1078.5,
+              "capped_cpl_1000": 756.01,
+              "sound_moves_pct": 8.0,
+              "sound_ci95": [
+                0.05,
+                0.11
+              ],
+              "sound_alternatives_pct": 1.7,
+              "ref_top1_match_pct": 6.3,
+              "blunder_rate_200_pct": 87.0,
+              "mate_blunder_rate_1000_pct": 53.3,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 9.01,
+              "median_latency_ms": 9.78,
+              "p90_latency_ms": 11.73,
+              "p95_latency_ms": 12.5,
+              "mean_nodes_evaluated": 1.0,
+              "mean_quiescence_nodes": 0.0,
+              "mean_total_nodes": 1.0,
+              "mean_neural_forward_passes": 1.0,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 100.0,
+                "L1": 0.0,
+                "L2": 0.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 4,
+            "pair_discrimination_accuracy_pct": 20.0,
+            "pair_accuracy_pct": 20.0,
+            "refuted_move_avoidance_pct": 100.0
+          }
+        },
+        "cfg_2x2_A_tt_off_ext_off": {
+          "config_id": "cfg_2x2_A_tt_off_ext_off",
+          "config_name": "Factorial Cell A: TT OFF + Check Ext OFF",
+          "group": "factorial_2x2",
+          "description": "Factorial A: Base search with QS checks+captures, no TT, no check extensions",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2632.64,
+            "cpl_ci95_raw": [
+              2156.11,
+              3099.54
+            ],
+            "median_cpl": 663.5,
+            "capped_cpl_1000": 535.5,
+            "sound_moves_pct": 31.7,
+            "sound_ci95": [
+              0.26,
+              0.37
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 29.3,
+            "blunder_rate_200_pct": 63.0,
+            "mate_blunder_rate_1000_pct": 35.0,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 164.18,
+            "median_latency_ms": 170.36,
+            "p90_latency_ms": 251.09,
+            "p95_latency_ms": 271.64,
+            "mean_nodes_evaluated": 14.81,
+            "mean_quiescence_nodes": 79.68,
+            "mean_total_nodes": 94.49,
+            "mean_neural_forward_passes": 14.81,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2632.64,
+              "cpl_ci95_raw": [
+                2156.11,
+                3099.54
+              ],
+              "median_cpl": 663.5,
+              "capped_cpl_1000": 535.5,
+              "sound_moves_pct": 31.7,
+              "sound_ci95": [
+                0.26,
+                0.37
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 29.3,
+              "blunder_rate_200_pct": 63.0,
+              "mate_blunder_rate_1000_pct": 35.0,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 164.18,
+              "median_latency_ms": 170.36,
+              "p90_latency_ms": 251.09,
+              "p95_latency_ms": 271.64,
+              "mean_nodes_evaluated": 14.81,
+              "mean_quiescence_nodes": 79.68,
+              "mean_total_nodes": 94.49,
+              "mean_neural_forward_passes": 14.81,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_2x2_B_tt_on_ext_off": {
+          "config_id": "cfg_2x2_B_tt_on_ext_off",
+          "config_name": "Factorial Cell B: TT ON + Check Ext OFF",
+          "group": "factorial_2x2",
+          "description": "Factorial B: TT enabled (root-isolated clean table), check extensions OFF",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2595.49,
+            "cpl_ci95_raw": [
+              2118.18,
+              3072.92
+            ],
+            "median_cpl": 659.5,
+            "capped_cpl_1000": 532.16,
+            "sound_moves_pct": 32.0,
+            "sound_ci95": [
+              0.26,
+              0.38
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 29.7,
+            "blunder_rate_200_pct": 62.7,
+            "mate_blunder_rate_1000_pct": 34.7,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 187.81,
+            "median_latency_ms": 189.61,
+            "p90_latency_ms": 317.34,
+            "p95_latency_ms": 345.33,
+            "mean_nodes_evaluated": 14.81,
+            "mean_quiescence_nodes": 79.44,
+            "mean_total_nodes": 94.25,
+            "mean_neural_forward_passes": 14.81,
+            "mean_tt_probes": 75.69,
+            "mean_tt_hits": 1.01,
+            "mean_tt_usable_hits": 0.97,
+            "mean_tt_cutoffs": 0.37,
+            "mean_tt_exact_hits": 0.07,
+            "mean_tt_lowerbound_cutoffs": 0.27,
+            "mean_tt_upperbound_cutoffs": 0.04,
+            "mean_evaluations_avoided": 0.37,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2595.49,
+              "cpl_ci95_raw": [
+                2118.18,
+                3072.92
+              ],
+              "median_cpl": 659.5,
+              "capped_cpl_1000": 532.16,
+              "sound_moves_pct": 32.0,
+              "sound_ci95": [
+                0.26,
+                0.38
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 29.7,
+              "blunder_rate_200_pct": 62.7,
+              "mate_blunder_rate_1000_pct": 34.7,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 187.81,
+              "median_latency_ms": 189.61,
+              "p90_latency_ms": 317.34,
+              "p95_latency_ms": 345.33,
+              "mean_nodes_evaluated": 14.81,
+              "mean_quiescence_nodes": 79.44,
+              "mean_total_nodes": 94.25,
+              "mean_neural_forward_passes": 14.81,
+              "mean_tt_probes": 75.69,
+              "mean_tt_hits": 1.01,
+              "mean_tt_usable_hits": 0.97,
+              "mean_tt_cutoffs": 0.37,
+              "mean_tt_exact_hits": 0.07,
+              "mean_tt_lowerbound_cutoffs": 0.27,
+              "mean_tt_upperbound_cutoffs": 0.04,
+              "mean_evaluations_avoided": 0.37,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_2x2_C_tt_off_ext_on": {
+          "config_id": "cfg_2x2_C_tt_off_ext_on",
+          "config_name": "Factorial Cell C: TT OFF + Check Ext ON",
+          "group": "factorial_2x2",
+          "description": "Factorial C: Check extensions enabled (+2 plies on checking lines), TT OFF",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2613.09,
+            "cpl_ci95_raw": [
+              2140.04,
+              3066.56
+            ],
+            "median_cpl": 677.0,
+            "capped_cpl_1000": 543.9,
+            "sound_moves_pct": 30.7,
+            "sound_ci95": [
+              0.25,
+              0.36
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 28.3,
+            "blunder_rate_200_pct": 63.7,
+            "mate_blunder_rate_1000_pct": 34.7,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 99.21,
+            "median_latency_ms": 104.51,
+            "p90_latency_ms": 162.68,
+            "p95_latency_ms": 171.46,
+            "mean_nodes_evaluated": 14.81,
+            "mean_quiescence_nodes": 80.68,
+            "mean_total_nodes": 95.48,
+            "mean_neural_forward_passes": 14.81,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 20.9,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2613.09,
+              "cpl_ci95_raw": [
+                2140.04,
+                3066.56
+              ],
+              "median_cpl": 677.0,
+              "capped_cpl_1000": 543.9,
+              "sound_moves_pct": 30.7,
+              "sound_ci95": [
+                0.25,
+                0.36
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 28.3,
+              "blunder_rate_200_pct": 63.7,
+              "mate_blunder_rate_1000_pct": 34.7,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 99.21,
+              "median_latency_ms": 104.51,
+              "p90_latency_ms": 162.68,
+              "p95_latency_ms": 171.46,
+              "mean_nodes_evaluated": 14.81,
+              "mean_quiescence_nodes": 80.68,
+              "mean_total_nodes": 95.48,
+              "mean_neural_forward_passes": 14.81,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 20.9,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_2x2_D_tt_on_ext_on": {
+          "config_id": "cfg_2x2_D_tt_on_ext_on",
+          "config_name": "Factorial Cell D: TT ON + Check Ext ON (Clean TT)",
+          "group": "factorial_2x2",
+          "description": "Factorial D: Both TT and Check Extensions enabled with clean TT per root position",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2575.93,
+            "cpl_ci95_raw": [
+              2105.48,
+              3029.47
+            ],
+            "median_cpl": 675.5,
+            "capped_cpl_1000": 540.57,
+            "sound_moves_pct": 31.0,
+            "sound_ci95": [
+              0.26,
+              0.36
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 28.7,
+            "blunder_rate_200_pct": 63.3,
+            "mate_blunder_rate_1000_pct": 34.3,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 187.29,
+            "median_latency_ms": 191.16,
+            "p90_latency_ms": 328.73,
+            "p95_latency_ms": 343.85,
+            "mean_nodes_evaluated": 14.81,
+            "mean_quiescence_nodes": 80.33,
+            "mean_total_nodes": 95.14,
+            "mean_neural_forward_passes": 14.81,
+            "mean_tt_probes": 76.49,
+            "mean_tt_hits": 0.91,
+            "mean_tt_usable_hits": 0.88,
+            "mean_tt_cutoffs": 0.38,
+            "mean_tt_exact_hits": 0.09,
+            "mean_tt_lowerbound_cutoffs": 0.25,
+            "mean_tt_upperbound_cutoffs": 0.04,
+            "mean_evaluations_avoided": 0.38,
+            "mean_check_extensions": 20.9,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2575.93,
+              "cpl_ci95_raw": [
+                2105.48,
+                3029.47
+              ],
+              "median_cpl": 675.5,
+              "capped_cpl_1000": 540.57,
+              "sound_moves_pct": 31.0,
+              "sound_ci95": [
+                0.26,
+                0.36
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 28.7,
+              "blunder_rate_200_pct": 63.3,
+              "mate_blunder_rate_1000_pct": 34.3,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 187.29,
+              "median_latency_ms": 191.16,
+              "p90_latency_ms": 328.73,
+              "p95_latency_ms": 343.85,
+              "mean_nodes_evaluated": 14.81,
+              "mean_quiescence_nodes": 80.33,
+              "mean_total_nodes": 95.14,
+              "mean_neural_forward_passes": 14.81,
+              "mean_tt_probes": 76.49,
+              "mean_tt_hits": 0.91,
+              "mean_tt_usable_hits": 0.88,
+              "mean_tt_cutoffs": 0.38,
+              "mean_tt_exact_hits": 0.09,
+              "mean_tt_lowerbound_cutoffs": 0.25,
+              "mean_tt_upperbound_cutoffs": 0.04,
+              "mean_evaluations_avoided": 0.38,
+              "mean_check_extensions": 20.9,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_distill_val_tt_on_ext_on": {
+          "config_id": "cfg_distill_val_tt_on_ext_on",
+          "config_name": "Distilled Value: TT ON + Check Ext ON (Clean TT)",
+          "group": "distillation",
+          "description": "Value-distilled model combined with full search (TT ON + Check Ext ON, clean table)",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2535.53,
+            "cpl_ci95_raw": [
+              2060.84,
+              3032.16
+            ],
+            "median_cpl": 598.5,
+            "capped_cpl_1000": 512.91,
+            "sound_moves_pct": 35.3,
+            "sound_ci95": [
+              0.3,
+              0.41
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 33.0,
+            "blunder_rate_200_pct": 60.3,
+            "mate_blunder_rate_1000_pct": 33.3,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 250.02,
+            "median_latency_ms": 255.22,
+            "p90_latency_ms": 412.6,
+            "p95_latency_ms": 446.37,
+            "mean_nodes_evaluated": 14.82,
+            "mean_quiescence_nodes": 73.86,
+            "mean_total_nodes": 88.69,
+            "mean_neural_forward_passes": 14.82,
+            "mean_tt_probes": 70.54,
+            "mean_tt_hits": 1.06,
+            "mean_tt_usable_hits": 1.02,
+            "mean_tt_cutoffs": 0.43,
+            "mean_tt_exact_hits": 0.05,
+            "mean_tt_lowerbound_cutoffs": 0.34,
+            "mean_tt_upperbound_cutoffs": 0.04,
+            "mean_evaluations_avoided": 0.43,
+            "mean_check_extensions": 19.92,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2535.53,
+              "cpl_ci95_raw": [
+                2060.84,
+                3032.16
+              ],
+              "median_cpl": 598.5,
+              "capped_cpl_1000": 512.91,
+              "sound_moves_pct": 35.3,
+              "sound_ci95": [
+                0.3,
+                0.41
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 33.0,
+              "blunder_rate_200_pct": 60.3,
+              "mate_blunder_rate_1000_pct": 33.3,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 250.02,
+              "median_latency_ms": 255.22,
+              "p90_latency_ms": 412.6,
+              "p95_latency_ms": 446.37,
+              "mean_nodes_evaluated": 14.82,
+              "mean_quiescence_nodes": 73.86,
+              "mean_total_nodes": 88.69,
+              "mean_neural_forward_passes": 14.82,
+              "mean_tt_probes": 70.54,
+              "mean_tt_hits": 1.06,
+              "mean_tt_usable_hits": 1.02,
+              "mean_tt_cutoffs": 0.43,
+              "mean_tt_exact_hits": 0.05,
+              "mean_tt_lowerbound_cutoffs": 0.34,
+              "mean_tt_upperbound_cutoffs": 0.04,
+              "mean_evaluations_avoided": 0.43,
+              "mean_check_extensions": 19.92,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_distill_val_tt_off_ext_on": {
+          "config_id": "cfg_distill_val_tt_off_ext_on",
+          "config_name": "Distilled Value: TT OFF + Check Ext ON",
+          "group": "distillation",
+          "description": "Value-distilled model with Check Ext ON but TT OFF to isolate search-distillation interaction",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2535.53,
+            "cpl_ci95_raw": [
+              2060.84,
+              3032.16
+            ],
+            "median_cpl": 598.5,
+            "capped_cpl_1000": 512.91,
+            "sound_moves_pct": 35.3,
+            "sound_ci95": [
+              0.3,
+              0.41
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 33.0,
+            "blunder_rate_200_pct": 60.3,
+            "mate_blunder_rate_1000_pct": 33.3,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 92.53,
+            "median_latency_ms": 96.15,
+            "p90_latency_ms": 154.48,
+            "p95_latency_ms": 172.69,
+            "mean_nodes_evaluated": 14.82,
+            "mean_quiescence_nodes": 74.02,
+            "mean_total_nodes": 88.84,
+            "mean_neural_forward_passes": 14.82,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 19.89,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2535.53,
+              "cpl_ci95_raw": [
+                2060.84,
+                3032.16
+              ],
+              "median_cpl": 598.5,
+              "capped_cpl_1000": 512.91,
+              "sound_moves_pct": 35.3,
+              "sound_ci95": [
+                0.3,
+                0.41
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 33.0,
+              "blunder_rate_200_pct": 60.3,
+              "mate_blunder_rate_1000_pct": 33.3,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 92.53,
+              "median_latency_ms": 96.15,
+              "p90_latency_ms": 154.48,
+              "p95_latency_ms": 172.69,
+              "mean_nodes_evaluated": 14.82,
+              "mean_quiescence_nodes": 74.02,
+              "mean_total_nodes": 88.84,
+              "mean_neural_forward_passes": 14.82,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 19.89,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 8,
+            "pair_discrimination_accuracy_pct": 40.0,
+            "pair_accuracy_pct": 40.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_distill_val_tt_off_ext_off": {
+          "config_id": "cfg_distill_val_tt_off_ext_off",
+          "config_name": "Distilled Value: TT OFF + Check Ext OFF",
+          "group": "distillation",
+          "description": "Value-distilled model in base search (no TT, no extensions) to measure pure value contribution",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2490.45,
+            "cpl_ci95_raw": [
+              2016.86,
+              2987.71
+            ],
+            "median_cpl": 581.5,
+            "capped_cpl_1000": 499.23,
+            "sound_moves_pct": 37.7,
+            "sound_ci95": [
+              0.32,
+              0.43
+            ],
+            "sound_alternatives_pct": 2.7,
+            "ref_top1_match_pct": 35.0,
+            "blunder_rate_200_pct": 58.0,
+            "mate_blunder_rate_1000_pct": 32.7,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 91.88,
+            "median_latency_ms": 94.1,
+            "p90_latency_ms": 157.33,
+            "p95_latency_ms": 172.23,
+            "mean_nodes_evaluated": 14.82,
+            "mean_quiescence_nodes": 73.4,
+            "mean_total_nodes": 88.23,
+            "mean_neural_forward_passes": 14.82,
+            "mean_tt_probes": 0.0,
+            "mean_tt_hits": 0.0,
+            "mean_tt_usable_hits": 0.0,
+            "mean_tt_cutoffs": 0.0,
+            "mean_tt_exact_hits": 0.0,
+            "mean_tt_lowerbound_cutoffs": 0.0,
+            "mean_tt_upperbound_cutoffs": 0.0,
+            "mean_evaluations_avoided": 0.0,
+            "mean_check_extensions": 0.0,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2490.45,
+              "cpl_ci95_raw": [
+                2016.86,
+                2987.71
+              ],
+              "median_cpl": 581.5,
+              "capped_cpl_1000": 499.23,
+              "sound_moves_pct": 37.7,
+              "sound_ci95": [
+                0.32,
+                0.43
+              ],
+              "sound_alternatives_pct": 2.7,
+              "ref_top1_match_pct": 35.0,
+              "blunder_rate_200_pct": 58.0,
+              "mate_blunder_rate_1000_pct": 32.7,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 91.88,
+              "median_latency_ms": 94.1,
+              "p90_latency_ms": 157.33,
+              "p95_latency_ms": 172.23,
+              "mean_nodes_evaluated": 14.82,
+              "mean_quiescence_nodes": 73.4,
+              "mean_total_nodes": 88.23,
+              "mean_neural_forward_passes": 14.82,
+              "mean_tt_probes": 0.0,
+              "mean_tt_hits": 0.0,
+              "mean_tt_usable_hits": 0.0,
+              "mean_tt_cutoffs": 0.0,
+              "mean_tt_exact_hits": 0.0,
+              "mean_tt_lowerbound_cutoffs": 0.0,
+              "mean_tt_upperbound_cutoffs": 0.0,
+              "mean_evaluations_avoided": 0.0,
+              "mean_check_extensions": 0.0,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 9,
+            "pair_discrimination_accuracy_pct": 45.0,
+            "pair_accuracy_pct": 45.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        },
+        "cfg_warm_tt_diagnostic": {
+          "config_id": "cfg_warm_tt_diagnostic",
+          "config_name": "Warm Table Diagnostic: TT ON + Ext ON (Persistent Table)",
+          "group": "diagnostic",
+          "description": "Diagnostic replicating Exp 018: TT is preserved across all positions without clearing",
+          "overall": {
+            "num_positions": 300,
+            "mean_cpl_raw": 2575.93,
+            "cpl_ci95_raw": [
+              2105.48,
+              3029.47
+            ],
+            "median_cpl": 675.5,
+            "capped_cpl_1000": 540.57,
+            "sound_moves_pct": 31.0,
+            "sound_ci95": [
+              0.26,
+              0.36
+            ],
+            "sound_alternatives_pct": 2.3,
+            "ref_top1_match_pct": 28.7,
+            "blunder_rate_200_pct": 63.3,
+            "mate_blunder_rate_1000_pct": 34.3,
+            "legal_moves_pct": 100.0,
+            "mean_latency_ms": 186.64,
+            "median_latency_ms": 188.38,
+            "p90_latency_ms": 311.66,
+            "p95_latency_ms": 341.78,
+            "mean_nodes_evaluated": 14.81,
+            "mean_quiescence_nodes": 80.24,
+            "mean_total_nodes": 95.05,
+            "mean_neural_forward_passes": 14.81,
+            "mean_tt_probes": 76.41,
+            "mean_tt_hits": 0.93,
+            "mean_tt_usable_hits": 0.9,
+            "mean_tt_cutoffs": 0.4,
+            "mean_tt_exact_hits": 0.1,
+            "mean_tt_lowerbound_cutoffs": 0.26,
+            "mean_tt_upperbound_cutoffs": 0.04,
+            "mean_evaluations_avoided": 0.4,
+            "mean_check_extensions": 20.87,
+            "level_distribution_pct": {
+              "L0": 0.0,
+              "L1": 0.0,
+              "L2": 100.0
+            }
+          },
+          "tracks": {
+            "compositional_017": {
+              "num_positions": 300,
+              "mean_cpl_raw": 2575.93,
+              "cpl_ci95_raw": [
+                2105.48,
+                3029.47
+              ],
+              "median_cpl": 675.5,
+              "capped_cpl_1000": 540.57,
+              "sound_moves_pct": 31.0,
+              "sound_ci95": [
+                0.26,
+                0.36
+              ],
+              "sound_alternatives_pct": 2.3,
+              "ref_top1_match_pct": 28.7,
+              "blunder_rate_200_pct": 63.3,
+              "mate_blunder_rate_1000_pct": 34.3,
+              "legal_moves_pct": 100.0,
+              "mean_latency_ms": 186.64,
+              "median_latency_ms": 188.38,
+              "p90_latency_ms": 311.66,
+              "p95_latency_ms": 341.78,
+              "mean_nodes_evaluated": 14.81,
+              "mean_quiescence_nodes": 80.24,
+              "mean_total_nodes": 95.05,
+              "mean_neural_forward_passes": 14.81,
+              "mean_tt_probes": 76.41,
+              "mean_tt_hits": 0.93,
+              "mean_tt_usable_hits": 0.9,
+              "mean_tt_cutoffs": 0.4,
+              "mean_tt_exact_hits": 0.1,
+              "mean_tt_lowerbound_cutoffs": 0.26,
+              "mean_tt_upperbound_cutoffs": 0.04,
+              "mean_evaluations_avoided": 0.4,
+              "mean_check_extensions": 20.87,
+              "level_distribution_pct": {
+                "L0": 0.0,
+                "L1": 0.0,
+                "L2": 100.0
+              }
+            }
+          },
+          "counterfactual": {
+            "total_pairs": 20,
+            "correct_discriminations": 6,
+            "pair_discrimination_accuracy_pct": 30.0,
+            "pair_accuracy_pct": 30.0,
+            "refuted_move_avoidance_pct": 95.0
+          }
+        }
+      }
+    }
+  },
+  "factorial_analysis": {
+    "independent": {
+      "status": "computed",
+      "cells": {
+        "cell_A_base": {
+          "latency": 164.18,
+          "total_nodes": 94.49,
+          "q_nodes": 79.68,
+          "sound": 31.7,
+          "cpl": 663.5
+        },
+        "cell_B_tt_only": {
+          "latency": 187.81,
+          "total_nodes": 94.25,
+          "q_nodes": 79.44,
+          "sound": 32.0,
+          "cpl": 659.5
+        },
+        "cell_C_ext_only": {
+          "latency": 99.21,
+          "total_nodes": 95.48,
+          "q_nodes": 80.68,
+          "sound": 30.7,
+          "cpl": 677.0
+        },
+        "cell_D_tt_and_ext": {
+          "latency": 187.29,
+          "total_nodes": 95.14,
+          "q_nodes": 80.33,
+          "sound": 31.0,
+          "cpl": 675.5
+        }
+      },
+      "latency": {
+        "tt_main_effect_ms": 55.85,
+        "check_ext_main_effect_ms": -32.75,
+        "interaction_ms": 64.45
+      },
+      "total_nodes": {
+        "tt_main_effect": -0.29,
+        "check_ext_main_effect": 0.94,
+        "interaction": -0.1
+      },
+      "quiescence_nodes": {
+        "tt_main_effect": -0.3,
+        "check_ext_main_effect": 0.95,
+        "interaction": -0.11
+      },
+      "sound_moves_pct": {
+        "tt_main_effect_pct": 0.3,
+        "check_ext_main_effect_pct": -1.0,
+        "interaction_pct": 0.0
+      },
+      "median_cpl": {
+        "tt_main_effect_cp": -2.75,
+        "check_ext_main_effect_cp": 14.75
+      }
+    },
+    "historical": {
+      "status": "computed",
+      "cells": {
+        "cell_A_base": {
+          "latency": 158.2,
+          "total_nodes": 88.25,
+          "q_nodes": 73.92,
+          "sound": 43.8,
+          "cpl": 68.0
+        },
+        "cell_B_tt_only": {
+          "latency": 199.38,
+          "total_nodes": 87.9,
+          "q_nodes": 73.57,
+          "sound": 43.8,
+          "cpl": 68.0
+        },
+        "cell_C_ext_only": {
+          "latency": 103.9,
+          "total_nodes": 89.1,
+          "q_nodes": 74.77,
+          "sound": 43.1,
+          "cpl": 77.0
+        },
+        "cell_D_tt_and_ext": {
+          "latency": 198.49,
+          "total_nodes": 88.82,
+          "q_nodes": 74.49,
+          "sound": 43.1,
+          "cpl": 77.0
+        }
+      },
+      "latency": {
+        "tt_main_effect_ms": 67.89,
+        "check_ext_main_effect_ms": -27.59,
+        "interaction_ms": 53.41
+      },
+      "total_nodes": {
+        "tt_main_effect": -0.31,
+        "check_ext_main_effect": 0.88,
+        "interaction": 0.07
+      },
+      "quiescence_nodes": {
+        "tt_main_effect": -0.32,
+        "check_ext_main_effect": 0.88,
+        "interaction": 0.07
+      },
+      "sound_moves_pct": {
+        "tt_main_effect_pct": 0.0,
+        "check_ext_main_effect_pct": -0.7,
+        "interaction_pct": 0.0
+      },
+      "median_cpl": {
+        "tt_main_effect_cp": 0.0,
+        "check_ext_main_effect_cp": 9.0
+      }
+    }
+  },
+  "warm_table_diagnostic": {
+    "independent": {
+      "status": "computed",
+      "clean_table": {
+        "mean_latency_ms": 187.29,
+        "median_cpl": 675.5,
+        "sound_moves_pct": 31.0,
+        "mean_total_nodes": 95.14,
+        "mean_quiescence_nodes": 80.33,
+        "mean_tt_hits": 0.91,
+        "mean_tt_cutoffs": 0.38
+      },
+      "warm_table": {
+        "mean_latency_ms": 186.64,
+        "median_cpl": 675.5,
+        "sound_moves_pct": 31.0,
+        "mean_total_nodes": 95.05,
+        "mean_quiescence_nodes": 80.24,
+        "mean_tt_hits": 0.93,
+        "mean_tt_cutoffs": 0.4
+      },
+      "deltas_warm_minus_clean": {
+        "delta_latency_ms": -0.65,
+        "delta_total_nodes": -0.09,
+        "delta_tt_hits": 0.02,
+        "delta_tt_cutoffs": 0.02,
+        "delta_median_cpl": 0.0,
+        "delta_sound_moves_pct": 0.0
+      },
+      "move_agreement_rate_pct": 100.0,
+      "common_positions_compared": 300
+    },
+    "historical": {
+      "status": "computed",
+      "clean_table": {
+        "mean_latency_ms": 198.49,
+        "median_cpl": 77.0,
+        "sound_moves_pct": 43.1,
+        "mean_total_nodes": 88.82,
+        "mean_quiescence_nodes": 74.49,
+        "mean_tt_hits": 1.14,
+        "mean_tt_cutoffs": 0.47
+      },
+      "warm_table": {
+        "mean_latency_ms": 194.82,
+        "median_cpl": 77.0,
+        "sound_moves_pct": 43.1,
+        "mean_total_nodes": 88.76,
+        "mean_quiescence_nodes": 74.42,
+        "mean_tt_hits": 1.19,
+        "mean_tt_cutoffs": 0.49
+      },
+      "deltas_warm_minus_clean": {
+        "delta_latency_ms": -3.67,
+        "delta_total_nodes": -0.06,
+        "delta_tt_hits": 0.05,
+        "delta_tt_cutoffs": 0.02,
+        "delta_median_cpl": 0.0,
+        "delta_sound_moves_pct": 0.0
+      },
+      "move_agreement_rate_pct": 100.0,
+      "common_positions_compared": 160
+    }
+  },
+  "distilled_value_integration": {
+    "independent": {
+      "Full Search (TT ON + Ext ON)": {
+        "val_model": {
+          "sound_pct": 35.3,
+          "median_cpl": 598.5,
+          "capped_cpl": 512.91,
+          "blunder_pct": 60.3,
+          "mate_blunder_pct": 33.3,
+          "latency_ms": 250.02
+        },
+        "base_model": {
+          "sound_pct": 31.0,
+          "median_cpl": 675.5,
+          "capped_cpl": 540.57,
+          "blunder_pct": 63.3,
+          "mate_blunder_pct": 34.3,
+          "latency_ms": 187.29
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 4.3,
+          "median_cpl_delta": -77.0,
+          "capped_cpl_delta": -27.66,
+          "blunder_pct_delta": -3.0,
+          "mate_blunder_pct_delta": -1.0,
+          "latency_ms_delta": 62.73
+        }
+      },
+      "Search Ablation (TT OFF + Ext ON)": {
+        "val_model": {
+          "sound_pct": 35.3,
+          "median_cpl": 598.5,
+          "capped_cpl": 512.91,
+          "blunder_pct": 60.3,
+          "mate_blunder_pct": 33.3,
+          "latency_ms": 92.53
+        },
+        "base_model": {
+          "sound_pct": 30.7,
+          "median_cpl": 677.0,
+          "capped_cpl": 543.9,
+          "blunder_pct": 63.7,
+          "mate_blunder_pct": 34.7,
+          "latency_ms": 99.21
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 4.6,
+          "median_cpl_delta": -78.5,
+          "capped_cpl_delta": -30.99,
+          "blunder_pct_delta": -3.4,
+          "mate_blunder_pct_delta": -1.4,
+          "latency_ms_delta": -6.68
+        }
+      },
+      "Base Search (TT OFF + Ext OFF)": {
+        "val_model": {
+          "sound_pct": 37.7,
+          "median_cpl": 581.5,
+          "capped_cpl": 499.23,
+          "blunder_pct": 58.0,
+          "mate_blunder_pct": 32.7,
+          "latency_ms": 91.88
+        },
+        "base_model": {
+          "sound_pct": 31.7,
+          "median_cpl": 663.5,
+          "capped_cpl": 535.5,
+          "blunder_pct": 63.0,
+          "mate_blunder_pct": 35.0,
+          "latency_ms": 164.18
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 6.0,
+          "median_cpl_delta": -82.0,
+          "capped_cpl_delta": -36.27,
+          "blunder_pct_delta": -5.0,
+          "mate_blunder_pct_delta": -2.3,
+          "latency_ms_delta": -72.3
+        }
+      }
+    },
+    "historical": {
+      "Full Search (TT ON + Ext ON)": {
+        "val_model": {
+          "sound_pct": 46.2,
+          "median_cpl": 60.5,
+          "capped_cpl": 292.64,
+          "blunder_pct": 38.8,
+          "mate_blunder_pct": 13.8,
+          "latency_ms": 247.69
+        },
+        "base_model": {
+          "sound_pct": 43.1,
+          "median_cpl": 77.0,
+          "capped_cpl": 315.21,
+          "blunder_pct": 41.9,
+          "mate_blunder_pct": 13.8,
+          "latency_ms": 198.49
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 3.1,
+          "median_cpl_delta": -16.5,
+          "capped_cpl_delta": -22.57,
+          "blunder_pct_delta": -3.1,
+          "mate_blunder_pct_delta": 0.0,
+          "latency_ms_delta": 49.2
+        }
+      },
+      "Search Ablation (TT OFF + Ext ON)": {
+        "val_model": {
+          "sound_pct": 46.2,
+          "median_cpl": 60.5,
+          "capped_cpl": 292.64,
+          "blunder_pct": 38.8,
+          "mate_blunder_pct": 13.8,
+          "latency_ms": 89.59
+        },
+        "base_model": {
+          "sound_pct": 43.1,
+          "median_cpl": 77.0,
+          "capped_cpl": 315.21,
+          "blunder_pct": 41.9,
+          "mate_blunder_pct": 13.8,
+          "latency_ms": 103.9
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 3.1,
+          "median_cpl_delta": -16.5,
+          "capped_cpl_delta": -22.57,
+          "blunder_pct_delta": -3.1,
+          "mate_blunder_pct_delta": 0.0,
+          "latency_ms_delta": -14.31
+        }
+      },
+      "Base Search (TT OFF + Ext OFF)": {
+        "val_model": {
+          "sound_pct": 45.0,
+          "median_cpl": 68.0,
+          "capped_cpl": 294.77,
+          "blunder_pct": 39.4,
+          "mate_blunder_pct": 14.4,
+          "latency_ms": 88.96
+        },
+        "base_model": {
+          "sound_pct": 43.8,
+          "median_cpl": 68.0,
+          "capped_cpl": 300.47,
+          "blunder_pct": 40.6,
+          "mate_blunder_pct": 12.5,
+          "latency_ms": 158.2
+        },
+        "delta_val_minus_base": {
+          "sound_pct_delta": 1.2,
+          "median_cpl_delta": 0.0,
+          "capped_cpl_delta": -5.7,
+          "blunder_pct_delta": -1.2,
+          "mate_blunder_pct_delta": 1.9,
+          "latency_ms_delta": -69.24
+        }
+      }
+    }
+  },
+  "verdict": {
+    "overall_verdict": "GO",
+    "criteria_passed": 5,
+    "total_criteria": 6,
+    "criteria_details": [
+      {
+        "name": "Criterion 1 (Instrumentation Validity)",
+        "target": "100.0% legal moves & exact telemetry math",
+        "measured": "100.0% legal moves verified across all configurations; total_nodes=nodes+qnodes exact.",
+        "passed": true
+      },
+      {
+        "name": "Criterion 2 (Interactive Latency Budget)",
+        "target": "Mean latency <= 75.0 ms",
+        "measured": "Mean latency = 250.02 ms (P90 = 412.60 ms)",
+        "passed": false
+      },
+      {
+        "name": "Criterion 3 (Independent Soundness)",
+        "target": "Sound move rate >= 30.0%",
+        "measured": "35.3% [95% CI: 0.3%, 0.4%]",
+        "passed": true
+      },
+      {
+        "name": "Criterion 4 (Historical Quality)",
+        "target": "Historical capped CPL <= 340.0 cp",
+        "measured": "Capped CPL = 292.6 cp",
+        "passed": true
+      },
+      {
+        "name": "Criterion 5 (Counterfactual Discrimination)",
+        "target": "Pair discrimination >= 30.0%",
+        "measured": "Ind Acc = 40.0%, Hist Acc = 50.0%",
+        "passed": true
+      },
+      {
+        "name": "Criterion 6 (Distilled Value Benefit)",
+        "target": "Value model soundness >= Base model",
+        "measured": "Val Model (35.3%) vs Base Model (31.0%), Delta = +4.3%",
+        "passed": true
+      }
+    ]
+  }
+}

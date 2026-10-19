@@ -1,0 +1,29 @@
+# MOSAIC Dataset Pipeline Configuration
+
+version: "1.0.0"
+
+ingest:
+  raw_pgn_dir: "data/raw/pgn"
+  min_elo: 2400
+  require_eval_clocks: false
+  allowed_variants:
+    - "Standard"
+  max_games_per_file: 1000
+
+sampling:
+  strategy: "ply_interval"  # "all", "ply_interval", "critical"
+  ply_interval: 5
+  min_ply: 8
+  max_ply: 80
+  random_seed: 42
+  sample_size: null         # null = all matching positions
+
+validation:
+  schema_path: "data/schemas/annotation_schema.json"
+  strict_mode: true
+  reject_on_error: true
+
+export:
+  format: "jsonl"           # json, jsonl, parquet
+  partition_by: "game_id"
+  compression: null

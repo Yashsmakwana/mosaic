@@ -1,0 +1,1933 @@
+{
+  "experiment_id": "012_compositional_generalization",
+  "runtime_seconds": 155.43,
+  "benchmark_counts": {
+    "track_a_familiar": 40,
+    "track_b_novel": 40,
+    "track_c_compositional": 40,
+    "track_d_counterfactual": 40,
+    "total_positions": 160,
+    "counterfactual_pairs": 20
+  },
+  "audit_experiment_011": {
+    "exp011_runtime_seconds": 93.31,
+    "exp011_verdict": "GO",
+    "sparse_moe_observed_utilization": [
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "routing_collapse_diagnosis": "Deterministic Top-2 selection with Kaiming uniform initialization caused Experts 0 and 1 to win all initial routing slots. Unselected Experts 2 and 3 received zero task gradients. The Switch-Transformer loss L_bal = E * sum(f_e * P_e) evaluates to zero gradient when f_e = 0, leaving Experts 2 and 3 unvisited throughout training.",
+    "reproducibility_verified": true
+  },
+  "models_evaluated": [
+    {
+      "model_name": "Dense Primary (SF Only)",
+      "architecture_type": "dense",
+      "total_params": 1543298,
+      "active_params": 1543298,
+      "model_size_mb": 5.91,
+      "track_a": {
+        "track_id": "track_a",
+        "num_positions": 40,
+        "mean_cpl": 41.62,
+        "cpl_ci95": [
+          35.45,
+          47.98
+        ],
+        "sound_moves_pct": 12.5,
+        "sound_ci95": [
+          2.5,
+          25.0
+        ],
+        "sound_alternatives_pct": 5.0,
+        "ref_top1_match_pct": 7.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.213,
+        "mean_confidence": 0.1415,
+        "mean_latency_ms": 8.22,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_b": {
+        "track_id": "track_b",
+        "num_positions": 40,
+        "mean_cpl": 286.02,
+        "cpl_ci95": [
+          42.4,
+          755.21
+        ],
+        "sound_moves_pct": 15.0,
+        "sound_ci95": [
+          5.0,
+          27.5
+        ],
+        "sound_alternatives_pct": 7.5,
+        "ref_top1_match_pct": 7.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.794,
+        "mean_confidence": 0.1813,
+        "mean_latency_ms": 7.76,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_c": {
+        "track_id": "track_c",
+        "num_positions": 40,
+        "mean_cpl": 426.57,
+        "cpl_ci95": [
+          92.57,
+          988.44
+        ],
+        "sound_moves_pct": 2.5,
+        "sound_ci95": [
+          0.0,
+          7.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 2.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.213,
+        "mean_confidence": 0.131,
+        "mean_latency_ms": 10.79,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_d": {
+        "track_id": "track_d",
+        "num_positions": 40,
+        "mean_cpl": 71.55,
+        "cpl_ci95": [
+          36.0,
+          125.56
+        ],
+        "sound_moves_pct": 15.0,
+        "sound_ci95": [
+          5.0,
+          25.06
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 15.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.788,
+        "mean_confidence": 0.219,
+        "mean_latency_ms": 8.46,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "overall_mean_cpl": 206.44,
+      "overall_sound_pct": 11.25,
+      "novelty_cpl_gap": 244.4,
+      "compositional_success_pct": 2.5,
+      "counterfactual_report": {
+        "total_pairs": 20,
+        "correctly_discriminated_pairs": 2,
+        "pair_discrimination_accuracy_pct": 10.0,
+        "pair_accuracy_ci95": [
+          0.0,
+          25.0
+        ],
+        "base_sound_pct": 10.0,
+        "counter_sound_pct": 20.0,
+        "refuted_move_avoidance_pct": 95.0,
+        "pair_details": [
+          {
+            "pair_id": "pair_01_backrank_luft",
+            "motif": "back_rank_mating_net",
+            "base_move": "d1d3",
+            "base_sound": false,
+            "counter_move": "d1d3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_02_pin_unpin",
+            "motif": "absolute_pin_exploitation",
+            "base_move": "b5e2",
+            "base_sound": false,
+            "counter_move": "b5e2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "unpinning_piece"
+          },
+          {
+            "pair_id": "pair_03_greek_gift",
+            "motif": "greek_gift_sacrifice",
+            "base_move": "c3b5",
+            "base_sound": false,
+            "counter_move": "c3b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "defensive_queen_alignment"
+          },
+          {
+            "pair_id": "pair_04_knight_fork_c7",
+            "motif": "fork_royal",
+            "base_move": "f1b5",
+            "base_sound": false,
+            "counter_move": "f1b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "intermediate_check"
+          },
+          {
+            "pair_id": "pair_05_overloaded_queen",
+            "motif": "overloaded_defender",
+            "base_move": "b2c1",
+            "base_sound": false,
+            "counter_move": "d1d3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "rook_file_shift"
+          },
+          {
+            "pair_id": "pair_06_deflection",
+            "motif": "deflection_tactic",
+            "base_move": "b3d1",
+            "base_sound": true,
+            "counter_move": "b3d1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_07_battery_mate",
+            "motif": "battery_mating_threat",
+            "base_move": "d2c1",
+            "base_sound": false,
+            "counter_move": "d2c1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "knight_defensive_guard"
+          },
+          {
+            "pair_id": "pair_08_trapped_bishop",
+            "motif": "trapped_piece",
+            "base_move": "c4d3",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "diagonal_relocation"
+          },
+          {
+            "pair_id": "pair_09_diagonal_skewer",
+            "motif": "skewer_tactic",
+            "base_move": "e1e2",
+            "base_sound": true,
+            "counter_move": "e1e2",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "interposition_shield"
+          },
+          {
+            "pair_id": "pair_10_discovered_attack",
+            "motif": "discovered_attack",
+            "base_move": "f1b5",
+            "base_sound": false,
+            "counter_move": "g2g3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "f_pawn_shield"
+          },
+          {
+            "pair_id": "pair_11_seventh_rank",
+            "motif": "seventh_rank_invasion",
+            "base_move": "b1c1",
+            "base_sound": false,
+            "counter_move": "b1c1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_12_f7_weakness",
+            "motif": "f7_vulnerability",
+            "base_move": "b2b4",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "king_castling_evasion"
+          },
+          {
+            "pair_id": "pair_13_double_attack",
+            "motif": "double_attack",
+            "base_move": "b2b4",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "passive_bishop_post"
+          },
+          {
+            "pair_id": "pair_14_rook_lift",
+            "motif": "rook_lift_kingside",
+            "base_move": "d4c4",
+            "base_sound": false,
+            "counter_move": "d4c4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_15_queen_infiltration",
+            "motif": "queen_infiltration",
+            "base_move": "e2h5",
+            "base_sound": false,
+            "counter_move": "e2h5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_16_pawn_promotion",
+            "motif": "pawn_breakthrough",
+            "base_move": "a7a8b",
+            "base_sound": false,
+            "counter_move": "c1b1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "in_between_check"
+          },
+          {
+            "pair_id": "pair_17_knight_outpost",
+            "motif": "outpost_domination",
+            "base_move": "f1b5",
+            "base_sound": false,
+            "counter_move": "f1b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_outpost_cover"
+          },
+          {
+            "pair_id": "pair_18_hanging_piece",
+            "motif": "hanging_piece_capture",
+            "base_move": "f3d4",
+            "base_sound": false,
+            "counter_move": "f3d4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_development"
+          },
+          {
+            "pair_id": "pair_19_backrank_rook",
+            "motif": "back_rank_tactical_exploit",
+            "base_move": "b2b4",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_20_discovered_check",
+            "motif": "discovered_check",
+            "base_move": "d5c3",
+            "base_sound": false,
+            "counter_move": "d5c3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_active_presence"
+          }
+        ]
+      },
+      "ablation_report": null,
+      "guided_vs_unguided_delta_cpl": 188.41
+    },
+    {
+      "model_name": "Dense Multi-Teacher",
+      "architecture_type": "dense",
+      "total_params": 1543298,
+      "active_params": 1543298,
+      "model_size_mb": 5.92,
+      "track_a": {
+        "track_id": "track_a",
+        "num_positions": 40,
+        "mean_cpl": 55.9,
+        "cpl_ci95": [
+          41.2,
+          81.03
+        ],
+        "sound_moves_pct": 5.0,
+        "sound_ci95": [
+          0.0,
+          12.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 5.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.111,
+        "mean_confidence": 0.1521,
+        "mean_latency_ms": 8.62,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_b": {
+        "track_id": "track_b",
+        "num_positions": 40,
+        "mean_cpl": 48.4,
+        "cpl_ci95": [
+          39.07,
+          61.05
+        ],
+        "sound_moves_pct": 15.0,
+        "sound_ci95": [
+          5.0,
+          27.5
+        ],
+        "sound_alternatives_pct": 2.5,
+        "ref_top1_match_pct": 12.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.723,
+        "mean_confidence": 0.1944,
+        "mean_latency_ms": 8.06,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_c": {
+        "track_id": "track_c",
+        "num_positions": 40,
+        "mean_cpl": 650.88,
+        "cpl_ci95": [
+          88.75,
+          1457.94
+        ],
+        "sound_moves_pct": 5.0,
+        "sound_ci95": [
+          0.0,
+          12.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 5.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.133,
+        "mean_confidence": 0.1462,
+        "mean_latency_ms": 9.5,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "track_d": {
+        "track_id": "track_d",
+        "num_positions": 40,
+        "mean_cpl": 362.9,
+        "cpl_ci95": [
+          44.65,
+          921.74
+        ],
+        "sound_moves_pct": 15.0,
+        "sound_ci95": [
+          5.0,
+          25.06
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 15.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.721,
+        "mean_confidence": 0.2427,
+        "mean_latency_ms": 9.25,
+        "routing_entropy": null,
+        "expert_utilization": null
+      },
+      "overall_mean_cpl": 279.52,
+      "overall_sound_pct": 10.0,
+      "novelty_cpl_gap": -7.5,
+      "compositional_success_pct": 5.0,
+      "counterfactual_report": {
+        "total_pairs": 20,
+        "correctly_discriminated_pairs": 2,
+        "pair_discrimination_accuracy_pct": 10.0,
+        "pair_accuracy_ci95": [
+          0.0,
+          25.0
+        ],
+        "base_sound_pct": 10.0,
+        "counter_sound_pct": 20.0,
+        "refuted_move_avoidance_pct": 95.0,
+        "pair_details": [
+          {
+            "pair_id": "pair_01_backrank_luft",
+            "motif": "back_rank_mating_net",
+            "base_move": "e2e4",
+            "base_sound": false,
+            "counter_move": "e2e4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_02_pin_unpin",
+            "motif": "absolute_pin_exploitation",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "unpinning_piece"
+          },
+          {
+            "pair_id": "pair_03_greek_gift",
+            "motif": "greek_gift_sacrifice",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "defensive_queen_alignment"
+          },
+          {
+            "pair_id": "pair_04_knight_fork_c7",
+            "motif": "fork_royal",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "intermediate_check"
+          },
+          {
+            "pair_id": "pair_05_overloaded_queen",
+            "motif": "overloaded_defender",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "rook_file_shift"
+          },
+          {
+            "pair_id": "pair_06_deflection",
+            "motif": "deflection_tactic",
+            "base_move": "b3d1",
+            "base_sound": true,
+            "counter_move": "b3d1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_07_battery_mate",
+            "motif": "battery_mating_threat",
+            "base_move": "d2e3",
+            "base_sound": false,
+            "counter_move": "d2e3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "knight_defensive_guard"
+          },
+          {
+            "pair_id": "pair_08_trapped_bishop",
+            "motif": "trapped_piece",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "diagonal_relocation"
+          },
+          {
+            "pair_id": "pair_09_diagonal_skewer",
+            "motif": "skewer_tactic",
+            "base_move": "e1e2",
+            "base_sound": true,
+            "counter_move": "e1e2",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "interposition_shield"
+          },
+          {
+            "pair_id": "pair_10_discovered_attack",
+            "motif": "discovered_attack",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "g2g3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "f_pawn_shield"
+          },
+          {
+            "pair_id": "pair_11_seventh_rank",
+            "motif": "seventh_rank_invasion",
+            "base_move": "b1a1",
+            "base_sound": false,
+            "counter_move": "b1a1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_12_f7_weakness",
+            "motif": "f7_vulnerability",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "king_castling_evasion"
+          },
+          {
+            "pair_id": "pair_13_double_attack",
+            "motif": "double_attack",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "passive_bishop_post"
+          },
+          {
+            "pair_id": "pair_14_rook_lift",
+            "motif": "rook_lift_kingside",
+            "base_move": "d4d3",
+            "base_sound": false,
+            "counter_move": "d4d3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_15_queen_infiltration",
+            "motif": "queen_infiltration",
+            "base_move": "e2e4",
+            "base_sound": false,
+            "counter_move": "e2e4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_16_pawn_promotion",
+            "motif": "pawn_breakthrough",
+            "base_move": "c1b1",
+            "base_sound": false,
+            "counter_move": "c1b1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "in_between_check"
+          },
+          {
+            "pair_id": "pair_17_knight_outpost",
+            "motif": "outpost_domination",
+            "base_move": "a2a3",
+            "base_sound": false,
+            "counter_move": "a2a3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_outpost_cover"
+          },
+          {
+            "pair_id": "pair_18_hanging_piece",
+            "motif": "hanging_piece_capture",
+            "base_move": "a2a3",
+            "base_sound": false,
+            "counter_move": "a2a3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_development"
+          },
+          {
+            "pair_id": "pair_19_backrank_rook",
+            "motif": "back_rank_tactical_exploit",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_20_discovered_check",
+            "motif": "discovered_check",
+            "base_move": "b2b3",
+            "base_sound": false,
+            "counter_move": "b2b3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_active_presence"
+          }
+        ]
+      },
+      "ablation_report": null,
+      "guided_vs_unguided_delta_cpl": 261.41
+    },
+    {
+      "model_name": "MOSAIC-MoE (Sparse Baseline)",
+      "architecture_type": "sparse_moe",
+      "total_params": 1939078,
+      "active_params": 1675910,
+      "model_size_mb": 7.43,
+      "track_a": {
+        "track_id": "track_a",
+        "num_positions": 40,
+        "mean_cpl": 60.1,
+        "cpl_ci95": [
+          42.95,
+          87.43
+        ],
+        "sound_moves_pct": 5.0,
+        "sound_ci95": [
+          0.0,
+          12.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 5.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.196,
+        "mean_confidence": 0.1293,
+        "mean_latency_ms": 10.68,
+        "routing_entropy": 1.346,
+        "expert_utilization": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "track_b": {
+        "track_id": "track_b",
+        "num_positions": 40,
+        "mean_cpl": 274.68,
+        "cpl_ci95": [
+          38.32,
+          739.38
+        ],
+        "sound_moves_pct": 15.0,
+        "sound_ci95": [
+          5.0,
+          27.5
+        ],
+        "sound_alternatives_pct": 10.0,
+        "ref_top1_match_pct": 5.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.727,
+        "mean_confidence": 0.1958,
+        "mean_latency_ms": 9.31,
+        "routing_entropy": 1.347,
+        "expert_utilization": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "track_c": {
+        "track_id": "track_c",
+        "num_positions": 40,
+        "mean_cpl": 640.8,
+        "cpl_ci95": [
+          74.22,
+          1436.98
+        ],
+        "sound_moves_pct": 0.0,
+        "sound_ci95": [
+          0.0,
+          0.0
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 0.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.124,
+        "mean_confidence": 0.1498,
+        "mean_latency_ms": 7.51,
+        "routing_entropy": 1.347,
+        "expert_utilization": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "track_d": {
+        "track_id": "track_d",
+        "num_positions": 40,
+        "mean_cpl": 301.85,
+        "cpl_ci95": [
+          29.7,
+          821.9
+        ],
+        "sound_moves_pct": 27.5,
+        "sound_ci95": [
+          15.0,
+          42.5
+        ],
+        "sound_alternatives_pct": 10.0,
+        "ref_top1_match_pct": 17.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.681,
+        "mean_confidence": 0.252,
+        "mean_latency_ms": 8.62,
+        "routing_entropy": 1.344,
+        "expert_utilization": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "overall_mean_cpl": 319.36,
+      "overall_sound_pct": 11.88,
+      "novelty_cpl_gap": 214.58,
+      "compositional_success_pct": 0.0,
+      "counterfactual_report": {
+        "total_pairs": 20,
+        "correctly_discriminated_pairs": 4,
+        "pair_discrimination_accuracy_pct": 20.0,
+        "pair_accuracy_ci95": [
+          5.0,
+          40.0
+        ],
+        "base_sound_pct": 20.0,
+        "counter_sound_pct": 35.0,
+        "refuted_move_avoidance_pct": 95.0,
+        "pair_details": [
+          {
+            "pair_id": "pair_01_backrank_luft",
+            "motif": "back_rank_mating_net",
+            "base_move": "e2e4",
+            "base_sound": false,
+            "counter_move": "e2e4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_02_pin_unpin",
+            "motif": "absolute_pin_exploitation",
+            "base_move": "a2a4",
+            "base_sound": false,
+            "counter_move": "a2a4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "unpinning_piece"
+          },
+          {
+            "pair_id": "pair_03_greek_gift",
+            "motif": "greek_gift_sacrifice",
+            "base_move": "a2a4",
+            "base_sound": false,
+            "counter_move": "c3b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "defensive_queen_alignment"
+          },
+          {
+            "pair_id": "pair_04_knight_fork_c7",
+            "motif": "fork_royal",
+            "base_move": "b1c3",
+            "base_sound": false,
+            "counter_move": "b1c3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "intermediate_check"
+          },
+          {
+            "pair_id": "pair_05_overloaded_queen",
+            "motif": "overloaded_defender",
+            "base_move": "e1c1",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "rook_file_shift"
+          },
+          {
+            "pair_id": "pair_06_deflection",
+            "motif": "deflection_tactic",
+            "base_move": "b3d1",
+            "base_sound": true,
+            "counter_move": "b3d1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_07_battery_mate",
+            "motif": "battery_mating_threat",
+            "base_move": "a2a4",
+            "base_sound": false,
+            "counter_move": "a2a4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "knight_defensive_guard"
+          },
+          {
+            "pair_id": "pair_08_trapped_bishop",
+            "motif": "trapped_piece",
+            "base_move": "c4d3",
+            "base_sound": false,
+            "counter_move": "a2a4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "diagonal_relocation"
+          },
+          {
+            "pair_id": "pair_09_diagonal_skewer",
+            "motif": "skewer_tactic",
+            "base_move": "e1e2",
+            "base_sound": true,
+            "counter_move": "e1e2",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "interposition_shield"
+          },
+          {
+            "pair_id": "pair_10_discovered_attack",
+            "motif": "discovered_attack",
+            "base_move": "b1c3",
+            "base_sound": false,
+            "counter_move": "g2g3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "f_pawn_shield"
+          },
+          {
+            "pair_id": "pair_11_seventh_rank",
+            "motif": "seventh_rank_invasion",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_12_f7_weakness",
+            "motif": "f7_vulnerability",
+            "base_move": "b1c3",
+            "base_sound": false,
+            "counter_move": "a2a4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "king_castling_evasion"
+          },
+          {
+            "pair_id": "pair_13_double_attack",
+            "motif": "double_attack",
+            "base_move": "b1c3",
+            "base_sound": true,
+            "counter_move": "b1c3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "passive_bishop_post"
+          },
+          {
+            "pair_id": "pair_14_rook_lift",
+            "motif": "rook_lift_kingside",
+            "base_move": "d4d2",
+            "base_sound": false,
+            "counter_move": "d4d2",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_15_queen_infiltration",
+            "motif": "queen_infiltration",
+            "base_move": "e2e4",
+            "base_sound": false,
+            "counter_move": "e2e4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_16_pawn_promotion",
+            "motif": "pawn_breakthrough",
+            "base_move": "a7a8q",
+            "base_sound": true,
+            "counter_move": "c1b1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "in_between_check"
+          },
+          {
+            "pair_id": "pair_17_knight_outpost",
+            "motif": "outpost_domination",
+            "base_move": "a2a4",
+            "base_sound": false,
+            "counter_move": "a1c1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_outpost_cover"
+          },
+          {
+            "pair_id": "pair_18_hanging_piece",
+            "motif": "hanging_piece_capture",
+            "base_move": "a2a4",
+            "base_sound": false,
+            "counter_move": "a2a4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_development"
+          },
+          {
+            "pair_id": "pair_19_backrank_rook",
+            "motif": "back_rank_tactical_exploit",
+            "base_move": "b2b4",
+            "base_sound": false,
+            "counter_move": "b2b4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_20_discovered_check",
+            "motif": "discovered_check",
+            "base_move": "a1c1",
+            "base_sound": false,
+            "counter_move": "a1c1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_active_presence"
+          }
+        ]
+      },
+      "ablation_report": {
+        "model_name": "moe",
+        "baseline_cpl": 319.36,
+        "baseline_sound_pct": 11.88,
+        "ablated_expert_metrics": {
+          "0": {
+            "ablated_expert_idx": 0,
+            "ablated_cpl": 258.58,
+            "delta_cpl": -60.78,
+            "ablated_sound_pct": 10.62,
+            "delta_sound_pct": -1.26
+          },
+          "1": {
+            "ablated_expert_idx": 1,
+            "ablated_cpl": 190.63,
+            "delta_cpl": -128.73,
+            "ablated_sound_pct": 11.88,
+            "delta_sound_pct": 0.0
+          },
+          "2": {
+            "ablated_expert_idx": 2,
+            "ablated_cpl": 319.36,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 11.88,
+            "delta_sound_pct": 0.0
+          },
+          "3": {
+            "ablated_expert_idx": 3,
+            "ablated_cpl": 319.36,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 11.88,
+            "delta_sound_pct": 0.0
+          }
+        },
+        "pairwise_expert_cosine_similarity": [
+          [
+            1.0,
+            0.0029,
+            -0.0028,
+            0.0003
+          ],
+          [
+            0.0029,
+            1.0,
+            0.0054,
+            0.0004
+          ],
+          [
+            -0.0028,
+            0.0054,
+            1.0,
+            -0.0023
+          ],
+          [
+            0.0003,
+            0.0004,
+            -0.0023,
+            1.0
+          ]
+        ]
+      },
+      "guided_vs_unguided_delta_cpl": 301.44
+    },
+    {
+      "model_name": "MOSAIC-MoE (Soft-Gated)",
+      "architecture_type": "soft_moe",
+      "total_params": 1939078,
+      "active_params": 1939078,
+      "model_size_mb": 7.43,
+      "track_a": {
+        "track_id": "track_a",
+        "num_positions": 40,
+        "mean_cpl": 53.75,
+        "cpl_ci95": [
+          43.1,
+          67.7
+        ],
+        "sound_moves_pct": 2.5,
+        "sound_ci95": [
+          0.0,
+          7.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 2.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.44,
+        "mean_confidence": 0.0663,
+        "mean_latency_ms": 14.3,
+        "routing_entropy": 1.356,
+        "expert_utilization": null
+      },
+      "track_b": {
+        "track_id": "track_b",
+        "num_positions": 40,
+        "mean_cpl": 47.2,
+        "cpl_ci95": [
+          37.17,
+          61.15
+        ],
+        "sound_moves_pct": 20.0,
+        "sound_ci95": [
+          7.5,
+          32.5
+        ],
+        "sound_alternatives_pct": 10.0,
+        "ref_top1_match_pct": 10.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.983,
+        "mean_confidence": 0.1148,
+        "mean_latency_ms": 9.82,
+        "routing_entropy": 1.356,
+        "expert_utilization": null
+      },
+      "track_c": {
+        "track_id": "track_c",
+        "num_positions": 40,
+        "mean_cpl": 412.95,
+        "cpl_ci95": [
+          95.79,
+          979.8
+        ],
+        "sound_moves_pct": 5.0,
+        "sound_ci95": [
+          0.0,
+          12.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 5.0,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.397,
+        "mean_confidence": 0.0717,
+        "mean_latency_ms": 8.6,
+        "routing_entropy": 1.358,
+        "expert_utilization": null
+      },
+      "track_d": {
+        "track_id": "track_d",
+        "num_positions": 40,
+        "mean_cpl": 45.52,
+        "cpl_ci95": [
+          28.12,
+          76.72
+        ],
+        "sound_moves_pct": 27.5,
+        "sound_ci95": [
+          15.0,
+          42.5
+        ],
+        "sound_alternatives_pct": 5.0,
+        "ref_top1_match_pct": 22.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.872,
+        "mean_confidence": 0.1971,
+        "mean_latency_ms": 8.74,
+        "routing_entropy": 1.358,
+        "expert_utilization": null
+      },
+      "overall_mean_cpl": 139.86,
+      "overall_sound_pct": 13.75,
+      "novelty_cpl_gap": -6.55,
+      "compositional_success_pct": 5.0,
+      "counterfactual_report": {
+        "total_pairs": 20,
+        "correctly_discriminated_pairs": 5,
+        "pair_discrimination_accuracy_pct": 25.0,
+        "pair_accuracy_ci95": [
+          10.0,
+          45.0
+        ],
+        "base_sound_pct": 25.0,
+        "counter_sound_pct": 30.0,
+        "refuted_move_avoidance_pct": 90.0,
+        "pair_details": [
+          {
+            "pair_id": "pair_01_backrank_luft",
+            "motif": "back_rank_mating_net",
+            "base_move": "e2e8",
+            "base_sound": false,
+            "counter_move": "e2e8",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_02_pin_unpin",
+            "motif": "absolute_pin_exploitation",
+            "base_move": "d1d5",
+            "base_sound": false,
+            "counter_move": "d1d5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "unpinning_piece"
+          },
+          {
+            "pair_id": "pair_03_greek_gift",
+            "motif": "greek_gift_sacrifice",
+            "base_move": "c3e2",
+            "base_sound": true,
+            "counter_move": "c3e2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "defensive_queen_alignment"
+          },
+          {
+            "pair_id": "pair_04_knight_fork_c7",
+            "motif": "fork_royal",
+            "base_move": "f1d3",
+            "base_sound": false,
+            "counter_move": "f1d3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "intermediate_check"
+          },
+          {
+            "pair_id": "pair_05_overloaded_queen",
+            "motif": "overloaded_defender",
+            "base_move": "b2c1",
+            "base_sound": false,
+            "counter_move": "b2c1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "rook_file_shift"
+          },
+          {
+            "pair_id": "pair_06_deflection",
+            "motif": "deflection_tactic",
+            "base_move": "b3d1",
+            "base_sound": true,
+            "counter_move": "b3d1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_07_battery_mate",
+            "motif": "battery_mating_threat",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "knight_defensive_guard"
+          },
+          {
+            "pair_id": "pair_08_trapped_bishop",
+            "motif": "trapped_piece",
+            "base_move": "c4d3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "diagonal_relocation"
+          },
+          {
+            "pair_id": "pair_09_diagonal_skewer",
+            "motif": "skewer_tactic",
+            "base_move": "e1e2",
+            "base_sound": true,
+            "counter_move": "e1e2",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "interposition_shield"
+          },
+          {
+            "pair_id": "pair_10_discovered_attack",
+            "motif": "discovered_attack",
+            "base_move": "f1d3",
+            "base_sound": false,
+            "counter_move": "g2g3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "f_pawn_shield"
+          },
+          {
+            "pair_id": "pair_11_seventh_rank",
+            "motif": "seventh_rank_invasion",
+            "base_move": "b1b6",
+            "base_sound": false,
+            "counter_move": "b1b6",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_12_f7_weakness",
+            "motif": "f7_vulnerability",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "king_castling_evasion"
+          },
+          {
+            "pair_id": "pair_13_double_attack",
+            "motif": "double_attack",
+            "base_move": "h2h3",
+            "base_sound": true,
+            "counter_move": "e2f1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "passive_bishop_post"
+          },
+          {
+            "pair_id": "pair_14_rook_lift",
+            "motif": "rook_lift_kingside",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_15_queen_infiltration",
+            "motif": "queen_infiltration",
+            "base_move": "e2e8",
+            "base_sound": true,
+            "counter_move": "e2e8",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_16_pawn_promotion",
+            "motif": "pawn_breakthrough",
+            "base_move": "a7a8b",
+            "base_sound": false,
+            "counter_move": "c1b1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "in_between_check"
+          },
+          {
+            "pair_id": "pair_17_knight_outpost",
+            "motif": "outpost_domination",
+            "base_move": "f1d3",
+            "base_sound": false,
+            "counter_move": "f1d3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_outpost_cover"
+          },
+          {
+            "pair_id": "pair_18_hanging_piece",
+            "motif": "hanging_piece_capture",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "e2f1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_development"
+          },
+          {
+            "pair_id": "pair_19_backrank_rook",
+            "motif": "back_rank_tactical_exploit",
+            "base_move": "h2h3",
+            "base_sound": false,
+            "counter_move": "h2h3",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_20_discovered_check",
+            "motif": "discovered_check",
+            "base_move": "f1d3",
+            "base_sound": false,
+            "counter_move": "d5f4",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_active_presence"
+          }
+        ]
+      },
+      "ablation_report": {
+        "model_name": "moe",
+        "baseline_cpl": 139.86,
+        "baseline_sound_pct": 13.75,
+        "ablated_expert_metrics": {
+          "0": {
+            "ablated_expert_idx": 0,
+            "ablated_cpl": 138.97,
+            "delta_cpl": -0.89,
+            "ablated_sound_pct": 15.0,
+            "delta_sound_pct": 1.25
+          },
+          "1": {
+            "ablated_expert_idx": 1,
+            "ablated_cpl": 139.86,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 13.75,
+            "delta_sound_pct": 0.0
+          },
+          "2": {
+            "ablated_expert_idx": 2,
+            "ablated_cpl": 139.86,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 13.75,
+            "delta_sound_pct": 0.0
+          },
+          "3": {
+            "ablated_expert_idx": 3,
+            "ablated_cpl": 139.86,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 13.75,
+            "delta_sound_pct": 0.0
+          }
+        },
+        "pairwise_expert_cosine_similarity": [
+          [
+            1.0,
+            0.0061,
+            0.0011,
+            0.0048
+          ],
+          [
+            0.0061,
+            1.0,
+            -0.006,
+            0.0009
+          ],
+          [
+            0.0011,
+            -0.006,
+            1.0,
+            -0.0076
+          ],
+          [
+            0.0048,
+            0.0009,
+            -0.0076,
+            1.0
+          ]
+        ]
+      },
+      "guided_vs_unguided_delta_cpl": 122.23
+    },
+    {
+      "model_name": "MOSAIC-MoE (Balanced Exploration)",
+      "architecture_type": "sparse_moe_balanced",
+      "total_params": 1939078,
+      "active_params": 1675910,
+      "model_size_mb": 7.43,
+      "track_a": {
+        "track_id": "track_a",
+        "num_positions": 40,
+        "mean_cpl": 53.42,
+        "cpl_ci95": [
+          38.27,
+          79.39
+        ],
+        "sound_moves_pct": 12.5,
+        "sound_ci95": [
+          2.5,
+          25.0
+        ],
+        "sound_alternatives_pct": 5.0,
+        "ref_top1_match_pct": 7.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.386,
+        "mean_confidence": 0.0873,
+        "mean_latency_ms": 15.83,
+        "routing_entropy": 1.382,
+        "expert_utilization": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "track_b": {
+        "track_id": "track_b",
+        "num_positions": 40,
+        "mean_cpl": 48.75,
+        "cpl_ci95": [
+          38.05,
+          60.55
+        ],
+        "sound_moves_pct": 17.5,
+        "sound_ci95": [
+          7.5,
+          30.0
+        ],
+        "sound_alternatives_pct": 5.0,
+        "ref_top1_match_pct": 12.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.935,
+        "mean_confidence": 0.1369,
+        "mean_latency_ms": 14.06,
+        "routing_entropy": 1.382,
+        "expert_utilization": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "track_c": {
+        "track_id": "track_c",
+        "num_positions": 40,
+        "mean_cpl": 523.45,
+        "cpl_ci95": [
+          170.89,
+          1161.56
+        ],
+        "sound_moves_pct": 2.5,
+        "sound_ci95": [
+          0.0,
+          7.5
+        ],
+        "sound_alternatives_pct": 0.0,
+        "ref_top1_match_pct": 2.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 3.356,
+        "mean_confidence": 0.0896,
+        "mean_latency_ms": 16.91,
+        "routing_entropy": 1.383,
+        "expert_utilization": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "track_d": {
+        "track_id": "track_d",
+        "num_positions": 40,
+        "mean_cpl": 83.35,
+        "cpl_ci95": [
+          36.1,
+          140.49
+        ],
+        "sound_moves_pct": 20.0,
+        "sound_ci95": [
+          7.5,
+          32.5
+        ],
+        "sound_alternatives_pct": 2.5,
+        "ref_top1_match_pct": 17.5,
+        "legal_moves_pct": 100.0,
+        "mean_policy_entropy": 2.851,
+        "mean_confidence": 0.2072,
+        "mean_latency_ms": 11.62,
+        "routing_entropy": 1.383,
+        "expert_utilization": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "overall_mean_cpl": 177.24,
+      "overall_sound_pct": 13.12,
+      "novelty_cpl_gap": -4.67,
+      "compositional_success_pct": 2.5,
+      "counterfactual_report": {
+        "total_pairs": 20,
+        "correctly_discriminated_pairs": 3,
+        "pair_discrimination_accuracy_pct": 15.0,
+        "pair_accuracy_ci95": [
+          0.0,
+          35.0
+        ],
+        "base_sound_pct": 15.0,
+        "counter_sound_pct": 25.0,
+        "refuted_move_avoidance_pct": 95.0,
+        "pair_details": [
+          {
+            "pair_id": "pair_01_backrank_luft",
+            "motif": "back_rank_mating_net",
+            "base_move": "d1f1",
+            "base_sound": false,
+            "counter_move": "d1f1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_02_pin_unpin",
+            "motif": "absolute_pin_exploitation",
+            "base_move": "d1d5",
+            "base_sound": false,
+            "counter_move": "d1d5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "unpinning_piece"
+          },
+          {
+            "pair_id": "pair_03_greek_gift",
+            "motif": "greek_gift_sacrifice",
+            "base_move": "c3b5",
+            "base_sound": false,
+            "counter_move": "c3b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "defensive_queen_alignment"
+          },
+          {
+            "pair_id": "pair_04_knight_fork_c7",
+            "motif": "fork_royal",
+            "base_move": "f1b5",
+            "base_sound": false,
+            "counter_move": "f1b5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "intermediate_check"
+          },
+          {
+            "pair_id": "pair_05_overloaded_queen",
+            "motif": "overloaded_defender",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "d1f1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "rook_file_shift"
+          },
+          {
+            "pair_id": "pair_06_deflection",
+            "motif": "deflection_tactic",
+            "base_move": "b3d1",
+            "base_sound": true,
+            "counter_move": "b3d1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_07_battery_mate",
+            "motif": "battery_mating_threat",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "g1h1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "knight_defensive_guard"
+          },
+          {
+            "pair_id": "pair_08_trapped_bishop",
+            "motif": "trapped_piece",
+            "base_move": "h2h4",
+            "base_sound": false,
+            "counter_move": "c3e5",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "diagonal_relocation"
+          },
+          {
+            "pair_id": "pair_09_diagonal_skewer",
+            "motif": "skewer_tactic",
+            "base_move": "e1e2",
+            "base_sound": true,
+            "counter_move": "e1e2",
+            "counter_sound": true,
+            "refuted_avoided": false,
+            "is_discriminated": true,
+            "perturbation": "interposition_shield"
+          },
+          {
+            "pair_id": "pair_10_discovered_attack",
+            "motif": "discovered_attack",
+            "base_move": "f1b5",
+            "base_sound": false,
+            "counter_move": "g2g3",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "f_pawn_shield"
+          },
+          {
+            "pair_id": "pair_11_seventh_rank",
+            "motif": "seventh_rank_invasion",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "g1h1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_12_f7_weakness",
+            "motif": "f7_vulnerability",
+            "base_move": "f3d2",
+            "base_sound": false,
+            "counter_move": "f3d2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "king_castling_evasion"
+          },
+          {
+            "pair_id": "pair_13_double_attack",
+            "motif": "double_attack",
+            "base_move": "f3d2",
+            "base_sound": false,
+            "counter_move": "f3d2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "passive_bishop_post"
+          },
+          {
+            "pair_id": "pair_14_rook_lift",
+            "motif": "rook_lift_kingside",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "g1h1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_15_queen_infiltration",
+            "motif": "queen_infiltration",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "g1h1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_16_pawn_promotion",
+            "motif": "pawn_breakthrough",
+            "base_move": "a7a8b",
+            "base_sound": false,
+            "counter_move": "c1b1",
+            "counter_sound": true,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "in_between_check"
+          },
+          {
+            "pair_id": "pair_17_knight_outpost",
+            "motif": "outpost_domination",
+            "base_move": "c1b2",
+            "base_sound": true,
+            "counter_move": "f3d2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": true,
+            "perturbation": "bishop_outpost_cover"
+          },
+          {
+            "pair_id": "pair_18_hanging_piece",
+            "motif": "hanging_piece_capture",
+            "base_move": "c1b2",
+            "base_sound": false,
+            "counter_move": "c1b2",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_development"
+          },
+          {
+            "pair_id": "pair_19_backrank_rook",
+            "motif": "back_rank_tactical_exploit",
+            "base_move": "g1h1",
+            "base_sound": false,
+            "counter_move": "g1h1",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "luft_creation"
+          },
+          {
+            "pair_id": "pair_20_discovered_check",
+            "motif": "discovered_check",
+            "base_move": "d5e7",
+            "base_sound": false,
+            "counter_move": "d5e7",
+            "counter_sound": false,
+            "refuted_avoided": true,
+            "is_discriminated": false,
+            "perturbation": "bishop_active_presence"
+          }
+        ]
+      },
+      "ablation_report": {
+        "model_name": "moe",
+        "baseline_cpl": 177.24,
+        "baseline_sound_pct": 13.12,
+        "ablated_expert_metrics": {
+          "0": {
+            "ablated_expert_idx": 0,
+            "ablated_cpl": 156.93,
+            "delta_cpl": -20.31,
+            "ablated_sound_pct": 12.5,
+            "delta_sound_pct": -0.62
+          },
+          "1": {
+            "ablated_expert_idx": 1,
+            "ablated_cpl": 177.24,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 13.12,
+            "delta_sound_pct": 0.0
+          },
+          "2": {
+            "ablated_expert_idx": 2,
+            "ablated_cpl": 173.71,
+            "delta_cpl": -3.53,
+            "ablated_sound_pct": 11.25,
+            "delta_sound_pct": -1.87
+          },
+          "3": {
+            "ablated_expert_idx": 3,
+            "ablated_cpl": 177.24,
+            "delta_cpl": 0.0,
+            "ablated_sound_pct": 13.12,
+            "delta_sound_pct": 0.0
+          }
+        },
+        "pairwise_expert_cosine_similarity": [
+          [
+            1.0,
+            -0.0024,
+            -0.0029,
+            -0.0026
+          ],
+          [
+            -0.0024,
+            1.0,
+            0.0008,
+            0.0012
+          ],
+          [
+            -0.0029,
+            0.0008,
+            1.0,
+            0.0054
+          ],
+          [
+            -0.0026,
+            0.0012,
+            0.0054,
+            1.0
+          ]
+        ]
+      },
+      "guided_vs_unguided_delta_cpl": 159.58
+    }
+  ],
+  "verdict": {
+    "decision": "NO-GO / INCONCLUSIVE",
+    "rationale": "No reproducible improvement in compositional generalization or counterfactual discrimination over dense baseline.",
+    "comparisons": {
+      "cf_acc_dense_pct": 10.0,
+      "cf_acc_sparse_pct": 20.0,
+      "comp_dense_pct": 5.0,
+      "comp_sparse_pct": 0.0,
+      "overall_cpl_dense": 279.52,
+      "overall_cpl_sparse": 319.36
+    }
+  }
+}

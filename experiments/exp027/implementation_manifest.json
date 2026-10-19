@@ -1,0 +1,207 @@
+{
+  "experiment_id": "EXP-MOSAIC-027",
+  "frozen_timestamp": "2026-10-11T17:21:00+05:30",
+  "selection_partition": "validation",
+  "validation_positions_evaluated": 100,
+  "development_positions_evaluated": 100,
+  "sealed_test_leakage_prevented": true,
+  "selected_production_candidate": {
+    "condition_id": "C4",
+    "condition_name": "Combined_MultiObjective_T3",
+    "loss_type": "T3: Multi-Objective (Value + Conf Contrastive + Policy CE)",
+    "original_checkpoint": "experiments/exp027/checkpoints/c4_combined_multiobj.pt",
+    "production_checkpoint": "experiments/exp027/checkpoints/MOSAIC-v1-candidate-exp027.pt",
+    "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "val_sound_moves_pct": 42.0,
+    "val_median_cpl": 39.5,
+    "val_mate_blunder_pct": 1.0,
+    "dev_sound_moves_pct": 32.0,
+    "dev_median_cpl": 65.5
+  },
+  "all_evaluated_candidates": [
+    {
+      "condition_id": "C0",
+      "condition_name": "Frozen_Baseline_Checkpoint",
+      "loss_type": "None (Frozen Historical)",
+      "checkpoint_path": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+      "sha256": "a8e1692967d6e83021a43e92131c5391af544fc22f5b20d8ac621c8a9fcb01f9",
+      "val_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 39.0,
+        "conditional_sound_pct": 59.09,
+        "exact_best_pct": 13.0,
+        "median_cpl": 39.0,
+        "capped_cpl": 113.0,
+        "blunder_rate_pct": 15.0,
+        "mate_blunder_pct": 1.0,
+        "mean_latency_ms": 17.02,
+        "p50_latency_ms": 14.85,
+        "p95_latency_ms": 47.55
+      },
+      "dev_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 37.0,
+        "conditional_sound_pct": 54.41,
+        "exact_best_pct": 20.0,
+        "median_cpl": 57.0,
+        "capped_cpl": 176.2,
+        "blunder_rate_pct": 27.0,
+        "mate_blunder_pct": 3.0,
+        "mean_latency_ms": 38.11,
+        "p50_latency_ms": 39.2,
+        "p95_latency_ms": 50.47
+      }
+    },
+    {
+      "condition_id": "C1",
+      "condition_name": "Retrained_Baseline_T0",
+      "loss_type": "T0: Smooth L1 Value Regression",
+      "checkpoint_path": "experiments/exp027/checkpoints/c1_retrained_baseline.pt",
+      "sha256": "4b7bbe694cd39ba29d1b4f06f8b61d9318612e39f72cd1f6746a564fc7cd8cf1",
+      "val_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 39.0,
+        "conditional_sound_pct": 59.09,
+        "exact_best_pct": 13.0,
+        "median_cpl": 39.0,
+        "capped_cpl": 113.0,
+        "blunder_rate_pct": 15.0,
+        "mate_blunder_pct": 1.0,
+        "mean_latency_ms": 39.42,
+        "p50_latency_ms": 41.61,
+        "p95_latency_ms": 51.24
+      },
+      "dev_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 37.0,
+        "conditional_sound_pct": 54.41,
+        "exact_best_pct": 20.0,
+        "median_cpl": 55.0,
+        "capped_cpl": 176.2,
+        "blunder_rate_pct": 27.0,
+        "mate_blunder_pct": 3.0,
+        "mean_latency_ms": 38.16,
+        "p50_latency_ms": 39.76,
+        "p95_latency_ms": 50.88
+      }
+    },
+    {
+      "condition_id": "C2",
+      "condition_name": "Contrastive_Auxiliary_T1",
+      "loss_type": "T1: Smooth L1 + Contrastive Margin (gamma=0.25, lambda=0.5)",
+      "checkpoint_path": "experiments/exp027/checkpoints/c2_contrastive_auxiliary.pt",
+      "sha256": "a178dce33f1d2fc0b802ed3200b83e5a10d8348bd7beba8de9fa7a8273e2a6d0",
+      "val_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 39.0,
+        "conditional_sound_pct": 59.09,
+        "exact_best_pct": 13.0,
+        "median_cpl": 39.0,
+        "capped_cpl": 113.0,
+        "blunder_rate_pct": 15.0,
+        "mate_blunder_pct": 1.0,
+        "mean_latency_ms": 38.99,
+        "p50_latency_ms": 40.27,
+        "p95_latency_ms": 53.55
+      },
+      "dev_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 37.0,
+        "conditional_sound_pct": 54.41,
+        "exact_best_pct": 20.0,
+        "median_cpl": 55.0,
+        "capped_cpl": 176.2,
+        "blunder_rate_pct": 27.0,
+        "mate_blunder_pct": 3.0,
+        "mean_latency_ms": 39.55,
+        "p50_latency_ms": 41.64,
+        "p95_latency_ms": 52.38
+      }
+    },
+    {
+      "condition_id": "C3",
+      "condition_name": "Confidence_Weighted_Contrastive_T2",
+      "loss_type": "T2: Smooth L1 + Confidence-Weighted Contrastive (gamma=0.25, lambda=0.5)",
+      "checkpoint_path": "experiments/exp027/checkpoints/c3_confidence_weighted.pt",
+      "sha256": "8c540d4cdef62340db4047eb91e62e1ade6a1c3822d697c1e6e7fdb07ecaddd5",
+      "val_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 39.0,
+        "conditional_sound_pct": 59.09,
+        "exact_best_pct": 13.0,
+        "median_cpl": 39.0,
+        "capped_cpl": 113.0,
+        "blunder_rate_pct": 15.0,
+        "mate_blunder_pct": 1.0,
+        "mean_latency_ms": 39.91,
+        "p50_latency_ms": 40.69,
+        "p95_latency_ms": 52.48
+      },
+      "dev_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 37.0,
+        "conditional_sound_pct": 54.41,
+        "exact_best_pct": 20.0,
+        "median_cpl": 55.0,
+        "capped_cpl": 176.2,
+        "blunder_rate_pct": 27.0,
+        "mate_blunder_pct": 3.0,
+        "mean_latency_ms": 40.26,
+        "p50_latency_ms": 42.03,
+        "p95_latency_ms": 50.99
+      }
+    },
+    {
+      "condition_id": "C4",
+      "condition_name": "Combined_MultiObjective_T3",
+      "loss_type": "T3: Multi-Objective (Value + Conf Contrastive + Policy CE)",
+      "checkpoint_path": "experiments/exp027/checkpoints/c4_combined_multiobj.pt",
+      "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+      "val_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 42.0,
+        "conditional_sound_pct": 63.64,
+        "exact_best_pct": 15.0,
+        "median_cpl": 39.5,
+        "capped_cpl": 117.3,
+        "blunder_rate_pct": 16.0,
+        "mate_blunder_pct": 1.0,
+        "mean_latency_ms": 39.23,
+        "p50_latency_ms": 40.33,
+        "p95_latency_ms": 53.36
+      },
+      "dev_metrics": {
+        "total_positions": 100,
+        "sound_moves_pct": 32.0,
+        "conditional_sound_pct": 47.06,
+        "exact_best_pct": 18.0,
+        "median_cpl": 65.5,
+        "capped_cpl": 177.0,
+        "blunder_rate_pct": 26.0,
+        "mate_blunder_pct": 3.0,
+        "mean_latency_ms": 42.66,
+        "p50_latency_ms": 42.69,
+        "p95_latency_ms": 50.99
+      }
+    }
+  ],
+  "frozen_selector_parameters": {
+    "S3_ConfidenceAware": {
+      "dispersion_threshold": 0.25,
+      "margin_threshold": 0.1
+    },
+    "S2_ImprovedLearned": {
+      "w_neural_val": 1.0,
+      "w_mat_norm": 0.5,
+      "w_policy_prob": 0.5,
+      "w_see_safety": 0.5
+    },
+    "S1_StaticHeuristic": {
+      "w_capture": 1.0,
+      "w_see": 1.0,
+      "w_defense": 100.0,
+      "w_check": 50.0,
+      "w_center": 20.0
+    }
+  }
+}

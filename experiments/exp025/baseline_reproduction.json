@@ -1,0 +1,55 @@
+{
+  "experiment_id": "EXP-MOSAIC-025",
+  "audit_phase": "Phase 0 (Baseline Reproduction & Audit)",
+  "timestamp": "2026-10-11T15:18:45+05:30",
+  "baseline_source": "experiments/exp024_deep_tactical_value_distillation/exp024_position_results.csv",
+  "benchmark_evaluated": "clean_held_out_benchmark",
+  "benchmark_sha256": "43d18e6f04eae8848e2408e6af80fd26a6e15f100523a114281929d80ff711c2",
+  "total_positions": 300,
+  "audit_verifications": {
+    "zero_sound_candidate_positions": 99,
+    "zero_sound_candidate_rate_pct": 33.0,
+    "at_least_one_sound_candidate_positions": 201,
+    "at_least_one_sound_candidate_rate_pct": 67.0,
+    "baseline_search_sound_moves": 86,
+    "baseline_search_sound_rate_pct": 28.67,
+    "misranking_failures": 115,
+    "misranking_failure_rate_pct": 38.33,
+    "sound_moves_selected_without_sound_candidate": 0,
+    "baseline_median_cpl": 629.5,
+    "baseline_mean_capped_cpl": 540.8,
+    "baseline_mate_blunders": 116,
+    "baseline_mate_blunder_rate_pct": 38.67,
+    "baseline_cand_off_sound_moves": 38,
+    "baseline_cand_off_sound_rate_pct": 12.67,
+    "candidate_expansion_lift_pct": 16.0
+  },
+  "failure_class_decomposition_exp024": {
+    "class_1_no_sound_candidate_generated": {
+      "count": 99,
+      "pct_of_all_positions": 33.0,
+      "pct_of_all_failures": 46.26,
+      "breakdown_of_missing_reference_moves": {
+        "tactical_checks_dropped_by_cap_or_sort": 44,
+        "quiet_tactical_defense": 13,
+        "quiet_pawn_push": 10,
+        "king_escape_move": 6,
+        "other_quiet_moves": 26
+      }
+    },
+    "class_2_sound_candidate_generated_but_misranked": {
+      "count": 115,
+      "pct_of_all_positions": 38.33,
+      "pct_of_all_failures": 53.74
+    },
+    "class_3_search_missed_tactical_consequence": {
+      "count": 0,
+      "note": "Subsumed under class 2 misranking / shallow depth 2 minimax truncation in Exp024"
+    },
+    "class_4_label_scoring_pipeline_error": {
+      "count": 0,
+      "note": "All 300 positions successfully scored with valid legal moves and finite CPL"
+    }
+  },
+  "reproduction_gate_status": "PASS"
+}

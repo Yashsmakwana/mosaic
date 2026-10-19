@@ -1,0 +1,3 @@
+category,num_positions,native_pool_coverage_pct,top5_policy_coverage_pct,median_native_pool_cpl
+puzzle_independent,260,71.15,19.23,0.0
+counterfactual_pair,40,82.5,47.5,0.0

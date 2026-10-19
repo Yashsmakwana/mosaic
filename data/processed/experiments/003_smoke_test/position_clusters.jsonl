@@ -1,0 +1,10 @@
+{"position_id": "pos_30e188fc7047", "cluster_id": 1, "features": {"legal_move_count": 38.0, "material_balance": 0.0, "white_attacked_squares": 35.0, "black_attacked_squares": 31.0, "has_queens": 1.0}}
+{"position_id": "pos_94e5a188cace", "cluster_id": 0, "features": {"legal_move_count": 46.0, "material_balance": 0.0, "white_attacked_squares": 33.0, "black_attacked_squares": 37.0, "has_queens": 1.0}}
+{"position_id": "pos_babef6310557", "cluster_id": 0, "features": {"legal_move_count": 49.0, "material_balance": 0.0, "white_attacked_squares": 34.0, "black_attacked_squares": 36.0, "has_queens": 1.0}}
+{"position_id": "pos_0ff7cbc25249", "cluster_id": 1, "features": {"legal_move_count": 38.0, "material_balance": 0.0, "white_attacked_squares": 35.0, "black_attacked_squares": 36.0, "has_queens": 1.0}}
+{"position_id": "pos_2dfee8e9f323", "cluster_id": 2, "features": {"legal_move_count": 38.0, "material_balance": -2.0, "white_attacked_squares": 34.0, "black_attacked_squares": 35.0, "has_queens": 1.0}}
+{"position_id": "pos_11991d2843a4", "cluster_id": 1, "features": {"legal_move_count": 29.0, "material_balance": 0.0, "white_attacked_squares": 32.0, "black_attacked_squares": 30.0, "has_queens": 1.0}}
+{"position_id": "pos_92a9e98b0062", "cluster_id": 3, "features": {"legal_move_count": 35.0, "material_balance": -1.0, "white_attacked_squares": 29.0, "black_attacked_squares": 36.0, "has_queens": 1.0}}
+{"position_id": "pos_401bd240236a", "cluster_id": 2, "features": {"legal_move_count": 33.0, "material_balance": -1.0, "white_attacked_squares": 37.0, "black_attacked_squares": 32.0, "has_queens": 1.0}}
+{"position_id": "pos_f6faa6807c23", "cluster_id": 2, "features": {"legal_move_count": 29.0, "material_balance": -1.0, "white_attacked_squares": 38.0, "black_attacked_squares": 36.0, "has_queens": 1.0}}
+{"position_id": "pos_d27c464beb40", "cluster_id": 0, "features": {"legal_move_count": 45.0, "material_balance": -1.0, "white_attacked_squares": 37.0, "black_attacked_squares": 43.0, "has_queens": 1.0}}

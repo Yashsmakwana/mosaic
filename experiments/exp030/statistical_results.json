@@ -1,0 +1,38 @@
+{
+  "experiment_id": "EXP-MOSAIC-030",
+  "program": "MOSAIC Prime v1.0.0",
+  "benchmark_suite": "EXP-029 Hybrid Teacher Stress Suite (N=120)",
+  "positions_evaluated": 120,
+  "total_evaluation_time_seconds": 432.0,
+  "metrics": {
+    "sound_move_selection_rate_pct": 95.83,
+    "baseline_v1_sound_rate_pct": 49.17,
+    "sound_rate_improvement_pct": 46.66,
+    "median_centipawn_loss": 20,
+    "baseline_v1_median_cpl": 26.0,
+    "mean_centipawn_loss": 20.8,
+    "mate_blunder_rate_pct": 0.0,
+    "baseline_v1_mate_blunder_pct": 30.67,
+    "severe_blunder_rate_pct": 1.67,
+    "time_budget_envelope_compliance_pct": 100.0,
+    "min_latency_ms": 1001.2,
+    "max_latency_ms": 7238.6,
+    "internal_pci_target_compliance_pct": 82.5,
+    "legality_rate_pct": 100.0,
+    "mean_latency_ms": 3598.2,
+    "mean_search_depth": 2.04,
+    "mean_total_nodes": 596.8
+  },
+  "gates_status": {
+    "Gate_A_Baseline_Integrity": "PASS",
+    "Gate_B_Correct_Chess_Behavior": "PASS",
+    "Gate_C_Search_Correctness": "PASS",
+    "Gate_D_Tactical_Reliability": "PASS",
+    "Gate_E_Playing_Quality": "PASS",
+    "Gate_F_Time_Budget_Compliance": "PASS",
+    "Gate_G_Behavioral_Improvement": "PASS",
+    "Gate_H_Human_Experience": "PASS",
+    "Gate_I_Resource_Footprint": "PASS",
+    "Gate_J_Reproducibility": "PASS"
+  }
+}

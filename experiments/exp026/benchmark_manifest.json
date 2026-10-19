@@ -1,0 +1,77 @@
+{
+  "experiment_id": "EXP-MOSAIC-026",
+  "created_at": "2026-10-11T16:21:06+0530",
+  "generator_frozen": {
+    "generator": "G1_Tactical_Forcing_Expansion",
+    "budget_k": 5,
+    "beam_width": 3,
+    "source_implementation": "src/mosaic/search/candidate_generator.py"
+  },
+  "candidate_pool_manifest": {
+    "path": "experiments\\exp026\\candidate_pool_manifest.jsonl",
+    "sha256": "3ada423637aaddc336491c3d926cd507e0fd5d85dbee1f5fbd308c8340a903ca",
+    "total_records": 800
+  },
+  "benchmarks": {
+    "dev": {
+      "source_path": "experiments\\exp025\\data\\exp025_dev_benchmark.jsonl",
+      "sha256": "3a3276b4e1e1e29eb4eaacbd3c5b3fcf4e98bae4514fb164a856ac5332733136",
+      "stats": {
+        "num_positions": 100,
+        "sound_covered_count": 68,
+        "sound_covered_pct": 68.0,
+        "exact_covered_count": 42,
+        "exact_covered_pct": 42.0,
+        "zero_sound_count": 32,
+        "zero_sound_pct": 32.0,
+        "mean_candidates": 4.56
+      }
+    },
+    "val": {
+      "source_path": "experiments\\exp025\\data\\exp025_val_benchmark.jsonl",
+      "sha256": "46399cbbe6456d67462b621dffe0e0195e64e87c96aa269c26228602bea80380",
+      "stats": {
+        "num_positions": 100,
+        "sound_covered_count": 66,
+        "sound_covered_pct": 66.0,
+        "exact_covered_count": 34,
+        "exact_covered_pct": 34.0,
+        "zero_sound_count": 34,
+        "zero_sound_pct": 34.0,
+        "mean_candidates": 4.44
+      }
+    },
+    "sealed_test": {
+      "source_path": "experiments\\exp025\\data\\exp025_sealed_test_benchmark.jsonl",
+      "sha256": "43d18e6f04eae8848e2408e6af80fd26a6e15f100523a114281929d80ff711c2",
+      "stats": {
+        "num_positions": 300,
+        "sound_covered_count": 239,
+        "sound_covered_pct": 79.67,
+        "exact_covered_count": 205,
+        "exact_covered_pct": 68.33,
+        "zero_sound_count": 61,
+        "zero_sound_pct": 20.33,
+        "mean_candidates": 4.57
+      }
+    },
+    "calibrated_historical": {
+      "source_path": "experiments\\exp025\\data\\exp025_calibrated_historical_benchmark.jsonl",
+      "sha256": "1bdd33129f9deae88f9f711e1fc9bf1c92f6cf6e435b115fbab687c0834478a5",
+      "stats": {
+        "num_positions": 300,
+        "sound_covered_count": 249,
+        "sound_covered_pct": 83.0,
+        "exact_covered_count": 238,
+        "exact_covered_pct": 79.33,
+        "zero_sound_count": 51,
+        "zero_sound_pct": 17.0,
+        "mean_candidates": 4.62
+      }
+    }
+  },
+  "model_baseline": {
+    "checkpoint_path": "data\\processed\\experiments\\018_transposition_tactical\\checkpoints\\moe_tactical_value_only.pt",
+    "sha256": "a8e1692967d6e83021a43e92131c5391af544fc22f5b20d8ac621c8a9fcb01f9"
+  }
+}

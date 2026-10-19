@@ -1,0 +1,70 @@
+{
+  "benchmark": "independent_compositional",
+  "num_positions": 300,
+  "elapsed_seconds": 41.87,
+  "coverage_rates_pct": {
+    "top1_policy": 7.33,
+    "top2_policy": 12.67,
+    "top3_policy": 15.33,
+    "top5_policy": 23.0,
+    "top10_policy": 34.33,
+    "forcing_moves_only": 57.33,
+    "native_candidate_pool": 72.67,
+    "native_pool_strict_best": 69.67
+  },
+  "native_pool_tolerances_pct": {
+    "tol_0cp_exact_best": 70.67,
+    "tol_25cp_sound": 73.67,
+    "tol_50cp_near_sound": 74.33,
+    "tol_100cp_playable": 75.33,
+    "no_sound_candidate_pct": 26.33
+  },
+  "diagnostic_conditions": {
+    "cond1_native": {
+      "sound_moves_pct": 36.67,
+      "median_cpl": 604.0,
+      "mean_capped_cpl": 504.3,
+      "blunder_rate_pct": 59.0,
+      "mate_blunder_pct": 33.0
+    },
+    "cond2_ranking_native": {
+      "sound_moves_pct": 73.67,
+      "median_cpl": 0.0,
+      "mean_capped_cpl": 164.6,
+      "blunder_rate_pct": 23.0,
+      "mate_blunder_pct": 9.0
+    },
+    "cond3_ranking_top5": {
+      "sound_moves_pct": 24.33,
+      "median_cpl": 656.5,
+      "mean_capped_cpl": 566.0,
+      "blunder_rate_pct": 69.33,
+      "mate_blunder_pct": 35.0
+    },
+    "cond4_generation_oracle": {
+      "sound_moves_pct": 100.0,
+      "median_cpl": 0.0,
+      "mean_capped_cpl": 0.0,
+      "blunder_rate_pct": 0.0,
+      "mate_blunder_pct": 0.0
+    },
+    "cond5_ref_candidate_native_eval": {
+      "sound_moves_pct": 25.33,
+      "median_cpl": 489.0,
+      "mean_capped_cpl": 495.7,
+      "blunder_rate_pct": 67.67,
+      "mate_blunder_pct": 26.67
+    }
+  },
+  "search_ceiling_decomposition": {
+    "native_baseline_sound_pct": 36.67,
+    "ranking_oracle_native_sound_pct": 73.67,
+    "ranking_improvement_gain_pct": 37.0,
+    "forcing_expansion_contribution_pct": 49.34,
+    "generation_oracle_sound_pct": 100.0,
+    "candidate_expansion_gain_pct": 26.33,
+    "ref_candidates_with_native_eval_sound_pct": 25.33,
+    "residual_unresolved_error_pct": 0.0,
+    "pct_failures_fixable_by_ranking_alone": 58.42
+  }
+}

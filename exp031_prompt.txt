@@ -1,0 +1,507 @@
+<USER_REQUEST>
+# MOSAIC PRIME — EXTREME CRITICAL EVALUATION
+## EXP-031: Independent Adversarial Audit, Falsification & Capability Verification
+
+**Priority:** CRITICAL  
+**Target:** MOSAIC Prime v1.0.0  
+**Reference:** Frozen MOSAIC v1.0.0 and the complete EXP-030 artifact set  
+**Mission:** Attempt to falsify every major performance, correctness, reliability, and release-readiness claim made by EXP-030.
+
+## 0. Governing Principle
+
+You are not the developer defending MOSAIC Prime.
+
+You are an independent adversarial research team attempting to prove that MOSAIC Prime is weaker, less reliable, less reproducible, or less capable than its report claims.
+
+Treat every EXP-030 metric as an unverified hypothesis until the underlying code, raw data, and reproducible experiments support it.
+
+The previous report declared `PRIME CANDIDATE ADVANCED`, claimed 95.83% sound-move selection across 120 diagnostic positions, zero mate blunders, and complete acceptance-gate compliance.
+
+Do not inherit these verdicts.
+
+Do not accept your own test suite as sufficient evidence of correctness.
+
+Do not rewrite the historical baseline, change the evaluation set after observing results, or hide failures behind aggregate metrics.
+
+**A failed gate is a useful scientific result. A false pass is a research failure.**
+
+---
+
+# 1. Establish Independent Control
+
+Before testing:
+
+1. Locate the actual repository, Prime implementation, v1.0.0 release, UCI integration, configuration, and all EXP-030 artifacts.
+2. Verify hashes of the frozen baseline, Prime checkpoint, code revision, and configuration.
+3. Identify whether the implementation actually corresponds to the reported 1,745 lines and ten architectural modules.
+4. Read the implementation rather than relying on the report's descriptions.
+5. Reproduce the reported baseline and Prime results using independent evaluation code where practical.
+6. Preserve all existing artifacts.
+7. Create an isolated EXP-031 workspace with immutable inputs and append-only results.
+
+Record the exact command, environment, dependency versions, seeds, and configuration for each run.
+
+If an artifact is missing, report it as missing. Do not synthesize replacement evidence.
+
+If a metric cannot be reproduced, mark it `UNVERIFIED` or `FAILED REPRODUCTION`.
+
+---
+
+# 2. Attack the 95.83% Sound-Move Claim
+
+The reported result is 115 sound selections out of 120 positions.
+
+Determine exactly what "sound" means in the implementation and report.
+
+Investigate:
+
+- Is a move considered sound if any teacher endorses it?
+- Is soundness based on a single engine's top move?
+- Are alternative moves accepted when their evaluations differ?
+- Are teacher evaluations normalized across engines and search settings?
+- Are drawish positions, forced defenses, and near-equivalent moves handled consistently?
+- Are mate scores and centipawn scores compared correctly?
+- Are labels generated independently of the candidate being evaluated?
+- Did any positions, annotations, or thresholds influence development before the final run?
+- Is the Prime result calculated from the original 120 positions or a modified subset?
+- Are excluded, failed, timed-out, and unresolved positions counted and disclosed?
+
+Implement an independent position-scoring procedure.
+
+Where feasible, analyze positions using multiple independent references and sufficiently deep analysis. Treat engine agreement as evidence, not absolute chess truth.
+
+Manually inspect every disputed position with the relevant move sequence and tactical refutation.
+
+Report the complete confusion matrix and every disagreement between Prime and the reference labels.
+
+**Required result:** a position-by-position audit of all 120 decisions, with the exact FEN, Prime move, legal alternatives, reference analysis, soundness definition, and verdict.
+
+Do not claim 95.83% soundness unless the scoring procedure supports that conclusion.
+
+---
+
+# 3. Test Statistical Reliability
+
+Recalculate all headline metrics from raw position-level data.
+
+For 115/120 successes, calculate a Wilson confidence interval and clearly state that the sample consists of 120 positions, not 120 independent games or users.
+
+Compare Prime and baseline on identical positions using paired tests.
+
+Report:
+
+- Exact counts and denominators.
+- Confidence intervals.
+- Paired differences.
+- Appropriate paired significance tests.
+- Effect sizes.
+- Results by position category.
+- Results with ambiguous labels excluded and included.
+- Sensitivity to alternative reasonable soundness thresholds.
+
+For zero observed mate blunders, explicitly report the uncertainty. Zero failures in a finite test suite does not establish a zero real-world failure rate.
+
+Do not treat multiple correlated positions from the same game as independent observations.
+
+Use a new held-out confirmatory set for final claims. Do not tune Prime on that set.
+
+---
+
+# 4. Construct a Severe Tactical Adversarial Suite
+
+Generate and independently validate positions that expose common search failures.
+
+Include:
+
+- Mate in one.
+- Forced mate in two or more.
+- Immediate opponent mating threats.
+- Only-move defenses.
+- Quiet defensive moves.
+- Hanging queens and rooks.
+- Forks, pins, skewers, discovered attacks, and double checks.
+- Deflections and decoys.
+- Zwischenzugs.
+- Underpromotions.
+- Promotion races.
+- En passant tactics.
+- Castling rights and tactical castling errors.
+- Perpetual check and forced draws.
+- Fortress positions.
+- Stalemate traps.
+- Sacrifices that fail after a quiet defensive reply.
+- Tempting captures that permit mate.
+- Positions where the correct move appears materially inferior.
+- Positions where the engine must decline a capture.
+- Positions where the only good move is a quiet retreat.
+- Tactical sequences that exceed the nominal search horizon.
+- Positions with several equally good but strategically different moves.
+
+Include adversarial positions that challenge the current evaluator's known weaknesses.
+
+Use a mixture of public, verified test positions and newly generated positions. Deduplicate positions and related game fragments against development data where possible.
+
+Ensure each test position is legal and its reference verdict is independently checked.
+
+### Mandatory tactical metrics
+
+- Mate-in-one detection rate.
+- Mate-threat prevention rate.
+- Forced-defense accuracy.
+- Tactical refutation rate.
+- Severe-blunder rate.
+- Mate-blunder rate.
+- Sound-move selection rate.
+- Median, mean, and tail centipawn loss.
+- Failure rate by tactical category.
+
+Keep unresolved reference positions separate from confirmed successes and failures.
+
+Do not select the final suite based on Prime's performance.
+
+---
+
+# 5. Audit the Search Algorithm Itself
+
+Inspect and test the actual search implementation.
+
+## 5.1 Alpha-beta correctness
+
+Verify:
+
+- Side-to-move score perspective.
+- Negamax sign handling.
+- Alpha-beta window updates.
+- Terminal-state handling.
+- Mate-distance scoring.
+- Ply-relative mate normalization.
+- Quiescence termination.
+- Checkmate detection before stand-pat evaluation.
+- Correct handling of positions where the side to move is in check.
+- Timeout propagation.
+- Incomplete-iteration handling.
+- Search result validity after cancellation.
+
+Construct minimal positions with known outcomes and compare shallow search results against a trusted independent reference implementation.
+
+## 5.2 Transposition table
+
+Test:
+
+- Zobrist hash collisions and key verification.
+- EXACT, LOWERBOUND, and UPPERBOUND semantics.
+- Replacement policy.
+- Depth preference.
+- Mate-score normalization.
+- Repeated positions.
+- Position identity across castling rights, en passant state, and side to move.
+- Stale entries across new games.
+- Correct handling of interrupted searches.
+
+Compare identical positions with the table enabled and disabled. Explain every difference.
+
+## 5.3 Quiescence
+
+Stress:
+
+- Long capture sequences.
+- Checking sequences.
+- Forced evasions.
+- Promotions.
+- Recaptures.
+- Quiet tactical defenses.
+- Delta-pruning edge cases.
+- Stand-pat handling while in check.
+- Search explosion and pathological termination.
+
+Check whether the current implementation omits forcing moves that materially change the result.
+
+## 5.4 Candidate generation
+
+The report claims to resolve an 83.6% candidate-starvation bottleneck using candidate expansion with K between 8 and 16.
+
+Verify this claim against the actual EXP-029 failure records.
+
+Measure how often the best available sound move is absent from the generated candidate pool.
+
+Test positions with many legal moves, quiet defenses, counter-threats, and non-obvious moves.
+
+Compare the restricted candidate search against full legal-move search on tractable positions.
+
+Separate generation failures from ranking failures and evaluation failures. Do not assign causal responsibility without counterfactual evidence.
+
+---
+
+# 6. Attack the Adaptive 1–10 Second Budget
+
+The report claims all 120 positions complied with the time envelope, with a maximum of 7,238 ms.
+
+Reproduce this under stress.
+
+Test:
+
+- Quiet opening positions.
+- High-branching middlegames.
+- Tactical explosions.
+- Long forced sequences.
+- Large transposition tables.
+- Quiescence-heavy positions.
+- Check evasions.
+- Repeated cancellation.
+- `stop` during the first iteration.
+- `stop` during a deeper iteration.
+- New position received during search.
+- Rapid `go` and `stop` sequences.
+- Engine shutdown during search.
+- Multiple consecutive games.
+- Extremely low remaining clock time.
+- Missing or malformed UCI commands.
+
+Measure wall-clock latency externally, not solely using internal timers.
+
+Distinguish computation time from intentional waiting. Confirm that the allotted budget is actually used for useful computation.
+
+Report:
+
+- Minimum, median, mean, P90, P95, P99, and maximum latency.
+- Deadline-overrun rate.
+- Cancellation response time.
+- Completed depth distribution.
+- Node count distribution.
+- CPU utilization.
+- Memory growth.
+- Worst-case behavior.
+
+A single successful 120-position run does not establish reliable deadline compliance.
+
+If a strict 1-second floor conflicts with the GUI's remaining clock, verify that the engine does not lose on time. Document the behavior explicitly.
+
+---
+
+# 7. Test History Awareness and Creative Selection
+
+The report claims zero cyclic oscillations and elimination of the `3...Rg8` opening pathology.
+
+Determine whether the implementation generalizes beyond the examples used to develop it.
+
+Construct positions in which:
+
+- Repeating a move is correct.
+- A repetition is the only practical defense.
+- A draw is the optimal result from a worse position.
+- Retreating is necessary.
+- A rook or queen must return to a previous square.
+- A piece shuffle is strategically justified.
+- A repeated position is harmless.
+- Avoiding repetition loses the game.
+- The engine has a winning advantage and should avoid a draw.
+- The engine is losing and should seek a draw.
+
+Audit the dynamic contempt values, repetition counters, game-history representation, and score interactions.
+
+Verify that the engine does not punish legitimate defensive repetition or choose a losing move merely to avoid a draw.
+
+For creative selection, test whether the reported 25 cp tolerance is measured against a reliable search score or an uncalibrated evaluation.
+
+Measure:
+
+- Quality of selected moves relative to the strongest available alternative.
+- Frequency of deliberate strategic variety.
+- Tactical safety after the selected move.
+- Repetition and oscillation rates.
+- Opening diversity.
+- Position-dependent diversity.
+- Whether creativity increases blunders.
+- Whether the policy repeatedly favors superficial attacks.
+
+Do not equate the absence of one opening pathology with general strategic intelligence.
+
+---
+
+# 8. Play Strength: Run Actual Matches
+
+The EXP-029 report recorded 0–12–0 against selected engines. EXP-030 claims substantial improvement on a 120-position suite, but that does not establish playing strength.
+
+Run reproducible match tests against:
+
+- Frozen MOSAIC v1.0.0.
+- Prime with creative selection disabled.
+- Prime with history awareness disabled.
+- Prime with adaptive budget disabled.
+- Prime with quiescence disabled, as a diagnostic ablation.
+- Appropriate external engines used as offline opponents only.
+
+Use multiple colors, opening positions, and time controls. Preserve PGNs and engine logs.
+
+Where feasible, run paired games from the same starting positions with colors reversed.
+
+Report score, win/draw/loss, color effects, tactical errors, game length, opening diversity, and compute use.
+
+Do not claim Elo strength from a handful of games. Use an adequately sized match plan and confidence intervals before making rating claims.
+
+External engines may be opponents and offline evaluators; they must not be silently called by Prime during its own moves.
+
+---
+
+# 9. Find the Simplest Component That Actually Works
+
+Run controlled ablations. Do not assume all ten reported modules contribute positively.
+
+Compare:
+
+A. Frozen v1.0.0  
+B. Prime search only  
+C. Search + quiescence  
+D. Search + transposition table  
+E. Search + candidate expansion  
+F. Search + history awareness  
+G. Search + creative selection  
+H. Full Prime  
+I. Full Prime with the neural evaluator replaced by a documented material-and-mobility baseline, for diagnostic purposes only  
+J. Full legal-move search versus restricted candidate search on a tractable subset
+
+Keep all other factors fixed where possible.
+
+Report the incremental contribution, compute cost, failure changes, and interactions of each component.
+
+If a module worsens reliability or contributes no measurable benefit, recommend disabling or redesigning it.
+
+Do not preserve complexity merely because it has already been implemented.
+
+---
+
+# 10. Audit the Opening-Line Claim
+
+The report presents a sample game and claims that the `3...Rg8` pathology was eradicated.
+
+Replay the exact historical opening positions under the frozen baseline and Prime.
+
+Then construct a separate set of opening positions that was not used for development.
+
+Analyze the reported sample line move by move. Verify legality and whether the tactical sequence is actually sound, not merely active-looking.
+
+Determine whether Prime's apparent improvement reflects genuine position evaluation or a few manually favored opening patterns.
+
+Measure opening behavior across a broad range of positions and colors.
+
+---
+
+# 11. Reproducibility and Artifact Integrity
+
+Independently regenerate:
+
+- The 120-position decision file.
+- The statistical summary.
+- The benchmark decision matrix.
+- The runtime report.
+- The acceptance-gate results.
+- The release manifest.
+
+Verify that reported totals match raw rows and that no position is silently omitted.
+
+Run repeated evaluations with the same environment and configuration.
+
+Test whether results remain stable across fresh processes, new games, different hash-table states, and controlled random seeds.
+
+Inspect the claimed UCI behavior against the actual adapter.
+
+Test `uci`, `isready`, `ucinewgame`, `position`, `go`, `stop`, `quit`, legal move output, and clock-related commands.
+
+A passing unit test suite does not prove protocol correctness under realistic GUI behavior.
+
+---
+
+# 12. Statistical and Reporting Rules
+
+Every result must include:
+
+- Exact denominator.
+- Exact numerator where applicable.
+- Definition of success.
+- Source artifact.
+- Evaluation configuration.
+- Confidence interval when meaningful.
+- Known limitations.
+- Reproduction command.
+
+Use paired comparisons when evaluating the same positions.
+
+Keep exploratory and confirmatory results separate.
+
+Do not reuse the final confirmatory set to tune weights, search limits, candidate generation, or creative selection.
+
+If any change is made after examining confirmatory results, the set becomes exploratory for that change and a new confirmatory set is required.
+
+No selective reporting. Include regressions and failed tests.
+
+---
+
+# 13. Release Decision
+
+Issue a separate verdict for each dimension:
+
+1. Chess correctness.
+2. Search correctness.
+3. Tactical reliability.
+4. Sound-move selection.
+5. Playing strength.
+6. Adaptive budget compliance.
+7. Behavioral quality.
+8. Human experience.
+9. Resource usage.
+10. Reproducibility.
+
+Allowed statuses:
+
+- `PASS — INDEPENDENTLY REPRODUCED`
+- `PASS WITH LIMITATIONS`
+- `FAIL`
+- `UNVERIFIED`
+- `INSUFFICIENT EVIDENCE`
+
+The overall result must be the weakest status required by the release-critical gates, not the average of all gates.
+
+A single critical correctness failure blocks release advancement.
+
+Do not automatically accept Prime because it outperforms the v1 selector on one diagnostic set.
+
+---
+
+# 14. Final Deliverables
+
+Create an isolated EXP-031 package containing:
+
+- `adversarial_audit_report.md`
+- `position_level_findings.csv`
+- `tactical_suite_manifest.json`
+- `search_correctness_results.json`
+- `budget_stress_results.json`
+- `ablation_results.csv`
+- `match_results.csv`
+- `failure_reproductions.md`
+- `artifact_integrity_report.md`
+- `acceptance_gate_verdicts.json`
+- `reproduction_instructions.md`
+- Raw logs, PGNs, and machine-readable metrics.
+
+Store each experiment's exact configuration and source revision.
+
+Update the knowledge vault only after the evidence is written and audited. Preserve EXP-030 as the historical report; do not rewrite it to reflect EXP-031.
+
+## Final instruction
+
+Assume MOSAIC Prime may be overfitted, mismeasured, incorrectly implemented, or simply weaker than claimed.
+
+Try to make it fail.
+
+Try to find positions where it hangs a queen, misses mate, rejects a forced draw, repeats uselessly, over-runs its deadline, misreports its depth, or behaves differently after a restart.
+
+Try to reproduce the headline metrics independently.
+
+If Prime survives, the evidence will justify increased confidence. If it fails, identify the smallest reproducible cause and recommend the next experiment.
+
+**Do not optimize for a PASS verdict. Optimize for discovering the truth about MOSAIC Prime.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-10-15T22:28:53+05:30.
+</ADDITIONAL_METADATA>

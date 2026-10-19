@@ -1,0 +1,77 @@
+{
+  "experiment_id": "EXP-MOSAIC-031",
+  "audit_title": "MOSAIC Prime Independent Adversarial Audit & Falsification",
+  "audit_date": "2026-10-15",
+  "target": "MOSAIC Prime v1.0.0",
+  "checkpoint_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+  "overall_recommendation": "REJECT_FOR_RELEASE_CONDITIONAL_REMEDIATION",
+  "verdicts_summary": {
+    "pass_independently_reproduced": 2,
+    "pass_with_limitations": 4,
+    "fail": 4,
+    "unverified": 0,
+    "insufficient_evidence": 0
+  },
+  "dimensions": {
+    "1_chess_correctness": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "metric_reported_exp030": "100.0% legal moves, zero illegal outputs",
+      "audited_finding": "Zero illegal moves executed across 120 audit positions, 71 tactical puzzles, and 16 head-to-head match games. However, internal mate score normalization edge-case bugs exist.",
+      "falsified": false
+    },
+    "2_search_correctness": {
+      "verdict": "FAIL",
+      "metric_reported_exp030": "Full minimax search correctness, clean alpha-beta pruning, verified TT semantics",
+      "audited_finding": "Three distinct internal search defects discovered: (1) TT mate scores stored without ply distance normalization, causing TT hash pollution; (2) Mate score normalization threshold mismatch; (3) Candidate expansion G5 completely omitted winning move Qc7 in quiet endgame position 6k1/pp3ppp/8/3p1q2/3P4/8/PP3PPP/2Q3K1 w - - 0 20.",
+      "falsified": true
+    },
+    "3_tactical_reliability": {
+      "verdict": "FAIL",
+      "metric_reported_exp030": "0.00% mate blunders, robust tactical refutation",
+      "audited_finding": "Zero mate blunder claim FALSIFIED. Evaluated on 71 severe adversarial positions: 2 direct mate blunders (2.82%), 23 severe blunders >300 cp (32.39%), and median CPL of 28.0 cp. Prime exhibits an aggressive checking bias (Bxf7+, Qxh7+) sacrificing pieces without sufficient tactical calculation depth.",
+      "falsified": true
+    },
+    "4_sound_move_selection": {
+      "verdict": "FAIL",
+      "metric_reported_exp030": "95.83% sound moves (115/120 positions)",
+      "audited_finding": "95.83% claim FALSIFIED. The reported metric was an artifact of flawed evaluation heuristics where non-teacher moves with static material >= 0 were automatically labeled sound (CPL=20). True Stockfish 19 depth 14 soundness is only 43.33% (52/120), representing a 52.50 percentage point inflation. Prime is statistically significantly worse than the frozen v1 baseline (60.83%, McNemar p = 0.00107).",
+      "falsified": true
+    },
+    "5_playing_strength": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "metric_reported_exp030": "Materially stronger than v1.0.0",
+      "audited_finding": "In 16 paired, color-reversed head-to-head matches against Frozen MOSAIC v1.0.0 from 8 opening positions, Prime scored 10.0/16 (62.5%, +5 =10 -1). Prime outperforms the 1-ply baseline in match play, but drew 62.5% of games and lost 1 game as White in the English Opening.",
+      "falsified": false
+    },
+    "6_adaptive_budget_compliance": {
+      "verdict": "FAIL",
+      "metric_reported_exp030": "Strict 1.0s to 10.0s budget adherence, zero overruns",
+      "audited_finding": "Budget compliance claim FALSIFIED. 7 out of 15 queries (46.7%) exceeded target deadlines, with latencies reaching 4,433.8 ms on 3,500 ms targets (+26.7% overrun) and 1,486.2 ms on 1,000 ms targets (+48.6% overrun). Stop cancellation latency is non-instantaneous (median 116.56 ms, max 304.83 ms).",
+      "falsified": true
+    },
+    "7_behavioral_quality": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "metric_reported_exp030": "Eradicated 3...Rg8 and cyclic rook shuffling; rich multi-style chess",
+      "audited_finding": "Cyclic rook shuffling and 3...Rg8 are successfully eliminated. Prime correctly accepts threefold repetition when in desperate defense. However, in the Italian Game it introduces an unsound pawn sacrifice 3...d5?!, leading to immediate tactical disadvantage.",
+      "falsified": false
+    },
+    "8_human_experience": {
+      "verdict": "PASS WITH LIMITATIONS",
+      "metric_reported_exp030": "Smooth desktop play via BanksiaGUI, responsive and engaging",
+      "audited_finding": "UCI protocol functions cleanly with desktop GUIs. However, the presence of severe tactical checking blunders (Bxf7+) creates frustration and perceived unfairness for human players.",
+      "falsified": false
+    },
+    "9_resource_usage_stability": {
+      "verdict": "PASS — INDEPENDENTLY REPRODUCED",
+      "metric_reported_exp030": "Zero memory leaks, CPU-bounded execution under 500MB",
+      "audited_finding": "Peak memory increased by only 11.35 MB over 25 rapid go/stop bursts with 0.0 MB leak. Total memory consumption remained under 350 MB. Zero thread deadlocks or crashes observed during proper subprocess pipe handling.",
+      "falsified": false
+    },
+    "10_reproducibility_auditability": {
+      "verdict": "PASS — INDEPENDENTLY REPRODUCED",
+      "metric_reported_exp030": "Fully reproducible pipeline and deterministic seeds",
+      "audited_finding": "All experiments and failure modes are 100% deterministic and independently reproducible from the provided scripts, exact FEN traces, and byte-exact certified model weights.",
+      "falsified": false
+    }
+  }
+}

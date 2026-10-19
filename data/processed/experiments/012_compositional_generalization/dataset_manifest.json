@@ -1,0 +1,11 @@
+{
+  "experiment": "012_compositional_generalization",
+  "total_benchmark_positions": 160,
+  "tracks": {
+    "track_a": "Familiar generalization (held-out games/players)",
+    "track_b": "Novel configurations (uncommon piece placement & rare motifs)",
+    "track_c": "Compositional generalization (multi-motif interactions)",
+    "track_d": "Counterfactual & adversarial pairs (controlled perturbations)"
+  },
+  "created_at": "2026-10-09T12:31:59Z"
+}

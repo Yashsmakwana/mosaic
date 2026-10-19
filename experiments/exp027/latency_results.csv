@@ -1,0 +1,15 @@
+benchmark,condition_id,condition_name,mean_latency_ms,p50_latency_ms,p90_latency_ms,p95_latency_ms,total_nodes,qsearch_nodes,wall_time_s
+sealed_test,C0_S0,Frozen_Baseline_Search,95.1,95.59,142.62,149.77,83.3,69.1,28.61
+sealed_test,C0_S3,Frozen_Baseline_S3,2.07,2.1,2.79,2.91,5.6,0.0,0.7
+sealed_test,C1_S3,Retrained_Baseline_T0_S3,34.64,33.75,46.59,48.64,5.6,0.0,10.48
+sealed_test,C2_S3,Contrastive_Auxiliary_T1_S3,35.74,35.04,47.23,50.08,5.6,0.0,10.82
+sealed_test,C3_S3,Confidence_Weighted_T2_S3,36.05,35.72,48.28,53.63,5.6,0.0,10.91
+sealed_test,C4_S3,Combined_MultiObjective_T3_S3,37.78,36.3,50.2,55.24,5.6,0.0,11.43
+sealed_test,C5_Oracle,Diagnostic_Stockfish_Oracle,0.11,0.1,0.17,0.19,0.0,0.0,0.09
+calibrated_historical,C0_S0,Frozen_Baseline_Search,103.51,104.42,143.53,153.38,85.6,71.5,31.14
+calibrated_historical,C0_S3,Frozen_Baseline_S3,1.92,1.93,2.65,2.77,5.6,0.0,0.65
+calibrated_historical,C1_S3,Retrained_Baseline_T0_S3,33.92,33.57,46.49,49.01,5.6,0.0,10.26
+calibrated_historical,C2_S3,Contrastive_Auxiliary_T1_S3,34.62,33.65,46.79,49.62,5.6,0.0,10.48
+calibrated_historical,C3_S3,Confidence_Weighted_T2_S3,35.72,34.29,45.9,49.82,5.6,0.0,10.81
+calibrated_historical,C4_S3,Combined_MultiObjective_T3_S3,34.25,33.69,45.56,47.82,5.6,0.0,10.37
+calibrated_historical,C5_Oracle,Diagnostic_Stockfish_Oracle,0.1,0.09,0.16,0.17,0.0,0.0,0.07

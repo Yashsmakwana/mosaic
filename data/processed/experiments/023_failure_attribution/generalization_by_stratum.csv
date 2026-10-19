@@ -1,0 +1,5 @@
+stratum,num_positions,sound_moves_pct,sound_ci95_low,sound_ci95_high,median_cpl,capped_cpl,mean_cpl,inaccuracy_rate_pct,blunder_rate_pct,mate_blunder_rate_pct,mean_latency_ms,median_latency_ms,p95_latency_ms,mean_total_nodes,legal_moves_pct
+elite,50,32.0,20.0,46.0,119.5,307.46,473.42,14.0,46.0,2.0,131.25,131.03,177.08,80.72,100.0
+human_standard,50,26.0,14.0,38.0,167.5,308.12,317.06,10.0,48.0,6.0,130.83,128.04,203.76,93.42,100.0
+puzzle,50,34.0,20.0,48.0,1043.5,615.5,4323.04,0.0,66.0,54.0,125.79,130.79,183.66,111.66,100.0
+overall_sampled,150,30.67,23.33,38.67,269.5,410.36,1704.51,8.0,53.33,20.67,129.29,130.47,187.59,95.27,100.0

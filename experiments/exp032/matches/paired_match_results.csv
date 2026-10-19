@@ -1,0 +1,17 @@
+game_id,opening,white,black,white_is_prime,result,winner,reason,moves_played,duration_seconds,illegal_moves,prime_outcome,prime_score
+1,Italian Game,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,35,5.3,0,LOSS,0.0
+2,Italian Game,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1/2-1/2,Draw,threefold_repetition,70,13.2,0,DRAW,0.5
+3,Ruy Lopez,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,42,7.4,0,LOSS,0.0
+4,Ruy Lopez,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1-0,White,checkmate,47,9.8,0,LOSS,0.0
+5,Sicilian Defense,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,74,14.1,0,LOSS,0.0
+6,Sicilian Defense,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1/2-1/2,Draw,max_plies_limit,80,15.0,0,DRAW,0.5
+7,Queen's Gambit,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,60,11.9,0,LOSS,0.0
+8,Queen's Gambit,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,0-1,Black,checkmate,32,6.4,0,WIN,1.0
+9,French Defense,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,28,4.9,0,LOSS,0.0
+10,French Defense,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1/2-1/2,Draw,max_plies_limit,80,15.6,0,DRAW,0.5
+11,Caro-Kann,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,40,9.3,0,LOSS,0.0
+12,Caro-Kann,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,0-1,Black,checkmate,28,5.9,0,WIN,1.0
+13,King's Indian,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,0-1,Black,checkmate,72,13.1,0,LOSS,0.0
+14,King's Indian,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1/2-1/2,Draw,max_plies_limit,80,16.1,0,DRAW,0.5
+15,English Opening,MOSAIC Prime v1.1,Frozen MOSAIC v1.0.0,True,1/2-1/2,Draw,max_plies_limit,80,15.0,0,DRAW,0.5
+16,English Opening,Frozen MOSAIC v1.0.0,MOSAIC Prime v1.1,False,1/2-1/2,Draw,max_plies_limit,80,16.4,0,DRAW,0.5

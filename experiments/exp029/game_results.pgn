@@ -1,0 +1,156 @@
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G01"]
+[White "MOSAIC v1.0.0"]
+[Black "Stockfish_19_d3"]
+[Result "0-1"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "38"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Bb5 { [%eval 0.75] [%clk 22.5ms] } 4... Nf6 { [%opp_move] } 5. Bxc6 { [%eval 1.17] [%clk 16.2ms] } 5... bxc6 { [%opp_move] } 6. Nxe5 { [%eval 0.99] [%clk 16.9ms] } 6... d6 { [%opp_move] } 7. Nxc6 { [%eval 1.10] [%clk 18.4ms] } 7... Qd7 { [%opp_move] } 8. h4 { [%eval 0.99] [%clk 14.4ms] } 8... Qxc6 { [%opp_move] } 9. O-O { [%eval 0.60] [%clk 56.6ms] } 9... Bb6 { [%opp_move] } 10. Re1 { [%eval 0.65] [%clk 13.7ms] } 10... Bxf2+ { [%opp_move] } 11. Kf1 { [%eval 0.52] [%clk 13.0ms] } 11... Bxe1 { [%opp_move] } 12. Qxe1 { [%eval 0.73] [%clk 15.5ms] } 12... Qc4+ { [%opp_move] } 13. Kg1 { [%eval 0.35] [%clk 13.6ms] } 13... Qd4+ { [%opp_move] } 14. Qf2 { [%eval 0.77] [%clk 13.1ms] } 14... Qxf2+ { [%opp_move] } 15. Kh1 { [%eval 0.24] [%clk 13.4ms] } 15... Qxh4+ { [%opp_move] } 16. Kg1 { [%eval 0.71] [%clk 18.9ms] } 16... Qe1+ { [%opp_move] } 17. Kh2 { [%eval 0.72] [%clk 19.5ms] } 17... Ng4+ { [%opp_move] } 18. Kh3 { [%eval 0.71] [%clk 19.3ms] } 18... Qxc1 { [%opp_move] } 19. g3 { [%eval 0.33] [%clk 36.2ms] } 19... Qh1# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G02"]
+[White "Stockfish_19_d3"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "31"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 { [%opp_move] } 4... Nf6 { [%eval 0.81] [%clk 34.4ms] } 5. d4 { [%opp_move] } 5... exd4 { [%eval 1.00] [%clk 41.4ms] } 6. cxd4 { [%opp_move] } 6... Bxd4 { [%eval 1.00] [%clk 53.5ms] } 7. Nxd4 { [%opp_move] } 7... Nxd4 { [%eval 0.85] [%clk 32.5ms] } 8. Qxd4 { [%opp_move] } 8... O-O { [%eval 0.58] [%clk 42.5ms] } 9. Nd2 { [%opp_move] } 9... d6 { [%eval 0.59] [%clk 49.0ms] } 10. O-O { [%opp_move] } 10... h6 { [%eval 0.57] [%clk 38.4ms] } 11. b4 { [%opp_move] } 11... g5 { [%eval 0.56] [%clk 36.1ms] } 12. Qd3 { [%opp_move] } 12... g4 { [%eval 0.56] [%clk 37.8ms] } 13. Bb2 { [%opp_move] } 13... Re8 { [%eval 0.56] [%clk 40.0ms] } 14. h3 { [%opp_move] } 14... gxh3 { [%eval 0.80] [%clk 56.2ms] } 15. Qf3 { [%opp_move] } 15... Nxe4 { [%eval 0.94] [%clk 33.4ms] } 16. Qxf7# { [%opp_move] } 1-0
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G03"]
+[White "MOSAIC v1.0.0"]
+[Black "Stockfish_19_d3"]
+[Result "0-1"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "48"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 { [%eval 1.01] [%clk 46.0ms] } 4... exd5 { [%opp_move] } 5. Qa4+ { [%eval 0.85] [%clk 37.8ms] } 5... c6 { [%opp_move] } 6. h4 { [%eval 0.78] [%clk 49.4ms] } 6... Bd6 { [%opp_move] } 7. Nf3 { [%eval 0.75] [%clk 49.0ms] } 7... O-O { [%opp_move] } 8. Ng5 { [%eval 0.76] [%clk 49.7ms] } 8... Re8 { [%opp_move] } 9. Nxf7 { [%eval 0.57] [%clk 53.8ms] } 9... Kxf7 { [%opp_move] } 10. g3 { [%eval 0.51] [%clk 36.7ms] } 10... Kg8 { [%opp_move] } 11. Be3 { [%eval 0.51] [%clk 48.4ms] } 11... Kh8 { [%opp_move] } 12. O-O-O { [%eval 0.57] [%clk 48.0ms] } 12... a5 { [%opp_move] } 13. Bg5 { [%eval 0.59] [%clk 32.5ms] } 13... b5 { [%opp_move] } 14. Bxf6 { [%eval 0.93] [%clk 54.4ms] } 14... Qxf6 { [%opp_move] } 15. h5 { [%eval 0.57] [%clk 57.0ms] } 15... bxa4 { [%opp_move] } 16. Nxa4 { [%eval 0.44] [%clk 56.8ms] } 16... c5 { [%opp_move] } 17. dxc5 { [%eval 0.45] [%clk 55.3ms] } 17... Bf8 { [%opp_move] } 18. Rxd5 { [%eval 0.47] [%clk 48.6ms] } 18... Qxf2 { [%opp_move] } 19. h6 { [%eval 0.35] [%clk 26.8ms] } 19... gxh6 { [%opp_move] } 20. b3 { [%eval 0.33] [%clk 44.1ms] } 20... Ra6 { [%opp_move] } 21. c6 { [%eval 0.17] [%clk 39.2ms] } 21... Qe1+ { [%opp_move] } 22. Kb2 { [%eval 0.55] [%clk 21.6ms] } 22... Bg7+ { [%opp_move] } 23. Nc3 { [%eval 0.38] [%clk 28.7ms] } 23... Qxc3+ { [%opp_move] } 24. Kb1 { [%eval 0.56] [%clk 26.3ms] } 24... Qb2# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G04"]
+[White "Stockfish_19_d3"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "87"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. e3 { [%opp_move] } 4... dxc4 { [%eval 0.84] [%clk 44.3ms] } 5. Bxc4 { [%opp_move] } 5... Qe7 { [%eval 0.78] [%clk 25.6ms] } 6. e4 { [%opp_move] } 6... Rg8 { [%eval 0.78] [%clk 29.6ms] } 7. Nf3 { [%opp_move] } 7... Rh8 { [%eval 0.78] [%clk 31.1ms] } 8. O-O { [%opp_move] } 8... Rg8 { [%eval 0.80] [%clk 28.0ms] } 9. e5 { [%opp_move] } 9... h6 { [%eval 0.80] [%clk 24.3ms] } 10. exf6 { [%opp_move] } 10... gxf6 { [%eval 0.65] [%clk 52.4ms] } 11. Re1 { [%opp_move] } 11... Rh8 { [%eval 0.58] [%clk 36.0ms] } 12. Bf4 { [%opp_move] } 12... Rg8 { [%eval 0.58] [%clk 41.8ms] } 13. Bb5+ { [%opp_move] } 13... Nd7 { [%eval 0.75] [%clk 39.1ms] } 14. a3 { [%opp_move] } 14... Rh8 { [%eval 0.59] [%clk 43.4ms] } 15. b4 { [%opp_move] } 15... Rg8 { [%eval 0.63] [%clk 25.4ms] } 16. Bd3 { [%opp_move] } 16... Rh8 { [%eval 0.61] [%clk 43.2ms] } 17. Ra2 { [%opp_move] } 17... Rg8 { [%eval 0.62] [%clk 41.3ms] } 18. Bb1 { [%opp_move] } 18... Rh8 { [%eval 0.61] [%clk 43.1ms] } 19. Bxc7 { [%opp_move] } 19... Rg8 { [%eval 0.54] [%clk 39.3ms] } 20. Qd2 { [%opp_move] } 20... Rh8 { [%eval 0.52] [%clk 37.4ms] } 21. b5 { [%opp_move] } 21... Rg8 { [%eval 0.51] [%clk 23.3ms] } 22. Bg3 { [%opp_move] } 22... Rh8 { [%eval 0.51] [%clk 47.2ms] } 23. Bh4 { [%opp_move] } 23... Rg8 { [%eval 0.51] [%clk 39.2ms] } 24. Be4 { [%opp_move] } 24... Rh8 { [%eval 0.50] [%clk 42.7ms] } 25. h3 { [%opp_move] } 25... Rg8 { [%eval 0.51] [%clk 40.2ms] } 26. Kh1 { [%opp_move] } 26... Rh8 { [%eval 0.50] [%clk 47.2ms] } 27. g4 { [%opp_move] } 27... Rg8 { [%eval 0.51] [%clk 37.6ms] } 28. Rc2 { [%opp_move] } 28... Qxa3 { [%eval 0.75] [%clk 29.3ms] } 29. Bh7 { [%opp_move] } 29... Rh8 { [%eval 0.59] [%clk 34.6ms] } 30. Be4 { [%opp_move] } 30... Rg8 { [%eval 0.59] [%clk 42.1ms] } 31. d5 { [%opp_move] } 31... exd5 { [%eval 0.60] [%clk 54.8ms] } 32. Bh7+ { [%opp_move] } 32... Be7 { [%eval 0.98] [%clk 23.2ms] } 33. Bxg8 { [%opp_move] } 33... Rb8 { [%eval 0.38] [%clk 40.0ms] } 34. Bh7 { [%opp_move] } 34... b6 { [%eval 0.36] [%clk 25.7ms] } 35. Nd4 { [%opp_move] } 35... Bb7 { [%eval 0.36] [%clk 48.7ms] } 36. Nc6 { [%opp_move] } 36... Bxc6 { [%eval 0.45] [%clk 56.3ms] } 37. bxc6 { [%opp_move] } 37... d4 { [%eval 0.21] [%clk 45.8ms] } 38. Bg3 { [%opp_move] } 38... dxc3 { [%eval 0.88] [%clk 55.9ms] } 39. Qxd7+ { [%opp_move] } 39... Kf8 { [%eval 0.82] [%clk 20.9ms] } 40. Bxb8 { [%opp_move] } 40... Bd6 { [%eval 0.33] [%clk 40.6ms] } 41. Bxd6+ { [%opp_move] } 41... Kg7 { [%eval 0.53] [%clk 30.4ms] } 42. Bxa3 { [%opp_move] } 42... Kxh7 { [%eval 0.72] [%clk 45.5ms] } 43. Qxf7+ { [%opp_move] } 43... Kh8 { [%eval 0.78] [%clk 19.5ms] } 44. Re8# { [%opp_move] } 1-0
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G05"]
+[White "MOSAIC v1.0.0"]
+[Black "Dragon_3.3_d3"]
+[Result "0-1"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "28"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Bb5 { [%eval 0.75] [%clk 4.3ms] } 4... Nf6 { [%opp_move] } 5. Bxc6 { [%eval 1.17] [%clk 3.6ms] } 5... bxc6 { [%opp_move] } 6. Nxe5 { [%eval 0.99] [%clk 3.2ms] } 6... Nxe4 { [%opp_move] } 7. Qh5 { [%eval 0.79] [%clk 52.7ms] } 7... Qf6 { [%opp_move] } 8. Nxf7 { [%eval 0.98] [%clk 54.0ms] } 8... Qxf2+ { [%opp_move] } 9. Kd1 { [%eval 1.20] [%clk 17.3ms] } 9... O-O { [%opp_move] } 10. Qxc5 { [%eval 0.62] [%clk 44.3ms] } 10... Qxc5 { [%opp_move] } 11. b3 { [%eval 0.39] [%clk 33.8ms] } 11... Nf2+ { [%opp_move] } 12. Ke2 { [%eval 0.82] [%clk 27.4ms] } 12... Ba6+ { [%opp_move] } 13. Ke1 { [%eval 0.46] [%clk 35.0ms] } 13... Rae8+ { [%opp_move] } 14. Ne5 { [%eval 0.43] [%clk 18.1ms] } 14... Rxe5# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G06"]
+[White "Dragon_3.3_d3"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "55"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 { [%opp_move] } 4... Nf6 { [%eval 0.81] [%clk 3.5ms] } 5. d4 { [%opp_move] } 5... exd4 { [%eval 1.00] [%clk 2.8ms] } 6. e5 { [%opp_move] } 6... dxc3 { [%eval 0.95] [%clk 35.0ms] } 7. exf6 { [%opp_move] } 7... gxf6 { [%eval 0.85] [%clk 29.1ms] } 8. Qe2+ { [%opp_move] } 8... Qe7 { [%eval 0.93] [%clk 31.3ms] } 9. Nxc3 { [%opp_move] } 9... Qxe2+ { [%eval 1.20] [%clk 46.4ms] } 10. Bxe2 { [%opp_move] } 10... O-O { [%eval 0.69] [%clk 38.4ms] } 11. Nd5 { [%opp_move] } 11... d6 { [%eval 0.70] [%clk 27.2ms] } 12. Bh6 { [%opp_move] } 12... Bg4 { [%eval 0.65] [%clk 38.8ms] } 13. Nxf6+ { [%opp_move] } 13... Kh8 { [%eval 0.97] [%clk 13.6ms] } 14. Nxg4 { [%opp_move] } 14... Nd4 { [%eval 0.33] [%clk 41.8ms] } 15. Nxd4 { [%opp_move] } 15... Bxd4 { [%eval 0.75] [%clk 37.2ms] } 16. Bxf8 { [%opp_move] } 16... Rxf8 { [%eval 0.65] [%clk 34.7ms] } 17. Rc1 { [%opp_move] } 17... Bxb2 { [%eval 0.46] [%clk 40.5ms] } 18. Rxc7 { [%opp_move] } 18... f5 { [%eval 0.34] [%clk 30.3ms] } 19. Ne3 { [%opp_move] } 19... h6 { [%eval 0.41] [%clk 32.4ms] } 20. Rxb7 { [%opp_move] } 20... Kg8 { [%eval 0.43] [%clk 38.5ms] } 21. Rxb2 { [%opp_move] } 21... Kh8 { [%eval 0.44] [%clk 37.5ms] } 22. f4 { [%opp_move] } 22... Kg8 { [%eval 0.47] [%clk 22.1ms] } 23. Kf2 { [%opp_move] } 23... Re8 { [%eval 0.39] [%clk 23.9ms] } 24. Bc4+ { [%opp_move] } 24... Kh7 { [%eval 0.34] [%clk 25.0ms] } 25. Rb7+ { [%opp_move] } 25... Kh8 { [%eval 0.54] [%clk 37.8ms] } 26. Nd5 { [%opp_move] } 26... Re1 { [%eval 0.01] [%clk 27.6ms] } 27. Rxe1 { [%opp_move] } 27... a5 { [%eval 0.43] [%clk 24.6ms] } 28. Re8# { [%opp_move] } 1-0
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G07"]
+[White "MOSAIC v1.0.0"]
+[Black "Dragon_3.3_d3"]
+[Result "0-1"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "46"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 { [%eval 1.01] [%clk 3.5ms] } 4... exd5 { [%opp_move] } 5. Qa4+ { [%eval 0.85] [%clk 4.1ms] } 5... c6 { [%opp_move] } 6. h4 { [%eval 0.78] [%clk 3.5ms] } 6... Bd6 { [%opp_move] } 7. Nf3 { [%eval 0.75] [%clk 2.4ms] } 7... h6 { [%opp_move] } 8. Nxd5 { [%eval 0.55] [%clk 50.2ms] } 8... Nxd5 { [%opp_move] } 9. g3 { [%eval 0.52] [%clk 33.2ms] } 9... Nf6 { [%opp_move] } 10. Be3 { [%eval 0.52] [%clk 53.1ms] } 10... O-O { [%opp_move] } 11. O-O-O { [%eval 0.58] [%clk 29.6ms] } 11... Ng4 { [%opp_move] } 12. Bxh6 { [%eval 0.29] [%clk 51.9ms] } 12... gxh6 { [%opp_move] } 13. h5 { [%eval 0.41] [%clk 50.3ms] } 13... Nxf2 { [%opp_move] } 14. Ne5 { [%eval 0.38] [%clk 34.3ms] } 14... Qg5+ { [%opp_move] } 15. e3 { [%eval 0.55] [%clk 37.9ms] } 15... Nxh1 { [%opp_move] } 16. b3 { [%eval 0.32] [%clk 41.1ms] } 16... Nf2 { [%opp_move] } 17. Nxc6 { [%eval 0.13] [%clk 46.3ms] } 17... Nxc6 { [%opp_move] } 18. d5 { [%eval 0.32] [%clk 58.6ms] } 18... Ne5 { [%opp_move] } 19. Qa5 { [%eval 0.33] [%clk 30.7ms] } 19... Re8 { [%opp_move] } 20. b4 { [%eval 0.32] [%clk 30.2ms] } 20... Neg4 { [%opp_move] } 21. b5 { [%eval 0.37] [%clk 48.1ms] } 21... Bf5 { [%opp_move] } 22. a4 { [%eval 0.32] [%clk 49.4ms] } 22... Ba3+ { [%opp_move] } 23. Kd2 { [%eval 0.77] [%clk 20.7ms] } 23... Qxe3# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G08"]
+[White "Dragon_3.3_d3"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "55"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 { [%opp_move] } 4... dxc4 { [%eval 1.00] [%clk 40.5ms] } 5. e3 { [%opp_move] } 5... Qe7 { [%eval 0.90] [%clk 43.8ms] } 6. Bxc4 { [%opp_move] } 6... Rg8 { [%eval 0.78] [%clk 40.0ms] } 7. e4 { [%opp_move] } 7... Rh8 { [%eval 0.78] [%clk 33.2ms] } 8. O-O { [%opp_move] } 8... Rg8 { [%eval 0.80] [%clk 27.8ms] } 9. e5 { [%opp_move] } 9... h6 { [%eval 0.80] [%clk 2.5ms] } 10. exf6 { [%opp_move] } 10... gxf6 { [%eval 0.65] [%clk 2.9ms] } 11. Bf4 { [%opp_move] } 11... Rh8 { [%eval 0.58] [%clk 39.0ms] } 12. d5 { [%opp_move] } 12... exd5 { [%eval 0.60] [%clk 30.8ms] } 13. Nxd5 { [%opp_move] } 13... Qe6 { [%eval 0.57] [%clk 31.7ms] } 14. Nxc7+ { [%opp_move] } 14... Ke7 { [%eval 0.95] [%clk 20.1ms] } 15. Bxe6 { [%opp_move] } 15... fxe6 { [%eval 0.69] [%clk 34.2ms] } 16. Nh4 { [%opp_move] } 16... b6 { [%eval 0.36] [%clk 28.8ms] } 17. Ng6+ { [%opp_move] } 17... Kf7 { [%eval 0.80] [%clk 19.2ms] } 18. Nxh8+ { [%opp_move] } 18... Kg7 { [%eval 0.54] [%clk 21.1ms] } 19. Qg4+ { [%opp_move] } 19... Kh7 { [%eval 0.78] [%clk 19.0ms] } 20. Nxa8 { [%opp_move] } 20... Kxh8 { [%eval 0.70] [%clk 26.5ms] } 21. Bxb8 { [%opp_move] } 21... a6 { [%eval 0.34] [%clk 22.2ms] } 22. Nxb6 { [%opp_move] } 22... Bb7 { [%eval 0.36] [%clk 38.3ms] } 23. Qxe6 { [%opp_move] } 23... a5 { [%eval 0.36] [%clk 46.4ms] } 24. Qxf6+ { [%opp_move] } 24... Kg8 { [%eval 0.56] [%clk 23.0ms] } 25. Qe6+ { [%opp_move] } 25... Kh7 { [%eval 0.55] [%clk 32.7ms] } 26. Be5 { [%opp_move] } 26... h5 { [%eval 0.35] [%clk 47.4ms] } 27. Qf7+ { [%opp_move] } 27... Kh6 { [%eval 0.72] [%clk 29.9ms] } 28. Bf4# { [%opp_move] } 1-0
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G09"]
+[White "MOSAIC v1.0.0"]
+[Black "Lc0_CPU_n30"]
+[Result "0-1"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "14"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Bb5 { [%eval 0.75] [%clk 4.3ms] } 4... a6 { [%opp_move] } 5. Bxc6 { [%eval 1.17] [%clk 53.5ms] } 5... dxc6 { [%opp_move] } 6. Nxe5 { [%eval 0.99] [%clk 33.6ms] } 6... Qd4 { [%opp_move] } 7. Nf3 { [%eval 0.90] [%clk 35.8ms] } 7... Qxf2# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G10"]
+[White "Lc0_CPU_n30"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Giuoco Piano"]
+[Termination "Normal"]
+[PlyCount "27"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 { [%opp_move] } 4... Nf6 { [%eval 0.81] [%clk 31.9ms] } 5. O-O { [%opp_move] } 5... O-O { [%eval 0.88] [%clk 38.8ms] } 6. a4 { [%opp_move] } 6... h6 { [%eval 0.83] [%clk 25.0ms] } 7. c3 { [%opp_move] } 7... g5 { [%eval 0.82] [%clk 39.1ms] } 8. d4 { [%opp_move] } 8... exd4 { [%eval 1.06] [%clk 33.2ms] } 9. cxd4 { [%opp_move] } 9... Bxd4 { [%eval 1.09] [%clk 30.7ms] } 10. Nxd4 { [%opp_move] } 10... Nxd4 { [%eval 0.92] [%clk 50.2ms] } 11. Qxd4 { [%opp_move] } 11... g4 { [%eval 0.57] [%clk 43.3ms] } 12. Bxh6 { [%opp_move] } 12... Re8 { [%eval 0.49] [%clk 40.2ms] } 13. Nc3 { [%opp_move] } 13... Nxe4 { [%eval 0.74] [%clk 51.3ms] } 14. Qg7# { [%opp_move] } 1-0
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G11"]
+[White "MOSAIC v1.0.0"]
+[Black "Lc0_CPU_n30"]
+[Result "0-1"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "22"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 { [%eval 1.01] [%clk 4.0ms] } 4... exd5 { [%opp_move] } 5. Qa4+ { [%eval 0.85] [%clk 2.6ms] } 5... Bd7 { [%opp_move] } 6. Nb5 { [%eval 0.83] [%clk 27.7ms] } 6... a6 { [%opp_move] } 7. h4 { [%eval 0.78] [%clk 35.6ms] } 7... Bxb5 { [%opp_move] } 8. Nf3 { [%eval 0.46] [%clk 22.2ms] } 8... Bxa4 { [%opp_move] } 9. Ng5 { [%eval 0.32] [%clk 30.8ms] } 9... Bb4+ { [%opp_move] } 10. Bd2 { [%eval 0.71] [%clk 14.2ms] } 10... Qe7 { [%opp_move] } 11. Bxb4 { [%eval 0.23] [%clk 43.4ms] } 11... Qxb4# { [%opp_move] } 0-1
+
+[Event "MOSAIC EXP-029 Hybrid Teacher Stress Test"]
+[Site "Local CPU Host (Dell Inspiron AMD64)"]
+[Date "2026.10.11"]
+[Round "G12"]
+[White "Lc0_CPU_n30"]
+[Black "MOSAIC v1.0.0"]
+[Result "1-0"]
+[Opening "Queen's Gambit Declined"]
+[Termination "Normal"]
+[PlyCount "33"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 { [%opp_move] } 4... dxc4 { [%eval 1.00] [%clk 3.4ms] } 5. e4 { [%opp_move] } 5... Qe7 { [%eval 0.90] [%clk 30.7ms] } 6. Bxc4 { [%opp_move] } 6... Rg8 { [%eval 0.78] [%clk 37.5ms] } 7. O-O { [%opp_move] } 7... h6 { [%eval 0.80] [%clk 46.4ms] } 8. Re1 { [%opp_move] } 8... Rh8 { [%eval 0.81] [%clk 45.8ms] } 9. Bf4 { [%opp_move] } 9... Rg8 { [%eval 0.81] [%clk 49.9ms] } 10. Nd5 { [%opp_move] } 10... exd5 { [%eval 1.47] [%clk 56.3ms] } 11. exd5 { [%opp_move] } 11... Bg4 { [%eval 1.05] [%clk 51.6ms] } 12. Rxe7+ { [%opp_move] } 12... Kd8 { [%eval 0.33] [%clk 34.4ms] } 13. Rxf7 { [%opp_move] } 13... Bxf3 { [%eval 0.43] [%clk 42.1ms] } 14. Bxc7+ { [%opp_move] } 14... Kc8 { [%eval 0.71] [%clk 18.3ms] } 15. Qxf3 { [%opp_move] } 15... g5 { [%eval 0.36] [%clk 49.9ms] } 16. Qxf6 { [%opp_move] } 16... g4 { [%eval 0.39] [%clk 43.3ms] } 17. Qd8# { [%opp_move] } 1-0
+

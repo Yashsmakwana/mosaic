@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="100%" style="font-family: -apple-system, sans-serif; background: #ffffff;">
+<text x="400.0" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">MOSAIC Search Ceiling & Diagnostic Oracle Decomposition (N = 300)</text>
+<line x1="220.0" y1="60" x2="220.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="220.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">0%</text>
+<line x1="273.0" y1="60" x2="273.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="273.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">10%</text>
+<line x1="326.0" y1="60" x2="326.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="326.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">20%</text>
+<line x1="379.0" y1="60" x2="379.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="379.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">30%</text>
+<line x1="432.0" y1="60" x2="432.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="432.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">40%</text>
+<line x1="485.0" y1="60" x2="485.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="485.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">50%</text>
+<line x1="538.0" y1="60" x2="538.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="538.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">60%</text>
+<line x1="591.0" y1="60" x2="591.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="591.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">70%</text>
+<line x1="644.0" y1="60" x2="644.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="644.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">80%</text>
+<line x1="697.0" y1="60" x2="697.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="697.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">90%</text>
+<line x1="750.0" y1="60" x2="750.0" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="750.0" y="378" text-anchor="middle" font-size="11" fill="#64748b">100%</text>
+<text x="485.0" y="405" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Sound Move Rate (CPL &le; 25 cp)</text>
+<text x="205" y="83.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">1. Native MOSAIC (Exp 022)</text>
+<rect x="220" y="60.0" width="194.4" height="36.0" rx="4" fill="#64748b"/>
+<text x="424.351" y="83.0" font-size="12" font-weight="bold" fill="#1e293b">36.7% (Med: 604 cp)</text>
+<text x="205" y="139.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">2. Ranking Oracle (Top-5 Policy)</text>
+<rect x="220" y="116.0" width="128.9" height="36.0" rx="4" fill="#3b82f6"/>
+<text x="358.94899999999996" y="139.0" font-size="12" font-weight="bold" fill="#1e293b">24.3% (Med: 656 cp)</text>
+<text x="205" y="195.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">3. Ranking Oracle (Native Expanded)</text>
+<rect x="220" y="172.0" width="390.5" height="36.0" rx="4" fill="#2563eb"/>
+<text x="620.451" y="195.0" font-size="12" font-weight="bold" fill="#1e293b">73.7% (Med: 0 cp)</text>
+<text x="205" y="251.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">4. Ref Candidates (Native Evaluator)</text>
+<rect x="220" y="228.0" width="134.2" height="36.0" rx="4" fill="#8b5cf6"/>
+<text x="364.249" y="251.0" font-size="12" font-weight="bold" fill="#1e293b">25.3% (Med: 489 cp)</text>
+<text x="205" y="307.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">5. Generation Oracle (Full Candidates)</text>
+<rect x="220" y="284.0" width="530.0" height="36.0" rx="4" fill="#10b981"/>
+<text x="760.0" y="307.0" font-size="12" font-weight="bold" fill="#1e293b">100.0% (Med: 0 cp)</text>
+</svg>

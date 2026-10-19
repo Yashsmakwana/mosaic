@@ -1,0 +1,24 @@
+{
+  "experiment": "MOSAIC Experiment 021",
+  "description": "Adaptive Search Budget Allocation Study",
+  "generated_files": [
+    "predictions_adaptive_search.jsonl",
+    "experiment_021_summary.json",
+    "experiment_021_report.md",
+    "quality_vs_compute.svg",
+    "soundness_vs_compute.svg",
+    "budget_allocation_distribution.svg"
+  ],
+  "configurations": [
+    "cfg_baseline_neural_l0",
+    "cfg_fixed_node_25",
+    "cfg_fixed_node_50",
+    "cfg_fixed_node_100",
+    "cfg_fixed_node_200",
+    "cfg_fixed_node_400",
+    "cfg_adaptive_ctrl_A",
+    "cfg_adaptive_ctrl_B",
+    "cfg_adaptive_ctrl_C"
+  ],
+  "total_positions_evaluated": 4140
+}

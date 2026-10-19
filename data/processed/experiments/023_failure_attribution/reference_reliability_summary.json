@@ -1,0 +1,56 @@
+{
+  "num_audited_positions": 100,
+  "elapsed_seconds": 91.33,
+  "engine_settings": {
+    "ref_a_baseline": "Stockfish 19 Universal, Depth 12, time=0.08s",
+    "ref_b_deep": "Stockfish 19 Universal, Depth 20, time=0.40s",
+    "ref_c_multipv": "Stockfish 19 Universal, Depth 15, MultiPV 5",
+    "ref_d_dragon": "Komodo Dragon 3.3 AVX2, Depth 12, time=0.15s"
+  },
+  "top1_agreement_pct": 96.0,
+  "dragon_agreement_pct": 96.0,
+  "mean_score_difference_cp": 189.5,
+  "median_score_difference_cp": 48.0,
+  "classification_shift_rate_pct": 10.0,
+  "soundness_shift_rate_pct": 1.0,
+  "catastrophic_blunders_total": 44,
+  "catastrophic_blunders_shrunk_at_d20": 0,
+  "catastrophic_shrink_rate_pct": 0.0,
+  "stratum_agreement": {
+    "forcing_checks_captures": {
+      "num_positions": 25,
+      "top1_agreement_pct": 96.0,
+      "label_shift_pct": 8.0
+    },
+    "general_independent": {
+      "num_positions": 6,
+      "top1_agreement_pct": 83.3,
+      "label_shift_pct": 0.0
+    },
+    "high_disagreement_blunder": {
+      "num_positions": 10,
+      "top1_agreement_pct": 100.0,
+      "label_shift_pct": 0.0
+    },
+    "mate_threats_kinghunts": {
+      "num_positions": 15,
+      "top1_agreement_pct": 100.0,
+      "label_shift_pct": 6.7
+    },
+    "multi_motif_tactical": {
+      "num_positions": 20,
+      "top1_agreement_pct": 100.0,
+      "label_shift_pct": 5.0
+    },
+    "quiet_strategic": {
+      "num_positions": 20,
+      "top1_agreement_pct": 100.0,
+      "label_shift_pct": 20.0
+    },
+    "threshold_boundary": {
+      "num_positions": 4,
+      "top1_agreement_pct": 50.0,
+      "label_shift_pct": 50.0
+    }
+  }
+}

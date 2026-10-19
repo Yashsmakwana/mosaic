@@ -1,0 +1,12 @@
+[Event "MOSAIC Prime Human Playtest 001"]
+[Site "Windows Laptop Host (BanksiaGUI Protocol)"]
+[Date "2026.10.15"]
+[Round "1"]
+[White "Human Player"]
+[Black "MOSAIC Prime v1.0.0"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Bc5 3. Bc4 g6 4. d3 f6 5. O-O d5 6. c3 Bxf2+ 7. Kxf2 g5 8. Re1
+d4 9. Bxg8 dxc3 10. Bxh7 Qd4+ 11. Nxd4 Rxh7 12. Be3 Rxh2 13. Bxg5 Rxg2+ 14.
+Kxg2 Bh3+ 15. Kxh3 exd4 *
+

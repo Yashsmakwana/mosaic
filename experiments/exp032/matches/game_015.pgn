@@ -1,0 +1,13 @@
+[Event "MOSAIC EXP-032 Paired Head-to-Head Verification Match"]
+[Site "Windows Laptop Benchmark"]
+[Date "2026.10.19"]
+[Round "15"]
+[White "MOSAIC Prime v1.1"]
+[Black "Frozen MOSAIC v1.0.0"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq c3 0 1"]
+[Termination "max_plies_limit"]
+
+1... Nf6 2. Qb3 d6 3. Qxb7 Bxb7 4. d4 e6 5. Nf3 Bxf3 6. exf3 Qe7 7. Bg5 Rg8 8. c5 dxc5 9. Bb5+ Nbd7 10. dxc5 Qxc5 11. Bxd7+ Ke7 12. Bb5 Qe5+ 13. Kd2 Qxg5+ 14. Kc3 Nd5+ 15. Kd4 Qf6+ 16. Kc5 Qxb2 17. f4 Qxf2+ 18. Kc4 Qxf4+ 19. Kb3 Qb4+ 20. Kc2 Ne3+ 21. Kc1 Qxb1+ 22. Rxb1 Nxg2 23. Bc6 f5 24. Bxa8 h6 25. Bxg2 g5 26. Kd2 g4 27. Rb8 g3 28. Rxf8 Rxf8 29. hxg3 Re8 30. Rxh6 Rd8+ 31. Ke2 a6 32. Rxe6+ Kf8 33. Re8+ Kf7 34. Bd5+ Kf6 35. Rxd8 Ke5 36. Bc6 a5 37. Rd5+ Ke4 38. Rxa5+ Kd4 39. Rd5+ Kc3 40. Rd3+ Kc2 41. Rc3+ 1/2-1/2
+

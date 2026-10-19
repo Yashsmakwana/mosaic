@@ -1,0 +1,623 @@
+{
+  "experiment_id": "005_engagement_policy_selector",
+  "dataset_split": {
+    "total_games": 200,
+    "total_positions": 1000,
+    "total_candidates": 2467,
+    "train_games": 120,
+    "train_positions": 600,
+    "val_games": 40,
+    "val_positions": 200,
+    "test_games": 40,
+    "test_positions": 200
+  },
+  "optimal_heuristic_weights": {
+    "w_narrowness": 0.4,
+    "w_estimated_gap": 0.4,
+    "w_divergence": 0.3,
+    "w_cpl_penalty": 0.05
+  },
+  "test_evaluations": {
+    "Baseline A: Stockfish #1": {
+      "selector_name": "Baseline A: Stockfish #1",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 65,
+      "objective_quality": {
+        "mean_cpl": 0.0,
+        "median_cpl": 0.0,
+        "pct_le_10": 1.0,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 50.28,
+        "median_human_defensive_gap": 7.0,
+        "blunder_rate_gt_100": 0.2154,
+        "response_outside_sf_topk": 0.3231,
+        "response_outside_maia_topk": 0.2154,
+        "mean_predicted_gap": 101.42,
+        "median_predicted_gap": 18.5,
+        "mean_defensive_narrowness": 0.4388
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5416,
+        "sf_maia_disagreement_rate": 0.65
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 1.0,
+        "pct_sound_alternative": 0.0,
+        "pct_divergent_move": 0.65
+      }
+    },
+    "Baseline B: Lowest-CPL Alternative": {
+      "selector_name": "Baseline B: Lowest-CPL Alternative",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 51,
+      "objective_quality": {
+        "mean_cpl": 5.39,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.755,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 55.25,
+        "median_human_defensive_gap": 1.0,
+        "blunder_rate_gt_100": 0.2157,
+        "response_outside_sf_topk": 0.2745,
+        "response_outside_maia_topk": 0.1961,
+        "mean_predicted_gap": 145.31,
+        "median_predicted_gap": 15.5,
+        "mean_defensive_narrowness": 0.4451
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5171,
+        "sf_maia_disagreement_rate": 0.675
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.57,
+        "pct_sound_alternative": 0.43,
+        "pct_divergent_move": 0.675
+      }
+    },
+    "Baseline C: Max Defensive Narrowness": {
+      "selector_name": "Baseline C: Max Defensive Narrowness",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 66,
+      "objective_quality": {
+        "mean_cpl": 2.96,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.86,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 55.42,
+        "median_human_defensive_gap": 5.0,
+        "blunder_rate_gt_100": 0.2121,
+        "response_outside_sf_topk": 0.2727,
+        "response_outside_maia_topk": 0.197,
+        "mean_predicted_gap": 144.57,
+        "median_predicted_gap": 18.0,
+        "mean_defensive_narrowness": 0.496
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5208,
+        "sf_maia_disagreement_rate": 0.645
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.76,
+        "pct_sound_alternative": 0.24,
+        "pct_divergent_move": 0.645
+      }
+    },
+    "Baseline D: Max Estimated Gap": {
+      "selector_name": "Baseline D: Max Estimated Gap",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 60,
+      "objective_quality": {
+        "mean_cpl": 2.65,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.875,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 54.32,
+        "median_human_defensive_gap": 9.0,
+        "blunder_rate_gt_100": 0.2167,
+        "response_outside_sf_topk": 0.3,
+        "response_outside_maia_topk": 0.2,
+        "mean_predicted_gap": 158.44,
+        "median_predicted_gap": 33.0,
+        "mean_defensive_narrowness": 0.4564
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5638,
+        "sf_maia_disagreement_rate": 0.745
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.805,
+        "pct_sound_alternative": 0.195,
+        "pct_divergent_move": 0.745
+      }
+    },
+    "Baseline E: Behavioral Divergence": {
+      "selector_name": "Baseline E: Behavioral Divergence",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 59,
+      "objective_quality": {
+        "mean_cpl": 2.87,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.87,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 56.12,
+        "median_human_defensive_gap": 8.0,
+        "blunder_rate_gt_100": 0.2203,
+        "response_outside_sf_topk": 0.3729,
+        "response_outside_maia_topk": 0.2203,
+        "mean_predicted_gap": 152.62,
+        "median_predicted_gap": 25.5,
+        "mean_defensive_narrowness": 0.4341
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5734,
+        "sf_maia_disagreement_rate": 0.76
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.77,
+        "pct_sound_alternative": 0.23,
+        "pct_divergent_move": 0.76
+      }
+    },
+    "Baseline F: Heuristic MOSAIC": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 61,
+      "objective_quality": {
+        "mean_cpl": 2.79,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.865,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 51.85,
+        "median_human_defensive_gap": 8.0,
+        "blunder_rate_gt_100": 0.1967,
+        "response_outside_sf_topk": 0.2787,
+        "response_outside_maia_topk": 0.1967,
+        "mean_predicted_gap": 157.25,
+        "median_predicted_gap": 33.0,
+        "mean_defensive_narrowness": 0.4714
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5671,
+        "sf_maia_disagreement_rate": 0.755
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.78,
+        "pct_sound_alternative": 0.22,
+        "pct_divergent_move": 0.755
+      }
+    },
+    "Learned MOSAIC (Lightweight MLP)": {
+      "selector_name": "Learned MOSAIC (Lightweight MLP)",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 60,
+      "objective_quality": {
+        "mean_cpl": 3.13,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.85,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 54.25,
+        "median_human_defensive_gap": 9.0,
+        "blunder_rate_gt_100": 0.2167,
+        "response_outside_sf_topk": 0.3,
+        "response_outside_maia_topk": 0.2,
+        "mean_predicted_gap": 156.9,
+        "median_predicted_gap": 30.5,
+        "mean_defensive_narrowness": 0.4615
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5813,
+        "sf_maia_disagreement_rate": 0.755
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.765,
+        "pct_sound_alternative": 0.235,
+        "pct_divergent_move": 0.755
+      }
+    }
+  },
+  "pareto_points": [
+    {
+      "selector": "Baseline A: Stockfish #1",
+      "mean_cpl": 0.0,
+      "mean_observed_gap": 50.28,
+      "mean_predicted_gap": 101.42,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Baseline D: Max Estimated Gap",
+      "mean_cpl": 2.65,
+      "mean_observed_gap": 54.32,
+      "mean_predicted_gap": 158.44,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Baseline F: Heuristic MOSAIC",
+      "mean_cpl": 2.79,
+      "mean_observed_gap": 51.85,
+      "mean_predicted_gap": 157.25,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Baseline E: Behavioral Divergence",
+      "mean_cpl": 2.87,
+      "mean_observed_gap": 56.12,
+      "mean_predicted_gap": 152.62,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Baseline C: Max Defensive Narrowness",
+      "mean_cpl": 2.96,
+      "mean_observed_gap": 55.42,
+      "mean_predicted_gap": 144.57,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Learned MOSAIC (Lightweight MLP)",
+      "mean_cpl": 3.13,
+      "mean_observed_gap": 54.25,
+      "mean_predicted_gap": 156.9,
+      "pct_sound": 1.0
+    },
+    {
+      "selector": "Baseline B: Lowest-CPL Alternative",
+      "mean_cpl": 5.39,
+      "mean_observed_gap": 55.25,
+      "mean_predicted_gap": 145.31,
+      "pct_sound": 1.0
+    }
+  ],
+  "sensitivity_analysis": {
+    "CPL_le_10": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 10.0,
+      "total_positions": 200,
+      "observed_continuations_count": 65,
+      "objective_quality": {
+        "mean_cpl": 0.46,
+        "median_cpl": 0.0,
+        "pct_le_10": 1.0,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 53.42,
+        "median_human_defensive_gap": 7.0,
+        "blunder_rate_gt_100": 0.2154,
+        "response_outside_sf_topk": 0.3231,
+        "response_outside_maia_topk": 0.2,
+        "mean_predicted_gap": 151.38,
+        "median_predicted_gap": 24.0,
+        "mean_defensive_narrowness": 0.4544
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5583,
+        "sf_maia_disagreement_rate": 0.71
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.91,
+        "pct_sound_alternative": 0.09,
+        "pct_divergent_move": 0.71
+      }
+    },
+    "CPL_le_25": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 200,
+      "observed_continuations_count": 61,
+      "objective_quality": {
+        "mean_cpl": 2.79,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.865,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 51.85,
+        "median_human_defensive_gap": 8.0,
+        "blunder_rate_gt_100": 0.1967,
+        "response_outside_sf_topk": 0.2787,
+        "response_outside_maia_topk": 0.1967,
+        "mean_predicted_gap": 157.25,
+        "median_predicted_gap": 33.0,
+        "mean_defensive_narrowness": 0.4714
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5671,
+        "sf_maia_disagreement_rate": 0.755
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.78,
+        "pct_sound_alternative": 0.22,
+        "pct_divergent_move": 0.755
+      }
+    },
+    "CPL_le_50": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 50.0,
+      "total_positions": 200,
+      "observed_continuations_count": 63,
+      "objective_quality": {
+        "mean_cpl": 5.66,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.785,
+        "pct_le_25": 0.915,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 53.14,
+        "median_human_defensive_gap": 12.0,
+        "blunder_rate_gt_100": 0.2063,
+        "response_outside_sf_topk": 0.2857,
+        "response_outside_maia_topk": 0.1905,
+        "mean_predicted_gap": 205.94,
+        "median_predicted_gap": 38.0,
+        "mean_defensive_narrowness": 0.501
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5738,
+        "sf_maia_disagreement_rate": 0.775
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.71,
+        "pct_sound_alternative": 0.205,
+        "pct_divergent_move": 0.775
+      }
+    }
+  },
+  "stratification_by_tier": {
+    "<1500": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 33,
+      "observed_continuations_count": 15,
+      "objective_quality": {
+        "mean_cpl": 1.45,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.9394,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 41.67,
+        "median_human_defensive_gap": 12.0,
+        "blunder_rate_gt_100": 0.1333,
+        "response_outside_sf_topk": 0.2667,
+        "response_outside_maia_topk": 0.1333,
+        "mean_predicted_gap": 58.55,
+        "median_predicted_gap": 20.0,
+        "mean_defensive_narrowness": 0.4988
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.4985,
+        "sf_maia_disagreement_rate": 0.6364
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.8485,
+        "pct_sound_alternative": 0.1515,
+        "pct_divergent_move": 0.6364
+      }
+    },
+    "1500-1800": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 120,
+      "observed_continuations_count": 32,
+      "objective_quality": {
+        "mean_cpl": 3.01,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.85,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 68.03,
+        "median_human_defensive_gap": 18.5,
+        "blunder_rate_gt_100": 0.25,
+        "response_outside_sf_topk": 0.375,
+        "response_outside_maia_topk": 0.25,
+        "mean_predicted_gap": 222.78,
+        "median_predicted_gap": 39.0,
+        "mean_defensive_narrowness": 0.4618
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5837,
+        "sf_maia_disagreement_rate": 0.7917
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.7583,
+        "pct_sound_alternative": 0.2417,
+        "pct_divergent_move": 0.7917
+      }
+    },
+    ">1800": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 47,
+      "observed_continuations_count": 14,
+      "objective_quality": {
+        "mean_cpl": 3.15,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.8511,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 25.79,
+        "median_human_defensive_gap": 4.5,
+        "blunder_rate_gt_100": 0.1429,
+        "response_outside_sf_topk": 0.0714,
+        "response_outside_maia_topk": 0.1429,
+        "mean_predicted_gap": 59.26,
+        "median_predicted_gap": 20.0,
+        "mean_defensive_narrowness": 0.4767
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5729,
+        "sf_maia_disagreement_rate": 0.7447
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.7872,
+        "pct_sound_alternative": 0.2128,
+        "pct_divergent_move": 0.7447
+      }
+    }
+  },
+  "stratification_by_phase": {
+    "Opening": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 54,
+      "observed_continuations_count": 16,
+      "objective_quality": {
+        "mean_cpl": 2.56,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.9074,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 28.0,
+        "median_human_defensive_gap": 7.0,
+        "blunder_rate_gt_100": 0.0625,
+        "response_outside_sf_topk": 0.1875,
+        "response_outside_maia_topk": 0.0625,
+        "mean_predicted_gap": 67.81,
+        "median_predicted_gap": 25.5,
+        "mean_defensive_narrowness": 0.36
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.6426,
+        "sf_maia_disagreement_rate": 0.7037
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.7593,
+        "pct_sound_alternative": 0.2407,
+        "pct_divergent_move": 0.7037
+      }
+    },
+    "Middlegame": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 119,
+      "observed_continuations_count": 38,
+      "objective_quality": {
+        "mean_cpl": 2.73,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.8571,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 63.87,
+        "median_human_defensive_gap": 30.5,
+        "blunder_rate_gt_100": 0.2632,
+        "response_outside_sf_topk": 0.3158,
+        "response_outside_maia_topk": 0.2368,
+        "mean_predicted_gap": 148.41,
+        "median_predicted_gap": 41.0,
+        "mean_defensive_narrowness": 0.519
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.5231,
+        "sf_maia_disagreement_rate": 0.7731
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.7983,
+        "pct_sound_alternative": 0.2017,
+        "pct_divergent_move": 0.7731
+      }
+    },
+    "Endgame": {
+      "selector_name": "Baseline F: Heuristic MOSAIC",
+      "quality_threshold": 25.0,
+      "total_positions": 27,
+      "observed_continuations_count": 7,
+      "objective_quality": {
+        "mean_cpl": 3.48,
+        "median_cpl": 0.0,
+        "pct_le_10": 0.8148,
+        "pct_le_25": 1.0,
+        "pct_gt_100": 0.0
+      },
+      "practical_human_response": {
+        "mean_human_defensive_gap": 41.14,
+        "median_human_defensive_gap": 0.0,
+        "blunder_rate_gt_100": 0.1429,
+        "response_outside_sf_topk": 0.2857,
+        "response_outside_maia_topk": 0.2857,
+        "mean_predicted_gap": 375.11,
+        "median_predicted_gap": 24.0,
+        "mean_defensive_narrowness": 0.4847
+      },
+      "behavioral": {
+        "mean_maia_entropy": 1.6101,
+        "sf_maia_disagreement_rate": 0.7778
+      },
+      "selection_distribution": {
+        "pct_sf_top1": 0.7407,
+        "pct_sound_alternative": 0.2593,
+        "pct_divergent_move": 0.7778
+      }
+    }
+  },
+  "hypothesis_testing": {
+    "H1_gated_challenge_vs_stockfish": {
+      "verdict": "SUPPORTED",
+      "sf1_gap": 50.28,
+      "mosaic_gap": 51.85,
+      "mosaic_cpl": 2.79
+    },
+    "H2_combined_vs_narrowness_alone": {
+      "verdict": "PARTIALLY SUPPORTED",
+      "narrowness_gap": 55.42,
+      "mosaic_gap": 51.85
+    },
+    "H3_learned_vs_heuristic_ranker": {
+      "verdict": "SUPPORTED",
+      "heuristic_gap": 51.85,
+      "learned_gap": 54.25
+    },
+    "H4_rating_tier_tradeoffs": {
+      "verdict": "SUPPORTED",
+      "tiers_evaluated": [
+        "<1500",
+        "1500-1800",
+        ">1800"
+      ]
+    },
+    "H5_soundness_and_defensive_pressure": {
+      "verdict": "SUPPORTED",
+      "mosaic_cpl": 2.79,
+      "mosaic_gap": 51.85
+    }
+  },
+  "execution_seconds": 1.25
+}

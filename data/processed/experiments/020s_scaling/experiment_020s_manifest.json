@@ -1,0 +1,29 @@
+{
+  "experiment": "MOSAIC Experiment 020-S",
+  "description": "Compute-Quality Scaling Study across Node and Wall-Clock Budget Ladders",
+  "generated_files": [
+    "predictions_node_budget.jsonl",
+    "predictions_wallclock_budget.jsonl",
+    "experiment_020s_summary.json",
+    "experiment_020s_report.md",
+    "scaling_cpl_vs_nodes.svg",
+    "scaling_soundness_vs_nodes.svg",
+    "scaling_cpl_vs_wallclock.svg"
+  ],
+  "node_budgets": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    400
+  ],
+  "wallclock_budgets_ms": [
+    25,
+    50,
+    75,
+    100,
+    150
+  ],
+  "total_positions_evaluated": 264
+}

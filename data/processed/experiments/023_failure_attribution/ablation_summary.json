@@ -1,0 +1,258 @@
+{
+  "experiment": "023_failure_attribution",
+  "phase": "F_search_ablations",
+  "benchmark": "data\\processed\\experiments\\017_tactical_generalization\\independent_benchmark_positions.jsonl",
+  "total_evaluations": 1800,
+  "config_metrics": {
+    "cfg_full_system": {
+      "config_id": "cfg_full_system",
+      "config_name": "Full System Baseline",
+      "description": "Full search: QS checks+captures, tactical leaf blending (0.5), check extensions (+2 plies), candidate expansion",
+      "num_positions": 300,
+      "sound_moves_pct": 35.33,
+      "sound_ci95": [
+        29.67,
+        40.67
+      ],
+      "median_cpl": 604.0,
+      "capped_cpl": 513.75,
+      "mean_cpl": 2563.36,
+      "blunder_rate_pct": 60.33,
+      "mate_blunder_rate_pct": 33.33,
+      "mean_latency_ms": 104.46,
+      "median_latency_ms": 114.31,
+      "p95_latency_ms": 165.73,
+      "mean_total_nodes": 88.83,
+      "mean_tree_nodes": 14.82,
+      "mean_quiescence_nodes": 74.01,
+      "legal_moves_pct": 100.0
+    },
+    "cfg_ablation_material_only": {
+      "config_id": "cfg_ablation_material_only",
+      "config_name": "Ablation 1: Material-Only Leaf Eval",
+      "description": "Leaf Eval Material-Only (tactical_eval_weight=1.0, neural leaf value OFF)",
+      "num_positions": 300,
+      "sound_moves_pct": 27.0,
+      "sound_ci95": [
+        21.67,
+        32.0
+      ],
+      "median_cpl": 767.0,
+      "capped_cpl": 586.68,
+      "mean_cpl": 2870.28,
+      "blunder_rate_pct": 68.33,
+      "mate_blunder_rate_pct": 39.33,
+      "mean_latency_ms": 127.76,
+      "median_latency_ms": 133.29,
+      "p95_latency_ms": 181.41,
+      "mean_total_nodes": 99.41,
+      "mean_tree_nodes": 14.9,
+      "mean_quiescence_nodes": 84.52,
+      "legal_moves_pct": 100.0,
+      "paired_vs_full_system": {
+        "ablation_config_id": "cfg_ablation_material_only",
+        "ablation_name": "Ablation 1: Material-Only Leaf Eval",
+        "delta_sound_pct": -8.33,
+        "delta_sound_ci95_low": -11.67,
+        "delta_sound_ci95_high": -5.0,
+        "delta_median_cpl": 163.0,
+        "delta_latency_ms": 23.31,
+        "delta_nodes": 10.58,
+        "pct_nodes_saved": -11.91
+      }
+    },
+    "cfg_ablation_qs_captures_only": {
+      "config_id": "cfg_ablation_qs_captures_only",
+      "config_name": "Ablation 2: QS Captures Only",
+      "description": "Quiescence search on captures only (checks excluded)",
+      "num_positions": 300,
+      "sound_moves_pct": 32.33,
+      "sound_ci95": [
+        27.0,
+        37.67
+      ],
+      "median_cpl": 671.5,
+      "capped_cpl": 551.03,
+      "mean_cpl": 2994.8,
+      "blunder_rate_pct": 63.33,
+      "mate_blunder_rate_pct": 39.0,
+      "mean_latency_ms": 100.53,
+      "median_latency_ms": 102.8,
+      "p95_latency_ms": 140.39,
+      "mean_total_nodes": 64.64,
+      "mean_tree_nodes": 14.82,
+      "mean_quiescence_nodes": 49.81,
+      "legal_moves_pct": 100.0,
+      "paired_vs_full_system": {
+        "ablation_config_id": "cfg_ablation_qs_captures_only",
+        "ablation_name": "Ablation 2: QS Captures Only",
+        "delta_sound_pct": -3.0,
+        "delta_sound_ci95_low": -6.67,
+        "delta_sound_ci95_high": 0.67,
+        "delta_median_cpl": 67.5,
+        "delta_latency_ms": -3.93,
+        "delta_nodes": -24.2,
+        "pct_nodes_saved": 27.24
+      }
+    },
+    "cfg_ablation_qs_off": {
+      "config_id": "cfg_ablation_qs_off",
+      "config_name": "Ablation 3: Quiescence OFF",
+      "description": "Quiescence search completely disabled",
+      "num_positions": 300,
+      "sound_moves_pct": 31.67,
+      "sound_ci95": [
+        26.67,
+        37.0
+      ],
+      "median_cpl": 667.0,
+      "capped_cpl": 556.14,
+      "mean_cpl": 2995.29,
+      "blunder_rate_pct": 64.67,
+      "mate_blunder_rate_pct": 37.33,
+      "mean_latency_ms": 91.83,
+      "median_latency_ms": 94.83,
+      "p95_latency_ms": 122.03,
+      "mean_total_nodes": 14.82,
+      "mean_tree_nodes": 14.82,
+      "mean_quiescence_nodes": 0.0,
+      "legal_moves_pct": 100.0,
+      "paired_vs_full_system": {
+        "ablation_config_id": "cfg_ablation_qs_off",
+        "ablation_name": "Ablation 3: Quiescence OFF",
+        "delta_sound_pct": -3.67,
+        "delta_sound_ci95_low": -8.67,
+        "delta_sound_ci95_high": 1.33,
+        "delta_median_cpl": 63.0,
+        "delta_latency_ms": -12.62,
+        "delta_nodes": -74.01,
+        "pct_nodes_saved": 83.31
+      }
+    },
+    "cfg_ablation_check_ext_off": {
+      "config_id": "cfg_ablation_check_ext_off",
+      "config_name": "Ablation 4: Check Extensions OFF",
+      "description": "Check extensions disabled in main search and quiescence",
+      "num_positions": 300,
+      "sound_moves_pct": 37.67,
+      "sound_ci95": [
+        32.0,
+        43.0
+      ],
+      "median_cpl": 598.5,
+      "capped_cpl": 500.08,
+      "mean_cpl": 2518.28,
+      "blunder_rate_pct": 58.0,
+      "mate_blunder_rate_pct": 32.67,
+      "mean_latency_ms": 121.89,
+      "median_latency_ms": 125.45,
+      "p95_latency_ms": 175.85,
+      "mean_total_nodes": 88.22,
+      "mean_tree_nodes": 14.82,
+      "mean_quiescence_nodes": 73.4,
+      "legal_moves_pct": 100.0,
+      "paired_vs_full_system": {
+        "ablation_config_id": "cfg_ablation_check_ext_off",
+        "ablation_name": "Ablation 4: Check Extensions OFF",
+        "delta_sound_pct": 2.33,
+        "delta_sound_ci95_low": 0.33,
+        "delta_sound_ci95_high": 4.67,
+        "delta_median_cpl": -5.5,
+        "delta_latency_ms": 17.43,
+        "delta_nodes": -0.61,
+        "pct_nodes_saved": 0.69
+      }
+    },
+    "cfg_ablation_cand_exp_off": {
+      "config_id": "cfg_ablation_cand_exp_off",
+      "config_name": "Ablation 5: Candidate Expansion OFF",
+      "description": "Tactical candidate expansion disabled (policy prior top-5 only)",
+      "num_positions": 300,
+      "sound_moves_pct": 10.33,
+      "sound_ci95": [
+        7.0,
+        14.0
+      ],
+      "median_cpl": 1063.5,
+      "capped_cpl": 750.12,
+      "mean_cpl": 3515.44,
+      "blunder_rate_pct": 85.33,
+      "mate_blunder_rate_pct": 54.0,
+      "mean_latency_ms": 114.6,
+      "median_latency_ms": 119.46,
+      "p95_latency_ms": 159.26,
+      "mean_total_nodes": 93.1,
+      "mean_tree_nodes": 12.73,
+      "mean_quiescence_nodes": 80.37,
+      "legal_moves_pct": 100.0,
+      "paired_vs_full_system": {
+        "ablation_config_id": "cfg_ablation_cand_exp_off",
+        "ablation_name": "Ablation 5: Candidate Expansion OFF",
+        "delta_sound_pct": -25.0,
+        "delta_sound_ci95_low": -30.67,
+        "delta_sound_ci95_high": -19.67,
+        "delta_median_cpl": 459.5,
+        "delta_latency_ms": 10.14,
+        "delta_nodes": 4.26,
+        "pct_nodes_saved": -4.8
+      }
+    }
+  },
+  "paired_differences": [
+    {
+      "ablation_config_id": "cfg_ablation_material_only",
+      "ablation_name": "Ablation 1: Material-Only Leaf Eval",
+      "delta_sound_pct": -8.33,
+      "delta_sound_ci95_low": -11.67,
+      "delta_sound_ci95_high": -5.0,
+      "delta_median_cpl": 163.0,
+      "delta_latency_ms": 23.31,
+      "delta_nodes": 10.58,
+      "pct_nodes_saved": -11.91
+    },
+    {
+      "ablation_config_id": "cfg_ablation_qs_captures_only",
+      "ablation_name": "Ablation 2: QS Captures Only",
+      "delta_sound_pct": -3.0,
+      "delta_sound_ci95_low": -6.67,
+      "delta_sound_ci95_high": 0.67,
+      "delta_median_cpl": 67.5,
+      "delta_latency_ms": -3.93,
+      "delta_nodes": -24.2,
+      "pct_nodes_saved": 27.24
+    },
+    {
+      "ablation_config_id": "cfg_ablation_qs_off",
+      "ablation_name": "Ablation 3: Quiescence OFF",
+      "delta_sound_pct": -3.67,
+      "delta_sound_ci95_low": -8.67,
+      "delta_sound_ci95_high": 1.33,
+      "delta_median_cpl": 63.0,
+      "delta_latency_ms": -12.62,
+      "delta_nodes": -74.01,
+      "pct_nodes_saved": 83.31
+    },
+    {
+      "ablation_config_id": "cfg_ablation_check_ext_off",
+      "ablation_name": "Ablation 4: Check Extensions OFF",
+      "delta_sound_pct": 2.33,
+      "delta_sound_ci95_low": 0.33,
+      "delta_sound_ci95_high": 4.67,
+      "delta_median_cpl": -5.5,
+      "delta_latency_ms": 17.43,
+      "delta_nodes": -0.61,
+      "pct_nodes_saved": 0.69
+    },
+    {
+      "ablation_config_id": "cfg_ablation_cand_exp_off",
+      "ablation_name": "Ablation 5: Candidate Expansion OFF",
+      "delta_sound_pct": -25.0,
+      "delta_sound_ci95_low": -30.67,
+      "delta_sound_ci95_high": -19.67,
+      "delta_median_cpl": 459.5,
+      "delta_latency_ms": 10.14,
+      "delta_nodes": 4.26,
+      "pct_nodes_saved": -4.8
+    }
+  ]
+}

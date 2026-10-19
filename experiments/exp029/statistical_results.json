@@ -1,0 +1,298 @@
+{
+  "experiment_id": "EXP-MOSAIC-029",
+  "timestamp": "2026-10-11T19:55:00+05:30",
+  "track_a_reproduction": {
+    "sealed_test": {
+      "n": 300,
+      "sound_moves": 104,
+      "sound_move_rate": 34.67,
+      "median_cpl": 165.0,
+      "mean_cpl": 3264.4566666666665,
+      "mate_blunders": 92,
+      "mate_blunder_rate": 30.67,
+      "exact_best_matches": 80,
+      "exact_best_rate": 26.67,
+      "mean_latency_ms": 24.92,
+      "p95_latency_ms": 43.55,
+      "elapsed_seconds": 7.52
+    },
+    "calibrated_historical": {
+      "n": 300,
+      "sound_moves": 109,
+      "sound_move_rate": 36.33,
+      "median_cpl": 485.5,
+      "mean_cpl": 2403.39,
+      "mate_blunders": 90,
+      "mate_blunder_rate": 30.0,
+      "exact_best_matches": 100,
+      "exact_best_rate": 33.33,
+      "mean_latency_ms": 34.35,
+      "p95_latency_ms": 57.89,
+      "elapsed_seconds": 10.36
+    }
+  },
+  "track_b_stress_test": {
+    "n_positions": 120,
+    "sound_moves_count": 59,
+    "sound_move_rate": 49.17,
+    "sound_move_95ci": [
+      40.39,
+      58.0
+    ],
+    "playable_alternatives_count": 4,
+    "playable_alternatives_rate": 3.33,
+    "dubious_count": 50,
+    "dubious_rate": 41.67,
+    "tactically_refuted_count": 7,
+    "tactically_refuted_rate": 5.83,
+    "tactically_refuted_95ci": [
+      2.85,
+      11.55
+    ],
+    "mate_blunders_count": 0,
+    "mate_blunder_rate": 0.0,
+    "median_cpl": 26.0,
+    "iqr_cpl": 56.75,
+    "mean_cpl": 65.6,
+    "category_breakdown": {
+      "closed_maneuvering": {
+        "n": 10,
+        "sound_count": 4,
+        "sound_rate": 40.0,
+        "refuted_count": 2,
+        "refuted_rate": 20.0,
+        "median_cpl": 38.5,
+        "mean_cpl": 148.5
+      },
+      "endgames_promotions": {
+        "n": 10,
+        "sound_count": 7,
+        "sound_rate": 70.0,
+        "refuted_count": 2,
+        "refuted_rate": 20.0,
+        "median_cpl": 6.0,
+        "mean_cpl": 95.4
+      },
+      "forced_mates_and_threats": {
+        "n": 10,
+        "sound_count": 3,
+        "sound_rate": 30.0,
+        "refuted_count": 2,
+        "refuted_rate": 20.0,
+        "median_cpl": 85.5,
+        "mean_cpl": 165.5
+      },
+      "hanging_pieces": {
+        "n": 10,
+        "sound_count": 3,
+        "sound_rate": 30.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 36.0,
+        "mean_cpl": 39.6
+      },
+      "material_vs_king_safety": {
+        "n": 10,
+        "sound_count": 7,
+        "sound_rate": 70.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 0.5,
+        "mean_cpl": 14.0
+      },
+      "mosaic_aligns_with_minority": {
+        "n": 10,
+        "sound_count": 3,
+        "sound_rate": 30.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 37.0,
+        "mean_cpl": 46.1
+      },
+      "multiple_sound_moves": {
+        "n": 10,
+        "sound_count": 8,
+        "sound_rate": 80.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 10.0,
+        "mean_cpl": 24.5
+      },
+      "quiet_positional": {
+        "n": 10,
+        "sound_count": 5,
+        "sound_rate": 50.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 17.0,
+        "mean_cpl": 22.2
+      },
+      "sole_defensive_move": {
+        "n": 10,
+        "sound_count": 5,
+        "sound_rate": 50.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 27.0,
+        "mean_cpl": 53.9
+      },
+      "tactical_combinations": {
+        "n": 10,
+        "sound_count": 5,
+        "sound_rate": 50.0,
+        "refuted_count": 1,
+        "refuted_rate": 10.0,
+        "median_cpl": 22.0,
+        "mean_cpl": 78.1
+      },
+      "teacher_disagreement": {
+        "n": 10,
+        "sound_count": 4,
+        "sound_rate": 40.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 37.5,
+        "mean_cpl": 47.3
+      },
+      "teachers_unanimous_mosaic_divergence": {
+        "n": 10,
+        "sound_count": 5,
+        "sound_rate": 50.0,
+        "refuted_count": 0,
+        "refuted_rate": 0.0,
+        "median_cpl": 17.5,
+        "mean_cpl": 51.9
+      }
+    }
+  },
+  "track_c_direct_matches": {
+    "total_games": 12,
+    "mosaic_wins": 0,
+    "mosaic_draws": 0,
+    "mosaic_losses": 12,
+    "by_opponent": {
+      "Stockfish_19_d3": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 4
+      },
+      "Dragon_3.3_d3": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 4
+      },
+      "Lc0_CPU_n30": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 4
+      }
+    },
+    "by_color": {
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6
+      },
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6
+      }
+    },
+    "avg_plies": 40.3,
+    "illegal_moves": 0
+  },
+  "track_d_teacher_consensus": {
+    "teacher_agreements_with_mosaic": {
+      "T1_Stockfish": {
+        "count": 31,
+        "rate": 25.8
+      },
+      "T2_Lc0": {
+        "count": 29,
+        "rate": 24.2
+      },
+      "T3_Maia3": {
+        "count": 21,
+        "rate": 17.5
+      },
+      "T4_Otter": {
+        "count": 29,
+        "rate": 24.2
+      },
+      "T5_Dragon": {
+        "count": 35,
+        "rate": 29.2
+      }
+    },
+    "teacher_pairwise_consensus": {
+      "T1_Stockfish_vs_T2_Lc0": {
+        "count": 64,
+        "rate": 53.3
+      },
+      "T1_Stockfish_vs_T3_Maia3": {
+        "count": 53,
+        "rate": 44.2
+      },
+      "T1_Stockfish_vs_T4_Otter": {
+        "count": 55,
+        "rate": 45.8
+      },
+      "T1_Stockfish_vs_T5_Dragon": {
+        "count": 68,
+        "rate": 56.7
+      },
+      "T2_Lc0_vs_T3_Maia3": {
+        "count": 55,
+        "rate": 45.8
+      },
+      "T2_Lc0_vs_T4_Otter": {
+        "count": 63,
+        "rate": 52.5
+      },
+      "T2_Lc0_vs_T5_Dragon": {
+        "count": 72,
+        "rate": 60.0
+      },
+      "T3_Maia3_vs_T4_Otter": {
+        "count": 72,
+        "rate": 60.0
+      },
+      "T3_Maia3_vs_T5_Dragon": {
+        "count": 50,
+        "rate": 41.7
+      },
+      "T4_Otter_vs_T5_Dragon": {
+        "count": 51,
+        "rate": 42.5
+      }
+    }
+  },
+  "track_e_behavioral_distinctiveness": {
+    "maia_human_alignment_rate": 17.5,
+    "stockfish_engine_alignment_rate": 25.8,
+    "lc0_positional_alignment_rate": 24.2,
+    "alignment_ratio_maia_to_stockfish": 0.68,
+    "mean_inference_latency_ms": 36.18,
+    "p95_inference_latency_ms": 51.69,
+    "median_uncertainty_score": 0.1212
+  },
+  "failure_taxonomy_distribution": {
+    "GENERATION_FAILURE": {
+      "count": 51,
+      "rate": 42.5
+    },
+    "RANKING_FAILURE": {
+      "count": 8,
+      "rate": 6.7
+    },
+    "NONE": {
+      "count": 59,
+      "rate": 49.2
+    },
+    "POSITION_EVALUATION_FAILURE": {
+      "count": 2,
+      "rate": 1.7
+    }
+  }
+}

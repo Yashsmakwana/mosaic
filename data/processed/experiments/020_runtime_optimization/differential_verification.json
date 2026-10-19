@@ -1,0 +1,14 @@
+{
+  "independent_benchmark": {
+    "num_positions": 300,
+    "move_agreement_pct": 99.33,
+    "move_agreement_ratio": "297/300",
+    "unoptimized_mean_latency_ms": 170.99,
+    "optimized_mean_latency_ms": 39.17,
+    "latency_reduction_ms": 131.82,
+    "speedup_factor": 4.37,
+    "meets_latency_budget_75ms": true,
+    "median_cpl_delta": 0.0,
+    "soundness_delta_pct": 0.0
+  }
+}

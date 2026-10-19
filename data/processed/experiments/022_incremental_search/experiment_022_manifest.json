@@ -1,0 +1,24 @@
+{
+  "experiment": "022",
+  "title": "Incremental Adaptive Search and Latency Optimization",
+  "timestamp": 1791628508.42283,
+  "configurations": [
+    "cfg_fixed_100",
+    "cfg_fixed_200",
+    "cfg_fixed_400",
+    "cfg_ctrl_c_staged",
+    "cfg_ctrl_c_incremental",
+    "cfg_single_invocation"
+  ],
+  "historical_positions": 160,
+  "independent_positions": 300,
+  "total_predictions": 2760,
+  "artifacts": [
+    "predictions_incremental_search.jsonl",
+    "experiment_022_summary.json",
+    "experiment_022_report.md",
+    "latency_vs_nodes.svg",
+    "quality_vs_latency_pareto.svg",
+    "profiling_bottleneck_breakdown.svg"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "experiment_id": "EXP-MOSAIC-027",
+  "timestamp": "2026-10-11T17:16:00+05:30",
+  "base_checkpoint": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+  "base_checkpoint_sha256": "a8e1692967d6e83021a43e92131c5391af544fc22f5b20d8ac621c8a9fcb01f9",
+  "trained_conditions": [
+    {
+      "condition_id": "C1",
+      "condition_name": "Retrained_Baseline_T0",
+      "checkpoint_path": "experiments/exp027/checkpoints/c1_retrained_baseline.pt",
+      "sha256": "4b7bbe694cd39ba29d1b4f06f8b61d9318612e39f72cd1f6746a564fc7cd8cf1",
+      "training_time_s": 30.25,
+      "best_val_loss": 0.06963,
+      "history": [
+        {
+          "epoch": 1,
+          "train_base_loss": 0.218472,
+          "train_contrast_loss": 0.0,
+          "val_base_loss": 0.07056,
+          "val_contrast_loss": 0.248902
+        },
+        {
+          "epoch": 2,
+          "train_base_loss": 0.078056,
+          "train_contrast_loss": 0.0,
+          "val_base_loss": 0.070252,
+          "val_contrast_loss": 0.248827
+        },
+        {
+          "epoch": 3,
+          "train_base_loss": 0.077706,
+          "train_contrast_loss": 0.0,
+          "val_base_loss": 0.070002,
+          "val_contrast_loss": 0.248729
+        },
+        {
+          "epoch": 4,
+          "train_base_loss": 0.077446,
+          "train_contrast_loss": 0.0,
+          "val_base_loss": 0.069821,
+          "val_contrast_loss": 0.248587
+        },
+        {
+          "epoch": 5,
+          "train_base_loss": 0.077141,
+          "train_contrast_loss": 0.0,
+          "val_base_loss": 0.06963,
+          "val_contrast_loss": 0.248505
+        }
+      ]
+    },
+    {
+      "condition_id": "C2",
+      "condition_name": "Contrastive_Auxiliary_T1",
+      "checkpoint_path": "experiments/exp027/checkpoints/c2_contrastive_auxiliary.pt",
+      "sha256": "a178dce33f1d2fc0b802ed3200b83e5a10d8348bd7beba8de9fa7a8273e2a6d0",
+      "training_time_s": 24.37,
+      "best_val_loss": 0.248467,
+      "history": [
+        {
+          "epoch": 1,
+          "train_base_loss": 0.218509,
+          "train_contrast_loss": 0.250101,
+          "val_base_loss": 0.070564,
+          "val_contrast_loss": 0.248898
+        },
+        {
+          "epoch": 2,
+          "train_base_loss": 0.078057,
+          "train_contrast_loss": 0.249987,
+          "val_base_loss": 0.070258,
+          "val_contrast_loss": 0.248818
+        },
+        {
+          "epoch": 3,
+          "train_base_loss": 0.077713,
+          "train_contrast_loss": 0.249986,
+          "val_base_loss": 0.070014,
+          "val_contrast_loss": 0.248711
+        },
+        {
+          "epoch": 4,
+          "train_base_loss": 0.077457,
+          "train_contrast_loss": 0.249902,
+          "val_base_loss": 0.069839,
+          "val_contrast_loss": 0.24856
+        },
+        {
+          "epoch": 5,
+          "train_base_loss": 0.077154,
+          "train_contrast_loss": 0.249892,
+          "val_base_loss": 0.069654,
+          "val_contrast_loss": 0.248467
+        }
+      ]
+    },
+    {
+      "condition_id": "C3",
+      "condition_name": "Confidence_Weighted_Contrastive_T2",
+      "checkpoint_path": "experiments/exp027/checkpoints/c3_confidence_weighted.pt",
+      "sha256": "8c540d4cdef62340db4047eb91e62e1ade6a1c3822d697c1e6e7fdb07ecaddd5",
+      "training_time_s": 24.12,
+      "best_val_loss": 0.248468,
+      "history": [
+        {
+          "epoch": 1,
+          "train_base_loss": 0.218509,
+          "train_contrast_loss": 0.250101,
+          "val_base_loss": 0.070564,
+          "val_contrast_loss": 0.248898
+        },
+        {
+          "epoch": 2,
+          "train_base_loss": 0.078057,
+          "train_contrast_loss": 0.249988,
+          "val_base_loss": 0.070258,
+          "val_contrast_loss": 0.248818
+        },
+        {
+          "epoch": 3,
+          "train_base_loss": 0.077713,
+          "train_contrast_loss": 0.249989,
+          "val_base_loss": 0.070014,
+          "val_contrast_loss": 0.248711
+        },
+        {
+          "epoch": 4,
+          "train_base_loss": 0.077457,
+          "train_contrast_loss": 0.249904,
+          "val_base_loss": 0.069839,
+          "val_contrast_loss": 0.24856
+        },
+        {
+          "epoch": 5,
+          "train_base_loss": 0.077155,
+          "train_contrast_loss": 0.249896,
+          "val_base_loss": 0.069654,
+          "val_contrast_loss": 0.248468
+        }
+      ]
+    },
+    {
+      "condition_id": "C4",
+      "condition_name": "Combined_MultiObjective_T3",
+      "checkpoint_path": "experiments/exp027/checkpoints/c4_combined_multiobj.pt",
+      "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+      "training_time_s": 37.27,
+      "best_val_loss": 0.248464,
+      "history": [
+        {
+          "epoch": 1,
+          "train_base_loss": 0.218509,
+          "train_contrast_loss": 0.250101,
+          "val_base_loss": 0.070591,
+          "val_contrast_loss": 0.248884
+        },
+        {
+          "epoch": 2,
+          "train_base_loss": 0.078057,
+          "train_contrast_loss": 0.249988,
+          "val_base_loss": 0.070269,
+          "val_contrast_loss": 0.2488
+        },
+        {
+          "epoch": 3,
+          "train_base_loss": 0.077713,
+          "train_contrast_loss": 0.249989,
+          "val_base_loss": 0.070017,
+          "val_contrast_loss": 0.248696
+        },
+        {
+          "epoch": 4,
+          "train_base_loss": 0.077457,
+          "train_contrast_loss": 0.249904,
+          "val_base_loss": 0.069841,
+          "val_contrast_loss": 0.248564
+        },
+        {
+          "epoch": 5,
+          "train_base_loss": 0.077155,
+          "train_contrast_loss": 0.249896,
+          "val_base_loss": 0.069653,
+          "val_contrast_loss": 0.248464
+        }
+      ]
+    }
+  ]
+}

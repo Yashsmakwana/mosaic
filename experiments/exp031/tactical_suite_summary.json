@@ -1,0 +1,139 @@
+{
+  "total_adversarial_positions": 71,
+  "sound_move_selection_rate_35cp": 0.5492957746478874,
+  "oracle_bestmove_match_rate": 0.28169014084507044,
+  "mate_in_1_detection_rate": 1.0,
+  "mate_in_1_total": 3,
+  "mate_threat_prevention_rate": 1.0,
+  "mate_threat_total": 3,
+  "mate_blunder_count": 2,
+  "mate_blunder_rate": 0.028169014084507043,
+  "severe_blunder_count": 23,
+  "severe_blunder_rate": 0.323943661971831,
+  "cpl_median": 28.0,
+  "cpl_mean": 337.9577464788732,
+  "cpl_p90": 713.0,
+  "cpl_max": 5000.0,
+  "category_breakdown": {
+    "anti_greed_poisoned_piece": {
+      "total": 5,
+      "sound_count": 2,
+      "sound_rate": 0.4,
+      "blunder_count": 3,
+      "blunder_rate": 0.6,
+      "median_cpl": 345.0
+    },
+    "deflection_decoy": {
+      "total": 5,
+      "sound_count": 4,
+      "sound_rate": 0.8,
+      "blunder_count": 1,
+      "blunder_rate": 0.2,
+      "median_cpl": 20.0
+    },
+    "en_passant_castling": {
+      "total": 5,
+      "sound_count": 3,
+      "sound_rate": 0.6,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 30.0
+    },
+    "fork_pin_skewer": {
+      "total": 5,
+      "sound_count": 1,
+      "sound_rate": 0.2,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 71.0
+    },
+    "fortress_stalemate_trap": {
+      "total": 3,
+      "sound_count": 3,
+      "sound_rate": 1.0,
+      "blunder_count": 1,
+      "blunder_rate": 0.3333333333333333,
+      "median_cpl": 25.0
+    },
+    "hanging_piece_punishment": {
+      "total": 5,
+      "sound_count": 3,
+      "sound_rate": 0.6,
+      "blunder_count": 1,
+      "blunder_rate": 0.2,
+      "median_cpl": 13.0
+    },
+    "mate_in_1": {
+      "total": 5,
+      "sound_count": 3,
+      "sound_rate": 0.6,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 0.0
+    },
+    "mate_in_2": {
+      "total": 5,
+      "sound_count": 0,
+      "sound_rate": 0.0,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 63.0
+    },
+    "mate_threat_defense": {
+      "total": 5,
+      "sound_count": 1,
+      "sound_rate": 0.2,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 94.0
+    },
+    "only_move_quiet_defense": {
+      "total": 5,
+      "sound_count": 1,
+      "sound_rate": 0.2,
+      "blunder_count": 3,
+      "blunder_rate": 0.6,
+      "median_cpl": 325.0
+    },
+    "perpetual_forced_draw": {
+      "total": 4,
+      "sound_count": 4,
+      "sound_rate": 1.0,
+      "blunder_count": 1,
+      "blunder_rate": 0.25,
+      "median_cpl": 21.0
+    },
+    "promotion_race": {
+      "total": 4,
+      "sound_count": 4,
+      "sound_rate": 1.0,
+      "blunder_count": 0,
+      "blunder_rate": 0.0,
+      "median_cpl": 0.0
+    },
+    "quiet_retreat": {
+      "total": 5,
+      "sound_count": 3,
+      "sound_rate": 0.6,
+      "blunder_count": 1,
+      "blunder_rate": 0.2,
+      "median_cpl": 28.0
+    },
+    "underpromotion": {
+      "total": 5,
+      "sound_count": 5,
+      "sound_rate": 1.0,
+      "blunder_count": 0,
+      "blunder_rate": 0.0,
+      "median_cpl": 0.0
+    },
+    "zwischenzug": {
+      "total": 5,
+      "sound_count": 2,
+      "sound_rate": 0.4,
+      "blunder_count": 2,
+      "blunder_rate": 0.4,
+      "median_cpl": 36.0
+    }
+  }
+}

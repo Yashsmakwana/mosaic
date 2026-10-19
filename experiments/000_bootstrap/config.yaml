@@ -1,0 +1,152 @@
+dataset:
+  export:
+    compression: null
+    format: jsonl
+    partition_by: game_id
+  ingest:
+    allowed_variants:
+    - Standard
+    max_games_per_file: 1000
+    min_elo: 2400
+    raw_pgn_dir: data/raw/pgn
+    require_eval_clocks: false
+  sampling:
+    max_ply: 80
+    min_ply: 8
+    ply_interval: 5
+    random_seed: 42
+    sample_size: null
+    strategy: ply_interval
+  validation:
+    reject_on_error: true
+    schema_path: data/schemas/annotation_schema.json
+    strict_mode: true
+  version: 1.0.0
+engines:
+  analysis:
+    allow_synthetic_fallback: false
+    default_multipv: 5
+    lc0:
+      backend: cuda-fp16
+      binary_path: runtime/engines/lc0/lc0.exe
+      fallback_mode: mock
+      multipv: 5
+      nodes: 500
+      timeout_seconds: 25.0
+      weights_path: runtime/engines/lc0/networks/BT4-1024x15x32h-swa-6147500.pb.gz
+    maia:
+      device: cpu
+      fallback_mode: mock
+      model: maia3-79m
+      multipv: 5
+      oppo_elo: 1500
+      self_elo: 1500
+      timeout_seconds: 10.0
+      weights_path: Assets/maia3-79m.pt
+    otter:
+      checkpoint_path: Assets/step_995000.safetensors
+      config_path: Assets/step_995000.json
+      default_elo: 1500
+      device: cpu
+      fallback_mode: mock
+      history_window: 20
+      model: otter-15.3m
+      multipv: 5
+      time_control: 600+0
+      timeout_seconds: 10.0
+      use_clock_conditioning: true
+      vocab_dir: runtime/repos/otter-chess/package/otter_chess/vocab
+    stockfish:
+      binary_path: runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe
+      depth: 18
+      fallback_mode: mock
+      hash_mb: 128
+      multipv: 5
+      threads: 2
+      timeout_seconds: 15.0
+    timeout_seconds: 30.0
+  permutations:
+    specialists:
+    - stockfish
+    - lc0
+    - maia
+    - otter
+    total_permutations: 24
+meta_evaluator:
+  meta_evaluator:
+    fallback:
+      allow_mock: true
+      mock_model_version: mock-v1.0
+    generation:
+      max_output_tokens: 4096
+      temperature: 0.2
+      thinking:
+        budget_tokens: 4096
+        level: high
+      top_p: 0.95
+    model: gemini-3.8-flash
+    model_version: in-session-expert-judge
+    prompt_version: v1.0.0
+    provider: agent
+    research_dimensions:
+    - description: Soundness according to deep engine calculation without obvious
+        tactical blunders
+      name: objective_quality
+      scale: 0.0 to 1.0
+    - description: Likelihood of being selected by a human player across strength
+        bands
+      name: human_plausibility
+      scale: 0.0 to 1.0
+    - description: Presence of long-term structural, positional, or asymmetrical imbalances
+      name: strategic_interest
+      scale: 0.0 to 1.0
+    - description: Degree of active threats, pins, forks, King safety volatility,
+        and forcing lines
+      name: tactical_tension
+      scale: 0.0 to 1.0
+    - description: Departure from standard opening book or conventional engine orthodoxy
+      name: novelty
+      scale: 0.0 to 1.0
+    - description: Availability of multiple distinct, viable candidate plans with
+        non-obvious outcomes
+      name: decision_richness
+      scale: 0.0 to 1.0
+    - description: Practical difficulty of finding the correct defensive or counter-attacking
+        resource
+      name: opponent_difficulty
+      scale: 0.0 to 1.0
+    - description: Cognitive/tree-search depth required to evaluate resulting complications
+      name: computational_pressure
+      scale: 0.0 to 1.0
+    - description: Overall aesthetic, narrative, and psychological tension generated
+        by the move
+      name: game_engagement
+      scale: 0.0 to 1.0
+    - description: Logical alignment with prior move history and ongoing game themes
+      name: coherence
+      scale: 0.0 to 1.0
+project:
+  logging:
+    format: json
+    level: INFO
+    log_dir: experiments/logs
+    log_to_file: true
+  paths:
+    configs_dir: configs
+    data_dir: data
+    engines_dir: engines
+    experiments_dir: experiments
+    interim_annotations_dir: data/interim/annotations
+    interim_positions_dir: data/interim/positions
+    processed_training_dir: data/processed/training
+    raw_engine_outputs_dir: data/raw/engine_outputs
+    raw_pgn_dir: data/raw/pgn
+    schemas_dir: data/schemas
+  project:
+    description: Multi-Perspective Chess Intelligence Research Observatory
+    name: mosaic
+    random_seed: 42
+    version: 0.1.0
+  reproducibility:
+    enforce_provenance: true
+    hash_algorithm: sha256

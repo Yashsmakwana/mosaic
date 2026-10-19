@@ -1,0 +1,19 @@
+{
+  "experiment_id": "002_strategic_challenge",
+  "description": "Exploratory evaluation of Strategic Challenge Hypothesis across 100 human game positions.",
+  "created_at": "2026-10-04T07:43:38.377018+00:00",
+  "runtime_seconds": 6.74,
+  "source_data": "D:\\Projects\\mosaic\\data\\processed\\experiments\\001_human_sample\\mosaic_human_sample_annotated.jsonl",
+  "positions_count": 100,
+  "candidate_count": 845,
+  "hypothesis_verdict": "PARTIALLY SUPPORTED",
+  "artifacts": {
+    "candidate_moves": "data\\processed\\experiments\\002_strategic_challenge\\candidate_moves.jsonl",
+    "challenge_features": "data\\processed\\experiments\\002_strategic_challenge\\challenge_features.jsonl",
+    "challenge_analysis": "data\\processed\\experiments\\002_strategic_challenge\\challenge_analysis.json",
+    "challenge_comparisons": "data\\processed\\experiments\\002_strategic_challenge\\challenge_comparisons.json",
+    "mosaic_candidate_scores": "data\\processed\\experiments\\002_strategic_challenge\\mosaic_candidate_scores.jsonl",
+    "report": "data\\processed\\experiments\\002_strategic_challenge\\experiment_002_report.md"
+  },
+  "input_hash": "fb1ba7c7c5e0afdf4fe4fbb73a15e63d5ca3c73186593f2e4c6029601e1c466c"
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="100%" style="font-family: -apple-system, sans-serif; background: #ffffff;">
+<text x="400.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">MOSAIC Exp 022: Profiling Bottleneck Breakdown (Independent N=300)</text>
+<text x="165" y="72.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">Fixed 400</text>
+<rect x="180.0" y="50.0" width="224.8" height="36.0" fill="#3b82f6"/>
+<rect x="404.8" y="50.0" width="1.2" height="36.0" fill="#f59e0b"/>
+<rect x="406.0" y="50.0" width="2.6" height="36.0" fill="#8b5cf6"/>
+<rect x="408.6" y="50.0" width="197.3" height="36.0" fill="#ec4899"/>
+<rect x="605.9" y="50.0" width="3.8" height="36.0" fill="#94a3b8"/>
+<text x="617.8" y="72.0" text-anchor="start" font-size="11" font-weight="bold" fill="#1e293b">145.5 ms</text>
+<text x="165" y="126.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">Staged Ref</text>
+<rect x="180.0" y="104.0" width="527.7" height="36.0" fill="#94a3b8"/>
+<text x="715.7" y="126.0" text-anchor="start" font-size="11" font-weight="bold" fill="#1e293b">178.7 ms</text>
+<text x="165" y="180.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">Incremental</text>
+<rect x="180.0" y="158.0" width="230.3" height="36.0" fill="#3b82f6"/>
+<rect x="410.3" y="158.0" width="1.5" height="36.0" fill="#10b981"/>
+<rect x="411.7" y="158.0" width="1.1" height="36.0" fill="#f59e0b"/>
+<rect x="412.9" y="158.0" width="5.8" height="36.0" fill="#8b5cf6"/>
+<rect x="418.6" y="158.0" width="125.8" height="36.0" fill="#ec4899"/>
+<rect x="544.5" y="158.0" width="0.2" height="36.0" fill="#06b6d4"/>
+<rect x="544.7" y="158.0" width="5.5" height="36.0" fill="#94a3b8"/>
+<text x="558.2" y="180.0" text-anchor="start" font-size="11" font-weight="bold" fill="#1e293b">125.3 ms</text>
+<text x="165" y="234.0" text-anchor="end" font-size="12" font-weight="600" fill="#334155">Single Inv</text>
+<rect x="180.0" y="212.0" width="232.7" height="36.0" fill="#3b82f6"/>
+<rect x="412.7" y="212.0" width="1.5" height="36.0" fill="#10b981"/>
+<rect x="414.2" y="212.0" width="1.1" height="36.0" fill="#f59e0b"/>
+<rect x="415.4" y="212.0" width="5.8" height="36.0" fill="#8b5cf6"/>
+<rect x="421.2" y="212.0" width="103.9" height="36.0" fill="#ec4899"/>
+<rect x="525.1" y="212.0" width="0.0" height="36.0" fill="#06b6d4"/>
+<rect x="525.1" y="212.0" width="4.8" height="36.0" fill="#94a3b8"/>
+<text x="537.9" y="234.0" text-anchor="start" font-size="11" font-weight="bold" fill="#1e293b">118.4 ms</text>
+<rect x="160" y="380" width="12" height="12" rx="2" fill="#3b82f6"/>
+<text x="176" y="390" font-size="10" fill="#475569">Neural Forward</text>
+<rect x="315" y="380" width="12" height="12" rx="2" fill="#10b981"/>
+<text x="331" y="390" font-size="10" fill="#475569">Move Generation</text>
+<rect x="470" y="380" width="12" height="12" rx="2" fill="#f59e0b"/>
+<text x="486" y="390" font-size="10" fill="#475569">Board Ops (push/pop)</text>
+<rect x="625" y="380" width="12" height="12" rx="2" fill="#8b5cf6"/>
+<text x="641" y="390" font-size="10" fill="#475569">Candidate Sorting</text>
+<rect x="160" y="398" width="12" height="12" rx="2" fill="#ec4899"/>
+<text x="176" y="408" font-size="10" fill="#475569">Quiescence Logic</text>
+<rect x="315" y="398" width="12" height="12" rx="2" fill="#06b6d4"/>
+<text x="331" y="408" font-size="10" fill="#475569">Controller Logic</text>
+<rect x="470" y="398" width="12" height="12" rx="2" fill="#94a3b8"/>
+<text x="486" y="408" font-size="10" fill="#475569">Overhead / Python</text>
+</svg>

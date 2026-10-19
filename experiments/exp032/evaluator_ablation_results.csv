@@ -1,0 +1,6 @@
+variant_id,variant_name,neural_weight_cp,sound_moves,total_positions,sound_rate_pct,strict_sound_rate_pct,severe_blunders,mate_blunders,median_cpl,mean_cpl,mean_latency_ms,mean_nodes
+W300,Prime v1.0.0 Baseline (300 cp),300.0,9,20,45.0,40.0,8,0,220.0,364.8,473.4,87.5
+W150,Intermediate Calibration (150 cp),150.0,7,20,35.0,30.0,9,0,200.0,370.8,475.9,88.0
+W100,Prime v1.1 Candidate (100 cp),100.0,8,20,40.0,35.0,9,0,231.0,374.4,445.9,80.7
+W50,Light Neural Influence (50 cp),50.0,9,20,45.0,35.0,9,0,227.5,367.1,451.3,86.0
+W0,Diagnostic Material+Mobility Only (0 cp),0.0,10,20,50.0,40.0,8,0,90.0,344.2,405.7,74.7

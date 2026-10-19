@@ -1,0 +1,93 @@
+{
+  "experiment_id": "EXP-024-DEEP-TACTICAL-VALUE-DISTILLATION",
+  "created_at": "2026-10-10T17:51:00+05:30",
+  "mission": "Deep Tactical Value Distillation, Data-Lineage Certification, and Compositional Generalization",
+  "environment": {
+    "os": "Windows (AMD64)",
+    "python_version": "3.13.5",
+    "torch_version": "2.14.1+cpu",
+    "chess_version": "1.11.2",
+    "hardware_target": "Dell Inspiron 7420 (Intel Core i7-1255U, 16 GB RAM)",
+    "working_tree_status": "Non-git directory structure preserved; historical experiments 000-023 intact."
+  },
+  "baseline_frozen_configuration": {
+    "configuration_id": "cfg_mosaic_v1_frozen",
+    "file_path": "data/processed/experiments/020_runtime_optimization/frozen_best_config.json",
+    "sha256": "0fbb9d8783cd41e5e462fe6dc4ba4eef0a1ab27ac82092c6633e48a7907d7295",
+    "parameters": {
+      "search_algorithm": "TacticalBoundedSearch",
+      "max_depth": 2,
+      "beam_width": 3,
+      "branch_k": 2,
+      "max_nodes": 30,
+      "enable_quiescence": true,
+      "qsearch_include_checks": true,
+      "max_q_depth": 4,
+      "max_q_nodes": 20,
+      "tactical_leaf_eval": true,
+      "tactical_eval_weight": 0.5,
+      "expand_tactical_candidates": true,
+      "max_tactical_candidates": 3,
+      "transposition_table_enabled": false,
+      "check_extensions_enabled": true,
+      "max_check_extension_plies": 2
+    }
+  },
+  "baseline_model": {
+    "checkpoint_path": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+    "sha256": "a8e1692967d6e83021a43e92131c5391af544fc22f5b20d8ac621c8a9fcb01f9",
+    "architecture": "SoftMoEMosaicModel",
+    "hidden_dim": 256,
+    "num_blocks": 3,
+    "num_experts": 4,
+    "total_parameters": 1939078,
+    "value_head_parameters": 16513,
+    "policy_head_parameters": 1167680,
+    "backbone_parameters": 754885
+  },
+  "base_initialization_model": {
+    "checkpoint_path": "data/processed/experiments/011_dense_vs_moe/checkpoints/moe_soft.pt",
+    "sha256": "5f70232cdf5f28b5941ad5813cdff0de4247afecdddec2378d6939a8488b17f5"
+  },
+  "teacher_engines": {
+    "stockfish": {
+      "name": "Stockfish 19 Universal",
+      "executable": "runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe",
+      "sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+    },
+    "dragon": {
+      "name": "Komodo Dragon 3.3",
+      "executable": "runtime/engines/dragon/dragon-3.3-64bit.exe",
+      "sha256": "77d5042536785f337a2263679b722e4bb391d3bac44bc33fb50a310f7c0954ee"
+    }
+  },
+  "historical_datasets": {
+    "independent_benchmark": {
+      "path": "data/processed/experiments/017_tactical_generalization/independent_benchmark_positions.jsonl",
+      "sha256": "1bdd33129f9deae88f9f711e1fc9bf1c92f6cf6e435b115fbab687c0834478a5",
+      "num_positions": 300
+    },
+    "historical_benchmark": {
+      "path": "data/processed/experiments/012_compositional_generalization/benchmark_positions.jsonl",
+      "sha256": "e3aaf5b2869ce050e632360ad495889a2a75a21865432c5f6711f87bb7a1a41d",
+      "num_positions": 160
+    },
+    "dragon_sample": {
+      "path": "data/processed/experiments/009a_dragon_dry_run/sampled_positions.jsonl",
+      "sha256": "ead7b48fcf13d3650ac9cd7912288d237256f48617a7c81b7e9b0cc3db2b71af",
+      "num_positions": 300
+    },
+    "tactical_train": {
+      "path": "data/processed/experiments/018_transposition_tactical/tactical_train.jsonl",
+      "sha256": "56b26b63e81c27e096c3c6255f3c14c3f50c275d0dbbb618a21d4b5136b011fb",
+      "num_positions": 1752
+    },
+    "tactical_val": {
+      "path": "data/processed/experiments/018_transposition_tactical/tactical_val.jsonl",
+      "sha256": "e519293cfc1f567e6d47e7dc8aa7dc3adad225ef9cf825fdb61d2e061e132f5d",
+      "num_positions": 450
+    }
+  },
+  "random_seeds": [42, 137, 2024],
+  "primary_comparison_seed": 42
+}

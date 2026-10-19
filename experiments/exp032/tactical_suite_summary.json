@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-10-19T12:45:32Z",
+  "total_positions": 80,
+  "oracle_depth": 14,
+  "metrics": {
+    "v1_baseline": {
+      "sound_moves": 36,
+      "sound_rate_pct": 45.0,
+      "strict_sound_moves": 27,
+      "strict_sound_rate_pct": 33.75,
+      "severe_blunders": 22,
+      "severe_blunder_rate_pct": 27.5,
+      "mate_blunders": 3,
+      "median_cpl": 44.0,
+      "mean_cpl": 911.2,
+      "mean_latency_ms": 34.0,
+      "mate_in_1_execution_rate": 80.0,
+      "mating_threat_defense_rate": 40.0
+    },
+    "prime_v1_1": {
+      "sound_moves": 29,
+      "sound_rate_pct": 36.25,
+      "strict_sound_moves": 24,
+      "strict_sound_rate_pct": 30.0,
+      "severe_blunders": 33,
+      "severe_blunder_rate_pct": 41.25,
+      "mate_blunders": 2,
+      "median_cpl": 67.5,
+      "mean_cpl": 1009.3,
+      "mean_latency_ms": 407.3,
+      "mean_nodes": 68.8,
+      "mate_in_1_execution_rate": 100.0,
+      "mating_threat_defense_rate": 40.0
+    }
+  }
+}

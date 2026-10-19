@@ -1,0 +1,37 @@
+{
+  "overall_correctness_passed": true,
+  "perft_suite_all_passed": true,
+  "differential_all_passed": true,
+  "invariants_all_passed": true,
+  "invariants": {
+    "board_isolation": {
+      "passed": true,
+      "fen_before": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "fen_after": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "selected_move": "b1c3"
+    },
+    "terminal_checkmate": {
+      "passed": true,
+      "selected_move": "",
+      "selected_score": 0.0
+    },
+    "terminal_stalemate": {
+      "passed": true,
+      "selected_move": "",
+      "selected_score": 0.0
+    },
+    "returned_move_legality": {
+      "passed": true
+    },
+    "quiescence_termination": {
+      "passed": true,
+      "quiescence_nodes": 20,
+      "quiescence_score": 0.0
+    },
+    "single_invocation_legality_and_bounds": {
+      "passed": true,
+      "selected_move": "f3f6",
+      "nodes": 196
+    }
+  }
+}

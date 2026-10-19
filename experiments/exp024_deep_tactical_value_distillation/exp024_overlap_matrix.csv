@@ -1,0 +1,16 @@
+dataset_1,dataset_2,dataset_1_total_fens,dataset_2_total_fens,overlap_exact_6field_fens,pct_of_dataset_1_6field,pct_of_dataset_2_6field,overlap_canonical_4field_fens,pct_of_dataset_1_4field,pct_of_dataset_2_4field,classification,risk_status
+multi_source_corpus,dragon_sample,145023,300,300,0.21,100.0,300,0.21,100.0,Parent Upstream Corpus Overlap (Sampling Source),BENIGN_UPSTREAM_CORPUS
+multi_source_corpus,historical_benchmark,145023,160,121,0.08,75.62,121,0.08,75.62,Parent Upstream Corpus Overlap (Sampling Source),BENIGN_UPSTREAM_CORPUS
+multi_source_corpus,independent_benchmark,145023,300,260,0.18,86.67,260,0.18,86.67,Parent Upstream Corpus Overlap (Sampling Source),BENIGN_UPSTREAM_CORPUS
+multi_source_corpus,tactical_train,145023,1752,1310,0.9,74.77,1310,0.91,74.77,Parent Upstream Corpus Overlap (Sampling Source),BENIGN_UPSTREAM_CORPUS
+multi_source_corpus,tactical_val,145023,450,327,0.23,72.67,327,0.23,72.67,Parent Upstream Corpus Overlap (Sampling Source),BENIGN_UPSTREAM_CORPUS
+dragon_sample,historical_benchmark,300,160,40,13.33,25.0,40,13.33,25.0,Historical Calibration Overlap (40 positions),CALIBRATION_OVERLAP
+dragon_sample,independent_benchmark,300,300,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+dragon_sample,tactical_train,300,1752,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+dragon_sample,tactical_val,300,450,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+historical_benchmark,independent_benchmark,160,300,8,5.0,2.67,8,5.0,2.67,Historical Evaluation Reuse / Minor Overlap (8 positions),EVALUATION_REUSE
+historical_benchmark,tactical_train,160,1752,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+historical_benchmark,tactical_val,160,450,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+independent_benchmark,tactical_train,300,1752,0,0.0,0.0,0,0.0,0.0,Verified Zero Contamination (0 FEN overlap),CLEAN_ISOLATION
+independent_benchmark,tactical_val,300,450,0,0.0,0.0,0,0.0,0.0,Zero Overlap,CLEAN_ISOLATION
+tactical_train,tactical_val,1752,450,0,0.0,0.0,0,0.0,0.0,Disjoint Split (0 FEN overlap),CLEAN_ISOLATION

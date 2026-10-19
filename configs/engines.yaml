@@ -1,0 +1,61 @@
+# MOSAIC Specialist Chess Engines Configuration
+
+analysis:
+  # Global defaults
+  default_multipv: 5
+  timeout_seconds: 30.0
+  allow_synthetic_fallback: false  # Real engines are required for experiments
+
+  # 1. Stockfish: Deep tactical alpha-beta calculation & NNUE evaluation
+  stockfish:
+    binary_path: "runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe"
+    depth: 15
+    threads: 2
+    hash_mb: 128
+    multipv: 5
+    timeout_seconds: 15.0
+    fallback_mode: "mock"
+
+  # 2. Lc0 (Leela Chess Zero): Positional Monte Carlo Tree Search (MCTS)
+  lc0:
+    binary_path: "runtime/engines/lc0/lc0.exe"
+    weights_path: "runtime/engines/lc0/networks/BT4-1024x15x32h-swa-6147500.pb.gz"
+    nodes: 150         # 150 nodes provides fast, high-quality MCTS on NVIDIA MX550
+    backend: "cuda-fp16" # Primary backend verified on NVIDIA GeForce MX550
+    multipv: 5
+    timeout_seconds: 25.0
+    fallback_mode: "mock"
+
+  # 3. Maia: Human-like move prediction across targeted rating tiers (Maia-3 79M)
+  maia:
+    model: "maia3-79m"
+    weights_path: "Assets/maia3-79m.pt"
+    device: "cpu"      # CPU inference for Maia prevents VRAM contention with Lc0
+    self_elo: 1500
+    oppo_elo: 1500
+    multipv: 5
+    timeout_seconds: 10.0
+    fallback_mode: "mock"
+
+  # 4. Otter: Time-aware, move-history-conditioned human behavioral model (15.3M)
+  otter:
+    model: "otter-15.3m"
+    checkpoint_path: "Assets/step_995000.safetensors"
+    config_path: "Assets/step_995000.json"
+    vocab_dir: "runtime/repos/otter-chess/package/otter_chess/vocab"
+    device: "cpu"
+    history_window: 20
+    default_elo: 1500
+    time_control: "600+0"
+    use_clock_conditioning: true
+    multipv: 5
+    timeout_seconds: 10.0
+    fallback_mode: "mock"
+
+permutations:
+  specialists:
+    - "stockfish"
+    - "lc0"
+    - "maia"
+    - "otter"
+  total_permutations: 24  # 4!

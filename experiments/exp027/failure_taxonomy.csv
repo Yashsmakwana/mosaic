@@ -1,0 +1,15 @@
+benchmark,condition_id,condition_name,total_positions,sound_positions,unsound_positions,class1_generation_limit,class2_pure_ranking,class3_search_cutoff,class4_eval_anomaly,class5_mate_blunder
+sealed_test,C0_S0,Frozen_Baseline_Search,300,95,205,47,2,51,0,105
+sealed_test,C0_S3,Frozen_Baseline_S3,300,104,196,50,54,0,0,92
+sealed_test,C1_S3,Retrained_Baseline_T0_S3,300,103,197,50,53,0,0,94
+sealed_test,C2_S3,Contrastive_Auxiliary_T1_S3,300,103,197,50,53,0,0,94
+sealed_test,C3_S3,Confidence_Weighted_T2_S3,300,103,197,50,53,0,0,94
+sealed_test,C4_S3,Combined_MultiObjective_T3_S3,300,104,196,50,54,0,0,92
+sealed_test,C5_Oracle,Diagnostic_Stockfish_Oracle,300,239,61,54,0,0,0,7
+calibrated_historical,C0_S0,Frozen_Baseline_Search,300,111,189,35,3,45,0,106
+calibrated_historical,C0_S3,Frozen_Baseline_S3,300,106,194,42,60,0,0,92
+calibrated_historical,C1_S3,Retrained_Baseline_T0_S3,300,107,193,42,59,0,0,92
+calibrated_historical,C2_S3,Contrastive_Auxiliary_T1_S3,300,107,193,42,59,0,0,92
+calibrated_historical,C3_S3,Confidence_Weighted_T2_S3,300,107,193,42,59,0,0,92
+calibrated_historical,C4_S3,Combined_MultiObjective_T3_S3,300,109,191,40,61,0,0,90
+calibrated_historical,C5_Oracle,Diagnostic_Stockfish_Oracle,300,249,51,47,0,0,0,4

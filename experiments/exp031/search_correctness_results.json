@@ -1,0 +1,57 @@
+{
+  "overall_search_correctness_verdict": "FAIL",
+  "total_tests": 7,
+  "passed_tests": 4,
+  "failed_tests": 3,
+  "tests": {
+    "score_perspective_symmetry": {
+      "pass": true,
+      "eval_white_reply": -23.9,
+      "eval_black_reply": -26.0,
+      "difference": 2.1000000000000014
+    },
+    "mate_in_1_detection_and_score": {
+      "pass": false,
+      "best_move": "f7f8",
+      "expected_move": "f7g7",
+      "score_cp": 99999.0
+    },
+    "quiescence_stand_pat_in_check": {
+      "pass": true,
+      "q_nodes": 31,
+      "q_score": 13.8,
+      "q_move": "c2c3",
+      "was_in_check": true
+    },
+    "transposition_table_bound_semantics": {
+      "pass": true,
+      "cutoff_exact": 50.0,
+      "cutoff_lower_hit": 150.0,
+      "cutoff_lower_miss": null,
+      "cutoff_upper_hit": -50.0,
+      "cutoff_upper_miss": null
+    },
+    "transposition_table_mate_normalization": {
+      "pass": false,
+      "probed_mate_score": 9998.0,
+      "expected_mate_score": 9996.0
+    },
+    "search_consistency_tt_on_vs_off": {
+      "pass": true,
+      "move_tt_on": "d2d4",
+      "move_tt_off": "d2d4",
+      "score_tt_on": -93.6,
+      "score_tt_off": -93.6,
+      "nodes_tt_on": 10,
+      "nodes_tt_off": 90
+    },
+    "candidate_expansion_omission_audit": {
+      "pass": false,
+      "total_legal_moves": 29,
+      "k8_count": 8,
+      "k16_count": 11,
+      "target_move_in_k8": false,
+      "target_move_in_k16": false
+    }
+  }
+}

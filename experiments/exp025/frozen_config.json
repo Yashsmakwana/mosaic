@@ -1,0 +1,58 @@
+{
+  "experiment_id": "EXP-MOSAIC-025",
+  "created_at": "2026-10-11T15:18:30+05:30",
+  "mission": "Candidate Generation, Tactical Proposal Quality, and Sound-Move Coverage",
+  "operating_environment": {
+    "os": "Windows 11 / Windows Server (AMD64)",
+    "python_version": "3.13.5",
+    "torch_version": "2.14.1+cpu",
+    "chess_version": "1.11.2",
+    "numpy_version": "2.5.3",
+    "hardware_target": "Dell Inspiron 7420 (Intel Core i7-1255U, 16 GB RAM)",
+    "inference_device": "cpu"
+  },
+  "baseline_frozen_configuration": {
+    "configuration_id": "cfg_mosaic_v1_frozen",
+    "file_path": "data/processed/experiments/020_runtime_optimization/frozen_best_config.json",
+    "sha256": "0fbb9d8783cd41e5e462fe6dc4ba4eef0a1ab27ac82092c6633e48a7907d7295",
+    "search_parameters": {
+      "search_algorithm": "TacticalBoundedSearch",
+      "max_depth": 2,
+      "beam_width": 3,
+      "branch_k": 2,
+      "max_nodes": 30,
+      "enable_quiescence": true,
+      "qsearch_include_checks": true,
+      "max_q_depth": 4,
+      "max_q_nodes": 20,
+      "tactical_leaf_eval": true,
+      "tactical_eval_weight": 0.5,
+      "expand_tactical_candidates": true,
+      "max_tactical_candidates": 3,
+      "transposition_table_enabled": false,
+      "check_extensions_enabled": true,
+      "max_check_extension_plies": 2
+    }
+  },
+  "baseline_model": {
+    "checkpoint_path": "data/processed/experiments/018_transposition_tactical/checkpoints/moe_tactical_value_only.pt",
+    "sha256": "a8e1692967d6e83021a43e92131c5391af544fc22f5b20d8ac621c8a9fcb01f9",
+    "architecture": "SoftMoEMosaicModel",
+    "hidden_dim": 256,
+    "num_blocks": 3,
+    "num_experts": 4,
+    "total_parameters": 1939078
+  },
+  "offline_reference_engine": {
+    "name": "Stockfish 19 Universal",
+    "executable": "runtime/engines/stockfish/stockfish/stockfish-windows-x86-64-universal.exe",
+    "sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+    "eval_limit": {
+      "depth": 12,
+      "time_seconds": 0.03
+    },
+    "mate_score_convention": "clamp to +/- 10000 cp",
+    "sound_threshold_cp": 25.0
+  },
+  "random_seed": 42
+}

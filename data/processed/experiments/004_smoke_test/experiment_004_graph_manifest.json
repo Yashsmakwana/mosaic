@@ -1,0 +1,12 @@
+{
+  "experiment_id": "004_smoke_test",
+  "schema_version": "1.1.0",
+  "parent_positions_count": 20,
+  "candidate_interventions_count": 52,
+  "human_continuations_count": 15,
+  "specialists_modeled": [
+    "stockfish",
+    "maia-3"
+  ],
+  "observational_ground_truth": "lichess_human_continuation"
+}

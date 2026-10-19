@@ -1,0 +1,10 @@
+{
+  "benchmark_positions_path": "data\\processed\\experiments\\012_compositional_generalization\\benchmark_positions.jsonl",
+  "counterfactual_pairs_path": "data\\processed\\experiments\\012_compositional_generalization\\counterfactual_pairs.json",
+  "sampled_positions_path": "data\\processed\\experiments\\009a_dragon_dry_run\\sampled_positions.jsonl",
+  "checkpoint_path": "data\\processed\\experiments\\011_dense_vs_moe\\checkpoints\\moe_soft.pt",
+  "stockfish_path": "runtime\\engines\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+  "output_dir": "data\\processed\\experiments\\016_tactical_verification",
+  "seed": 42,
+  "device": "cpu"
+}

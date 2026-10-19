@@ -1,0 +1,13 @@
+benchmark,configuration,mean_latency_ms,p50_latency_ms,p90_latency_ms,p95_latency_ms,max_latency_ms,mean_total_nodes
+clean_held_out,baseline_search,101.34,101.99,145.36,152.13,181.49,88.1
+clean_held_out,deep_value_search,117.32,120.83,162.74,169.97,197.99,92.9
+clean_held_out,multi_ply_search,118.44,118.28,165.62,173.86,443.97,92.4
+clean_held_out,baseline_cand_off,64.06,66.25,97.46,107.34,304.0,90.3
+clean_held_out,deep_value_cand_off,65.76,66.61,104.1,112.15,211.81,95.4
+clean_held_out,multi_ply_cand_off,64.12,64.9,103.13,110.14,131.46,95.3
+calibrated_historical,baseline_search,99.93,100.29,145.93,155.97,535.02,88.8
+calibrated_historical,deep_value_search,109.13,112.16,156.58,166.94,185.78,91.1
+calibrated_historical,multi_ply_search,108.46,107.2,156.2,167.25,186.45,91.1
+calibrated_historical,baseline_cand_off,61.68,64.36,95.73,101.56,129.79,93.1
+calibrated_historical,deep_value_cand_off,62.43,64.27,98.47,107.37,122.85,93.9
+calibrated_historical,multi_ply_cand_off,62.13,63.76,98.2,106.8,120.16,93.8

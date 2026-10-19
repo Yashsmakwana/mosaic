@@ -1,0 +1,134 @@
+{
+  "sample_size": 300,
+  "runtime_seconds": 739.74,
+  "sampling_seed": 42,
+  "candidate_novelty": {
+    "dragon_top1_novel_vs_top1_pct": 14.0,
+    "dragon_top1_novel_vs_pool_pct": 2.0,
+    "positions_with_unique_candidates_pct": 27.67,
+    "total_unique_candidates_evaluated": 95,
+    "by_source": {
+      "human_standard": {
+        "count": 215,
+        "novel_top1_rate_pct": 16.74,
+        "strong_novel_top1_rate_pct": 2.79
+      },
+      "elite": {
+        "count": 47,
+        "novel_top1_rate_pct": 8.51,
+        "strong_novel_top1_rate_pct": 0.0
+      },
+      "puzzle": {
+        "count": 30,
+        "novel_top1_rate_pct": 0.0,
+        "strong_novel_top1_rate_pct": 0.0
+      },
+      "opening_reference": {
+        "count": 8,
+        "novel_top1_rate_pct": 25.0,
+        "strong_novel_top1_rate_pct": 0.0
+      }
+    },
+    "by_game_phase": {
+      "opening": {
+        "count": 66,
+        "novel_top1_rate_pct": 4.55,
+        "strong_novel_top1_rate_pct": 0.0
+      },
+      "early_middlegame": {
+        "count": 103,
+        "novel_top1_rate_pct": 14.56,
+        "strong_novel_top1_rate_pct": 0.97
+      },
+      "late_middlegame": {
+        "count": 64,
+        "novel_top1_rate_pct": 17.19,
+        "strong_novel_top1_rate_pct": 3.12
+      },
+      "endgame": {
+        "count": 67,
+        "novel_top1_rate_pct": 19.4,
+        "strong_novel_top1_rate_pct": 4.48
+      }
+    }
+  },
+  "pairwise_agreement": {
+    "top1_match_pct": {
+      "dragon_vs_stockfish": 68.0,
+      "dragon_vs_lc0": 65.33,
+      "dragon_vs_maia": 48.33,
+      "dragon_vs_otter": 45.33,
+      "stockfish_vs_lc0": 62.0,
+      "stockfish_vs_maia": 47.0,
+      "stockfish_vs_otter": 43.67,
+      "maia_vs_otter": 70.0
+    },
+    "top3_jaccard_pct": {
+      "dragon_vs_stockfish": 67.63,
+      "dragon_vs_lc0": 60.03,
+      "dragon_vs_maia": 48.83,
+      "dragon_vs_otter": 48.23
+    },
+    "max_redundancy": {
+      "partner": "stockfish",
+      "agreement_pct": 68.0,
+      "verdict": "DISTINCT"
+    }
+  },
+  "disagreement_contribution": {
+    "mean_baseline_distinct_top1": 2.01,
+    "mean_extended_distinct_top1": 2.15,
+    "dragon_created_new_view_pct": 14.0,
+    "dragon_reinforced_minority_pct": 20.33,
+    "dragon_followed_majority_pct": 65.67
+  },
+  "unique_candidate_quality": {
+    "total_unique_moves_evaluated": 95,
+    "sound_unique_moves_count": 11,
+    "soundness_rate_pct": 11.58,
+    "mean_cpl_of_unique_moves": 213.81,
+    "quality_bands": {
+      "sound": 11,
+      "playable_inaccuracy": 32,
+      "mistake": 25,
+      "blunder": 27
+    }
+  },
+  "human_alignment": {
+    "positions_with_human_move": 300,
+    "top1_accuracy_pct": {
+      "stockfish": 40.33,
+      "dragon": 41.67,
+      "lc0": 42.33,
+      "maia": 50.67,
+      "otter": 46.0
+    },
+    "top3_accuracy_pct": {
+      "stockfish": 65.67,
+      "dragon": 63.67,
+      "lc0": 71.0,
+      "maia": 76.67,
+      "otter": 74.33
+    },
+    "dragon_unique_human_hits_count": 3,
+    "dragon_unique_human_hit_rate_pct": 1.0
+  },
+  "engagement_challenge": {
+    "stockfish_dragon_eval_correlation": 0.944,
+    "tactical_positions_agreement_pct": 64.0,
+    "quiet_positions_agreement_pct": 4.0,
+    "tactical_divergence_delta_pct": 60.0
+  },
+  "marginal_comparison": {
+    "baseline_mean_distinct_moves": 2.01,
+    "extended_mean_distinct_moves": 2.15,
+    "baseline_human_coverage_pct": 69.33,
+    "extended_human_coverage_pct": 70.33,
+    "marginal_human_coverage_gain_pct": 1.0,
+    "sound_alternatives_added": 11
+  },
+  "verdict": {
+    "decision": "KEEP AS SPECIALIZED/CONDITIONAL SPECIALIST",
+    "rationale": "Dragon 3.3 provides distinct tactical signal under specific strata (tactical divergence: 64.0% in tactical vs 4.0% in quiet positions), but has bounded global marginal gain."
+  }
+}

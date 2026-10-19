@@ -1,0 +1,176 @@
+{
+  "sample_overview": {
+    "total_candidates_evaluated": 2467,
+    "total_human_continuations_evaluated": 631,
+    "total_sound_human_candidates": 439,
+    "sf_maia_exact_top1_matches": 959,
+    "sf_maia_exact_top1_rate": 0.3887,
+    "sf_maia_topk_overlap_mean": 0.5307,
+    "agreement_categories": {
+      "sf_differs_maia_sound": 586,
+      "sf_equals_maia": 959,
+      "sf_differs_maia_inaccurate": 922
+    }
+  },
+  "hypothesis_testing": {
+    "H1_defensive_narrowness_vs_human_gap": {
+      "verdict": "PARTIALLY SUPPORTED",
+      "sound_candidates_count": 439,
+      "pearson_r": 0.0682,
+      "spearman_rho": -0.0133,
+      "high_narrowness_mean_gap_cp": 321.91,
+      "low_narrowness_mean_gap_cp": 205.57,
+      "high_narrowness_blunder_rate": 0.3142,
+      "low_narrowness_blunder_rate": 0.1408,
+      "cohen_d": 0.0925
+    },
+    "H2_maia_vs_stockfish_prediction": {
+      "verdict": "SUPPORTED",
+      "total_observations": 631,
+      "maia_top1_match_rate": 0.5499,
+      "sf_top1_match_rate": 0.3407,
+      "maia_topk_inclusion_rate": 0.8177,
+      "sf_topk_inclusion_rate": 0.6165,
+      "maia_accuracy_advantage_top1": 0.2092,
+      "maia_accuracy_advantage_topk": 0.2012,
+      "mean_maia_prob_for_human_move": 0.4294
+    },
+    "H3_disagreement_divergence_signal": {
+      "verdict": "SUPPORTED",
+      "agree_count": 268,
+      "disagree_count": 363,
+      "mean_actual_cpl_when_agree": 119.87,
+      "mean_actual_cpl_when_disagree": 327.5,
+      "cohen_d": 0.1809,
+      "when_disagree_follow_maia_rate": 0.4628,
+      "when_disagree_follow_sf_rate": 0.0992,
+      "when_disagree_follow_neither_rate": 0.438
+    },
+    "H4_challenging_sound_moves_pressure": {
+      "verdict": "SUPPORTED",
+      "sf1_count": 340,
+      "sound_alt_count": 99,
+      "sf1_mean_gap_cp": 252.45,
+      "sound_alt_mean_gap_cp": 310.14,
+      "cohen_d": 0.0458
+    }
+  },
+  "stratification": {
+    "by_quality_band": {
+      "cpl_0_optimal": {
+        "count": 340,
+        "mean_human_gap": 252.45,
+        "mean_actual_cpl": 252.45,
+        "mean_narrowness": 0.5048,
+        "maia_top1_match_rate": 0.5441,
+        "sf_top1_match_rate": 0.3529
+      },
+      "cpl_le_10": {
+        "count": 46,
+        "mean_human_gap": 592.02,
+        "mean_actual_cpl": 592.02,
+        "mean_narrowness": 0.2855,
+        "maia_top1_match_rate": 0.4783,
+        "sf_top1_match_rate": 0.2391
+      },
+      "cpl_le_25": {
+        "count": 53,
+        "mean_human_gap": 65.49,
+        "mean_actual_cpl": 65.49,
+        "mean_narrowness": 0.4093,
+        "maia_top1_match_rate": 0.5283,
+        "sf_top1_match_rate": 0.2075
+      },
+      "cpl_le_50": {
+        "count": 43,
+        "mean_human_gap": 68.37,
+        "mean_actual_cpl": 68.37,
+        "mean_narrowness": 0.4792,
+        "maia_top1_match_rate": 0.4419,
+        "sf_top1_match_rate": 0.2558
+      },
+      "cpl_le_100": {
+        "count": 52,
+        "mean_human_gap": 93.85,
+        "mean_actual_cpl": 93.85,
+        "mean_narrowness": 0.6053,
+        "maia_top1_match_rate": 0.5,
+        "sf_top1_match_rate": 0.3846
+      },
+      "cpl_gt_100_blunder": {
+        "count": 97,
+        "mean_human_gap": 274.74,
+        "mean_actual_cpl": 274.74,
+        "mean_narrowness": 0.7737,
+        "maia_top1_match_rate": 0.6907,
+        "sf_top1_match_rate": 0.433
+      }
+    },
+    "by_position_cluster": {
+      "0": {
+        "count": 52,
+        "mean_human_gap": 1333.54,
+        "maia_top1_match_rate": 0.6731,
+        "sf_top1_match_rate": 0.25
+      },
+      "1": {
+        "count": 86,
+        "mean_human_gap": 48.94,
+        "maia_top1_match_rate": 0.6163,
+        "sf_top1_match_rate": 0.3837
+      },
+      "2": {
+        "count": 56,
+        "mean_human_gap": 248.3,
+        "maia_top1_match_rate": 0.5179,
+        "sf_top1_match_rate": 0.2321
+      },
+      "3": {
+        "count": 437,
+        "mean_human_gap": 145.42,
+        "maia_top1_match_rate": 0.5263,
+        "sf_top1_match_rate": 0.357
+      }
+    },
+    "by_game_phase": {
+      "Opening": {
+        "count": 90,
+        "mean_human_gap": 85.21,
+        "maia_top1_match_rate": 0.4111,
+        "sf_top1_match_rate": 0.2444
+      },
+      "Middlegame": {
+        "count": 324,
+        "mean_human_gap": 102.39,
+        "maia_top1_match_rate": 0.5648,
+        "sf_top1_match_rate": 0.3889
+      },
+      "Endgame": {
+        "count": 217,
+        "mean_human_gap": 507.67,
+        "maia_top1_match_rate": 0.5853,
+        "sf_top1_match_rate": 0.3088
+      }
+    },
+    "by_rating_tier": {
+      "Club (<1500)": {
+        "count": 115,
+        "mean_human_gap": 246.93,
+        "maia_top1_match_rate": 0.5391,
+        "sf_top1_match_rate": 0.3304
+      },
+      "Intermediate (1500-1800)": {
+        "count": 367,
+        "mean_human_gap": 316.22,
+        "maia_top1_match_rate": 0.5232,
+        "sf_top1_match_rate": 0.327
+      },
+      "Advanced (>1800)": {
+        "count": 149,
+        "mean_human_gap": 44.01,
+        "maia_top1_match_rate": 0.6242,
+        "sf_top1_match_rate": 0.3826
+      }
+    }
+  }
+}

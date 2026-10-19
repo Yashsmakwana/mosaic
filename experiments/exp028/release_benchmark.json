@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-10-11T18:44:00+05:30",
+  "checkpoint": "MOSAIC-v1-candidate-exp027.pt",
+  "evaluator": "ConfidenceAwareRanker S3 (Frozen Configuration)",
+  "benchmarks": {
+    "sealed_test": {
+      "total_positions": 300,
+      "sound_count": 104,
+      "sound_rate_pct": 34.67,
+      "exact_count": 80,
+      "exact_rate_pct": 26.67,
+      "mate_blunder_count": 92,
+      "mate_blunder_rate_pct": 30.67,
+      "median_cpl": 165.0,
+      "capped_mean_cpl": 417.36,
+      "mean_latency_ms": 28.5,
+      "p95_latency_ms": 49.04,
+      "matches_archived_c4_pct": 100.0,
+      "matches_archived_count": 300,
+      "stratum_breakdown": {
+        "unseen_compositional_puzzles": {
+          "total": 100,
+          "sound": 43,
+          "exact": 43
+        },
+        "tactical_sacrifices": {
+          "total": 50,
+          "sound": 4,
+          "exact": 4
+        },
+        "forcing_lines": {
+          "total": 50,
+          "sound": 19,
+          "exact": 19
+        },
+        "quiet_strategic": {
+          "total": 50,
+          "sound": 13,
+          "exact": 3
+        },
+        "elite_human": {
+          "total": 50,
+          "sound": 25,
+          "exact": 11
+        }
+      }
+    },
+    "calibrated_historical": {
+      "total_positions": 300,
+      "sound_count": 109,
+      "sound_rate_pct": 36.33,
+      "exact_count": 100,
+      "exact_rate_pct": 33.33,
+      "mate_blunder_count": 90,
+      "mate_blunder_rate_pct": 30.0,
+      "median_cpl": 485.5,
+      "capped_mean_cpl": 484.47,
+      "mean_latency_ms": 35.63,
+      "p95_latency_ms": 49.26,
+      "matches_archived_c4_pct": 100.0,
+      "matches_archived_count": 300,
+      "stratum_breakdown": {
+        "unknown": {
+          "total": 300,
+          "sound": 109,
+          "exact": 100
+        }
+      }
+    }
+  }
+}

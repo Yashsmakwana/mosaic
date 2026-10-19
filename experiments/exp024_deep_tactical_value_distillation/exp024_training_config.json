@@ -1,0 +1,298 @@
+{
+  "experiment_id": "EXP-024-DEEP-TACTICAL-VALUE-DISTILLATION",
+  "training_date": "2026-10-10",
+  "model_architecture": "SoftMoEMosaicModel (18-Plane Input, 4 Experts, Soft-Gated)",
+  "trainable_parameters": 16513,
+  "frozen_parameters": 1922565,
+  "optimizer": "AdamW(lr=1e-3, weight_decay=1e-4)",
+  "batch_size": 32,
+  "epochs": 5,
+  "seeds": [
+    42,
+    137,
+    2024
+  ],
+  "variants_trained": [
+    "deep_scalar",
+    "multi_ply"
+  ],
+  "primary_seed": 42,
+  "results_summary": [
+    {
+      "variant": "deep_scalar",
+      "seed": 42,
+      "target_key": "target_value_deep_scalar",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_deep_scalar_seed_42.pt",
+      "train_time_s": 7.5,
+      "baseline_val_loss": 0.833762,
+      "final_val_loss": 0.280441,
+      "history": [
+        {
+          "variant": "deep_scalar",
+          "seed": 42,
+          "epoch": 1,
+          "train_loss": 0.340269,
+          "val_loss": 0.282402
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 42,
+          "epoch": 2,
+          "train_loss": 0.316431,
+          "val_loss": 0.289734
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 42,
+          "epoch": 3,
+          "train_loss": 0.31257,
+          "val_loss": 0.285085
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 42,
+          "epoch": 4,
+          "train_loss": 0.309013,
+          "val_loss": 0.284417
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 42,
+          "epoch": 5,
+          "train_loss": 0.30729,
+          "val_loss": 0.280441
+        }
+      ]
+    },
+    {
+      "variant": "deep_scalar",
+      "seed": 137,
+      "target_key": "target_value_deep_scalar",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_deep_scalar_seed_137.pt",
+      "train_time_s": 8.22,
+      "baseline_val_loss": 0.833762,
+      "final_val_loss": 0.281511,
+      "history": [
+        {
+          "variant": "deep_scalar",
+          "seed": 137,
+          "epoch": 1,
+          "train_loss": 0.346695,
+          "val_loss": 0.284585
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 137,
+          "epoch": 2,
+          "train_loss": 0.310625,
+          "val_loss": 0.281511
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 137,
+          "epoch": 3,
+          "train_loss": 0.315318,
+          "val_loss": 0.282256
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 137,
+          "epoch": 4,
+          "train_loss": 0.3089,
+          "val_loss": 0.284758
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 137,
+          "epoch": 5,
+          "train_loss": 0.308135,
+          "val_loss": 0.285187
+        }
+      ]
+    },
+    {
+      "variant": "deep_scalar",
+      "seed": 2024,
+      "target_key": "target_value_deep_scalar",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_deep_scalar_seed_2024.pt",
+      "train_time_s": 9.62,
+      "baseline_val_loss": 0.833762,
+      "final_val_loss": 0.280746,
+      "history": [
+        {
+          "variant": "deep_scalar",
+          "seed": 2024,
+          "epoch": 1,
+          "train_loss": 0.33481,
+          "val_loss": 0.2852
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 2024,
+          "epoch": 2,
+          "train_loss": 0.312204,
+          "val_loss": 0.281401
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 2024,
+          "epoch": 3,
+          "train_loss": 0.308682,
+          "val_loss": 0.281921
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 2024,
+          "epoch": 4,
+          "train_loss": 0.309367,
+          "val_loss": 0.320411
+        },
+        {
+          "variant": "deep_scalar",
+          "seed": 2024,
+          "epoch": 5,
+          "train_loss": 0.310458,
+          "val_loss": 0.280746
+        }
+      ]
+    },
+    {
+      "variant": "multi_ply",
+      "seed": 42,
+      "target_key": "target_value_multi_ply",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_multi_ply_seed_42.pt",
+      "train_time_s": 9.91,
+      "baseline_val_loss": 0.865449,
+      "final_val_loss": 0.255521,
+      "history": [
+        {
+          "variant": "multi_ply",
+          "seed": 42,
+          "epoch": 1,
+          "train_loss": 0.315294,
+          "val_loss": 0.259347
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 42,
+          "epoch": 2,
+          "train_loss": 0.287232,
+          "val_loss": 0.264167
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 42,
+          "epoch": 3,
+          "train_loss": 0.283698,
+          "val_loss": 0.260122
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 42,
+          "epoch": 4,
+          "train_loss": 0.280892,
+          "val_loss": 0.258851
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 42,
+          "epoch": 5,
+          "train_loss": 0.278853,
+          "val_loss": 0.255521
+        }
+      ]
+    },
+    {
+      "variant": "multi_ply",
+      "seed": 137,
+      "target_key": "target_value_multi_ply",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_multi_ply_seed_137.pt",
+      "train_time_s": 8.7,
+      "baseline_val_loss": 0.865449,
+      "final_val_loss": 0.25743,
+      "history": [
+        {
+          "variant": "multi_ply",
+          "seed": 137,
+          "epoch": 1,
+          "train_loss": 0.320636,
+          "val_loss": 0.261333
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 137,
+          "epoch": 2,
+          "train_loss": 0.281896,
+          "val_loss": 0.25743
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 137,
+          "epoch": 3,
+          "train_loss": 0.286254,
+          "val_loss": 0.258428
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 137,
+          "epoch": 4,
+          "train_loss": 0.280133,
+          "val_loss": 0.259491
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 137,
+          "epoch": 5,
+          "train_loss": 0.279887,
+          "val_loss": 0.260019
+        }
+      ]
+    },
+    {
+      "variant": "multi_ply",
+      "seed": 2024,
+      "target_key": "target_value_multi_ply",
+      "checkpoint_path": "experiments\\exp024_deep_tactical_value_distillation\\checkpoints\\moe_value_multi_ply_seed_2024.pt",
+      "train_time_s": 9.87,
+      "baseline_val_loss": 0.865449,
+      "final_val_loss": 0.256077,
+      "history": [
+        {
+          "variant": "multi_ply",
+          "seed": 2024,
+          "epoch": 1,
+          "train_loss": 0.311118,
+          "val_loss": 0.26215
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 2024,
+          "epoch": 2,
+          "train_loss": 0.283892,
+          "val_loss": 0.256873
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 2024,
+          "epoch": 3,
+          "train_loss": 0.280226,
+          "val_loss": 0.257607
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 2024,
+          "epoch": 4,
+          "train_loss": 0.281135,
+          "val_loss": 0.290982
+        },
+        {
+          "variant": "multi_ply",
+          "seed": 2024,
+          "epoch": 5,
+          "train_loss": 0.281681,
+          "val_loss": 0.256077
+        }
+      ]
+    }
+  ]
+}

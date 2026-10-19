@@ -1,0 +1,38 @@
+{
+  "experiment_id": "EXP-MOSAIC-025",
+  "created_at": "2026-10-11T15:20:00+05:30",
+  "benchmarks": {
+    "dev_benchmark": {
+      "path": "experiments\\exp025\\data\\exp025_dev_benchmark.jsonl",
+      "num_positions": 100,
+      "sha256": "3a3276b4e1e1e29eb4eaacbd3c5b3fcf4e98bae4514fb164a856ac5332733136",
+      "purpose": "Rapid prototyping of G1-G4 candidate proposal rules"
+    },
+    "val_benchmark": {
+      "path": "experiments\\exp025\\data\\exp025_val_benchmark.jsonl",
+      "num_positions": 100,
+      "sha256": "46399cbbe6456d67462b621dffe0e0195e64e87c96aa269c26228602bea80380",
+      "purpose": "Tuning priority ranking, budget allocation, and G5 composition"
+    },
+    "sealed_test_benchmark": {
+      "path": "experiments\\exp025\\data\\exp025_sealed_test_benchmark.jsonl",
+      "num_positions": 300,
+      "sha256": "43d18e6f04eae8848e2408e6af80fd26a6e15f100523a114281929d80ff711c2",
+      "purpose": "Final confirmatory evaluation of Gates A-F (uninspected until frozen)"
+    },
+    "calibrated_historical_benchmark": {
+      "path": "experiments\\exp025\\data\\exp025_calibrated_historical_benchmark.jsonl",
+      "num_positions": 300,
+      "sha256": "1bdd33129f9deae88f9f711e1fc9bf1c92f6cf6e435b115fbab687c0834478a5",
+      "purpose": "Longitudinal comparison against Experiments 017-024"
+    }
+  },
+  "leakage_audit": {
+    "dev_vs_sealed_overlap": 0,
+    "dev_vs_val_overlap": 0,
+    "val_vs_sealed_overlap": 0,
+    "sealed_vs_historical_training_overlap": 0,
+    "dev_vs_historical_training_overlap": 0,
+    "val_vs_historical_training_overlap": 0
+  }
+}

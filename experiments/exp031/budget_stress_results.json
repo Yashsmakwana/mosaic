@@ -1,0 +1,196 @@
+{
+  "total_budget_runs": 15,
+  "deadline_overrun_count": 7,
+  "deadline_overrun_rate": 0.4666666666666667,
+  "wallclock_metrics": {
+    "min_ms": 1031.4,
+    "median_ms": 1980.0,
+    "mean_ms": 2242.3866666666668,
+    "p90_ms": 3951.7,
+    "p95_ms": 4208.05,
+    "p99_ms": 4388.65,
+    "max_ms": 4433.8
+  },
+  "cancellation_metrics": {
+    "test_cycles": 10,
+    "median_cancellation_latency_ms": 116.55584999971325,
+    "mean_cancellation_latency_ms": 123.60126000094169,
+    "max_cancellation_latency_ms": 304.83400000230176,
+    "max_allowed_ms": 100.0,
+    "cancellation_responsive": false
+  },
+  "burst_cycle_success_rate": 1.0,
+  "memory_stability": {
+    "initial_mb": 0.0,
+    "final_mb": 11.350286483764648,
+    "delta_mb": 11.350286483764648,
+    "leaking": false
+  },
+  "budget_tests_detail": [
+    {
+      "label": "STARTPOS",
+      "target_ms": 1000.0,
+      "elapsed_wallclock_ms": 1031.4,
+      "reported_latency_ms": 1030.6,
+      "allocated_ms": 1000.0,
+      "depth": 2,
+      "nodes": 130,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "STARTPOS",
+      "target_ms": 2000.0,
+      "elapsed_wallclock_ms": 1980.0,
+      "reported_latency_ms": 1979.0,
+      "allocated_ms": 2000.0,
+      "depth": 2,
+      "nodes": 225,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "STARTPOS",
+      "target_ms": 3500.0,
+      "elapsed_wallclock_ms": 3712.3,
+      "reported_latency_ms": 3710.8,
+      "allocated_ms": 3500.0,
+      "depth": 2,
+      "nodes": 286,
+      "overrun_ms": 62.3,
+      "is_overrun": true
+    },
+    {
+      "label": "RUY_LOPEZ",
+      "target_ms": 1000.0,
+      "elapsed_wallclock_ms": 1047.5,
+      "reported_latency_ms": 1046.0,
+      "allocated_ms": 1000.0,
+      "depth": 1,
+      "nodes": 26,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "RUY_LOPEZ",
+      "target_ms": 2000.0,
+      "elapsed_wallclock_ms": 2008.0,
+      "reported_latency_ms": 2006.6,
+      "allocated_ms": 2000.0,
+      "depth": 1,
+      "nodes": 109,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "RUY_LOPEZ",
+      "target_ms": 3500.0,
+      "elapsed_wallclock_ms": 4111.3,
+      "reported_latency_ms": 4110.0,
+      "allocated_ms": 3500.0,
+      "depth": 2,
+      "nodes": 249,
+      "overrun_ms": 461.3,
+      "is_overrun": true
+    },
+    {
+      "label": "NAJDORF",
+      "target_ms": 1000.0,
+      "elapsed_wallclock_ms": 1486.0,
+      "reported_latency_ms": 1484.2,
+      "allocated_ms": 1000.0,
+      "depth": 1,
+      "nodes": 54,
+      "overrun_ms": 336.0,
+      "is_overrun": true
+    },
+    {
+      "label": "NAJDORF",
+      "target_ms": 2000.0,
+      "elapsed_wallclock_ms": 2134.4,
+      "reported_latency_ms": 2131.5,
+      "allocated_ms": 2000.0,
+      "depth": 1,
+      "nodes": 113,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "NAJDORF",
+      "target_ms": 3500.0,
+      "elapsed_wallclock_ms": 4433.8,
+      "reported_latency_ms": 4432.2,
+      "allocated_ms": 3500.0,
+      "depth": 1,
+      "nodes": 242,
+      "overrun_ms": 783.8,
+      "is_overrun": true
+    },
+    {
+      "label": "GREEK_GIFT",
+      "target_ms": 1000.0,
+      "elapsed_wallclock_ms": 1434.2,
+      "reported_latency_ms": 1433.0,
+      "allocated_ms": 1000.0,
+      "depth": 1,
+      "nodes": 49,
+      "overrun_ms": 284.2,
+      "is_overrun": true
+    },
+    {
+      "label": "GREEK_GIFT",
+      "target_ms": 2000.0,
+      "elapsed_wallclock_ms": 3333.0,
+      "reported_latency_ms": 3331.7,
+      "allocated_ms": 2000.0,
+      "depth": 1,
+      "nodes": 191,
+      "overrun_ms": 1183.0,
+      "is_overrun": true
+    },
+    {
+      "label": "GREEK_GIFT",
+      "target_ms": 3500.0,
+      "elapsed_wallclock_ms": 2205.7,
+      "reported_latency_ms": 2204.4,
+      "allocated_ms": 3500.0,
+      "depth": 2,
+      "nodes": 152,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "CHECK_EVASION",
+      "target_ms": 1000.0,
+      "elapsed_wallclock_ms": 1336.3,
+      "reported_latency_ms": 1334.2,
+      "allocated_ms": 1000.0,
+      "depth": 1,
+      "nodes": 43,
+      "overrun_ms": 186.3,
+      "is_overrun": true
+    },
+    {
+      "label": "CHECK_EVASION",
+      "target_ms": 2000.0,
+      "elapsed_wallclock_ms": 1763.2,
+      "reported_latency_ms": 1761.7,
+      "allocated_ms": 2000.0,
+      "depth": 2,
+      "nodes": 139,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    },
+    {
+      "label": "CHECK_EVASION",
+      "target_ms": 3500.0,
+      "elapsed_wallclock_ms": 1618.7,
+      "reported_latency_ms": 1617.3,
+      "allocated_ms": 3500.0,
+      "depth": 2,
+      "nodes": 117,
+      "overrun_ms": 0.0,
+      "is_overrun": false
+    }
+  ]
+}

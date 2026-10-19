@@ -1,0 +1,6 @@
+{
+  "total_records": 300,
+  "evaluations_source": "data\\processed\\experiments\\009a_dragon_dry_run\\specialist_evaluations.jsonl",
+  "sampled_positions_source": "data\\processed\\experiments\\009a_dragon_dry_run\\sampled_positions.jsonl",
+  "created_timestamp": "2026-10-09T11:53:15Z"
+}

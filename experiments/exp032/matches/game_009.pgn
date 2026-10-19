@@ -1,0 +1,13 @@
+[Event "MOSAIC EXP-032 Paired Head-to-Head Verification Match"]
+[Site "Windows Laptop Benchmark"]
+[Date "2026.10.19"]
+[Round "9"]
+[White "MOSAIC Prime v1.1"]
+[Black "Frozen MOSAIC v1.0.0"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"]
+[Termination "checkmate"]
+
+2. Qh5 Nf6 3. Ba6 Nxh5 4. Bb5 Qh4 5. Bxd7+ Ke7 6. Bxe6 fxe6 7. c4 Qxe4+ 8. Kf1 Qxc4+ 9. d3 Qxc1+ 10. Ke2 Nf4+ 11. Kf3 Qc6+ 12. Kxf4 Qa4+ 13. b4 Qxb4+ 14. Kg5 h6+ 15. Kg6 Qg4# 0-1
+

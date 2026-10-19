@@ -1,0 +1,161 @@
+{
+  "all_passed": true,
+  "suite_results": {
+    "Initial Position": {
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "depths": {
+        "1": {
+          "expected_nodes": 20,
+          "actual_nodes": 20,
+          "passed": true,
+          "duration_ms": 0.07
+        },
+        "2": {
+          "expected_nodes": 400,
+          "actual_nodes": 400,
+          "passed": true,
+          "duration_ms": 0.68
+        },
+        "3": {
+          "expected_nodes": 8902,
+          "actual_nodes": 8902,
+          "passed": true,
+          "duration_ms": 15.9
+        },
+        "4": {
+          "expected_nodes": 197281,
+          "actual_nodes": 197281,
+          "passed": true,
+          "duration_ms": 343.14
+        }
+      }
+    },
+    "Kiwipete": {
+      "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+      "depths": {
+        "1": {
+          "expected_nodes": 48,
+          "actual_nodes": 48,
+          "passed": true,
+          "duration_ms": 0.08
+        },
+        "2": {
+          "expected_nodes": 2039,
+          "actual_nodes": 2039,
+          "passed": true,
+          "duration_ms": 2.32
+        },
+        "3": {
+          "expected_nodes": 97862,
+          "actual_nodes": 97862,
+          "passed": true,
+          "duration_ms": 107.93
+        }
+      }
+    },
+    "Position 3 (Endgame)": {
+      "fen": "8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - - 0 1",
+      "depths": {
+        "1": {
+          "expected_nodes": 14,
+          "actual_nodes": 14,
+          "passed": true,
+          "duration_ms": 0.03
+        },
+        "2": {
+          "expected_nodes": 191,
+          "actual_nodes": 191,
+          "passed": true,
+          "duration_ms": 0.35
+        },
+        "3": {
+          "expected_nodes": 2812,
+          "actual_nodes": 2812,
+          "passed": true,
+          "duration_ms": 3.99
+        },
+        "4": {
+          "expected_nodes": 43238,
+          "actual_nodes": 43238,
+          "passed": true,
+          "duration_ms": 76.5
+        }
+      }
+    },
+    "Position 4 (Mirrored Kiwipete & Promotions)": {
+      "fen": "r3k2r/Pppp1ppp/1b3nbN/nP6/BBP1P3/q4N2/Pp1P2PP/R2Q1RK1 w kq - 0 1",
+      "depths": {
+        "1": {
+          "expected_nodes": 6,
+          "actual_nodes": 6,
+          "passed": true,
+          "duration_ms": 0.03
+        },
+        "2": {
+          "expected_nodes": 264,
+          "actual_nodes": 264,
+          "passed": true,
+          "duration_ms": 0.38
+        },
+        "3": {
+          "expected_nodes": 9467,
+          "actual_nodes": 9467,
+          "passed": true,
+          "duration_ms": 9.93
+        },
+        "4": {
+          "expected_nodes": 422333,
+          "actual_nodes": 422333,
+          "passed": true,
+          "duration_ms": 498.26
+        }
+      }
+    },
+    "Position 5 (Checks & Check Evasions)": {
+      "fen": "rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ - 1 8",
+      "depths": {
+        "1": {
+          "expected_nodes": 44,
+          "actual_nodes": 44,
+          "passed": true,
+          "duration_ms": 0.06
+        },
+        "2": {
+          "expected_nodes": 1486,
+          "actual_nodes": 1486,
+          "passed": true,
+          "duration_ms": 2.66
+        },
+        "3": {
+          "expected_nodes": 62379,
+          "actual_nodes": 62379,
+          "passed": true,
+          "duration_ms": 71.47
+        }
+      }
+    },
+    "Position 6 (En Passant & Complex Center)": {
+      "fen": "r4rk1/1pp1qppp/p1np1n2/2b1p1B1/2B1P1b1/P1NP1N2/1PP1QPPP/R4RK1 w - - 0 10",
+      "depths": {
+        "1": {
+          "expected_nodes": 46,
+          "actual_nodes": 46,
+          "passed": true,
+          "duration_ms": 0.05
+        },
+        "2": {
+          "expected_nodes": 2079,
+          "actual_nodes": 2079,
+          "passed": true,
+          "duration_ms": 1.89
+        },
+        "3": {
+          "expected_nodes": 89890,
+          "actual_nodes": 89890,
+          "passed": true,
+          "duration_ms": 75.89
+        }
+      }
+    }
+  }
+}
