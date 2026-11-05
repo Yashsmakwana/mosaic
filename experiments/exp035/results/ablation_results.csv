@@ -1,0 +1,12 @@
+arm_id,description,total_benchmark_positions,sound_moves,sound_rate_pct,strict_sound_moves,strict_sound_rate_pct,best_moves,best_move_pct,mate_blunders,severe_blunders,mate_in_1_executed,mate_in_1_total,median_cpl,mean_cpl,total_nodes,mean_nodes_per_move,mean_effective_depth,median_latency_ms,p95_latency_ms,total_wallclock_s,sound_sacs_retained,sound_sacs_total,sound_sac_retention_pct,unsound_sacs_rejected,unsound_sacs_total,unsound_sac_rejection_pct,execution_time_s
+Arm_A,Verified EXP-034 Baseline (Depth 2),80,36,45.0,30,37.5,24,30.0,0,18,10,0,55.0,414.96,1486,18.6,1.6,291.67,338.85,17.23,3,4,75.0,4,4,100.0,29.29
+Arm_B,Depth 4 Ordinary Search,80,37,46.25,32,40.0,24,30.0,0,19,10,0,42.0,419.99,1761,22.0,2.84,294.5,435.22,20.18,3,4,75.0,3,4,75.0,27.88
+Arm_C,Depth 5 Ordinary Search,80,40,50.0,31,38.75,24,30.0,0,16,10,0,34.5,406.01,2275,28.4,3.3,295.19,427.0,20.31,3,4,75.0,3,4,75.0,27.33
+Arm_D,Depth 6 Ordinary Search,80,39,48.75,34,42.5,21,26.25,0,16,10,0,41.0,399.35,2667,33.3,4.06,293.81,370.34,19.76,3,4,75.0,3,4,75.0,25.27
+Arm_E,Depth 4 + Null Move Pruning (R=2),80,35,43.75,28,35.0,20,25.0,0,20,10,0,53.5,420.59,2097,26.2,2.95,292.39,370.76,19.3,3,4,75.0,4,4,100.0,23.18
+Arm_F,Depth 4 + Late Move Reductions (R=1),80,34,42.5,30,37.5,22,27.5,0,19,10,0,55.0,424.45,1981,24.8,2.91,294.2,399.2,19.79,3,4,75.0,3,4,75.0,22.54
+Arm_G,Depth 4 + NMP + LMR,80,37,46.25,30,37.5,22,27.5,0,18,10,0,50.0,412.29,1914,23.9,2.84,296.29,436.68,20.37,3,4,75.0,3,4,75.0,23.73
+Arm_H,Depth 4 + Sacrifice Verification,80,37,46.25,31,38.75,22,27.5,0,20,10,0,45.5,414.09,1958,24.5,2.8,293.57,494.44,20.82,4,4,100.0,4,4,100.0,24.66
+Arm_I,Full Proposed Candidate (Depth 4 + NMP + LMR + SacVerify + MAP-Elites),80,39,48.75,34,42.5,23,28.75,0,19,10,0,38.5,403.95,2097,26.2,2.88,294.88,417.21,19.41,4,4,100.0,4,4,100.0,22.13
+Arm_J,"Conservative Safety Fallback (Depth 2, tau=0.15)",80,47,58.75,38,47.5,27,33.75,0,18,10,0,17.0,506.12,856,10.7,1.36,300.31,480.82,21.79,3,4,75.0,3,4,75.0,30.05
+Arm_K,Oracle Reference (Stockfish 19 Depth 14),80,75,93.75,71,88.75,46,57.5,0,1,10,0,0.0,123.56,3559913,44498.9,14,52.06,239.97,6.11,4,4,100.0,4,4,100.0,8.64

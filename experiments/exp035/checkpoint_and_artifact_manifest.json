@@ -1,0 +1,115 @@
+{
+  "experiment_id": "EXP-MOSAIC-035",
+  "generated_at": "2026-10-19T22:45:00Z",
+  "model_checkpoint": {
+    "path": "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt",
+    "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "status": "FROZEN_CERTIFIED_EXACT"
+  },
+  "artifacts": {
+    "experiments/exp035/exp034_discrepancy_and_reproducibility_audit.md": {
+      "sha256": "fb0dc2f45b9a3f930c65066b860bc9d7c0910ec74aca15a90dbaeeb5b429ea74",
+      "size_bytes": 6823
+    },
+    "experiments/exp035/EXP035_EXPERIMENT_SPEC.md": {
+      "sha256": "c36ffefbcdf7be66878c046fca08f797e45305aeaa27ac94725e6ed04946a5db",
+      "size_bytes": 7735
+    },
+    "experiments/exp035/mathematical_and_implementation_spec.md": {
+      "sha256": "6713377dc2c0b52a73dc38864e474d86dec4f7d1c02081dcecc5510548bec50a",
+      "size_bytes": 5599
+    },
+    "experiments/exp035/nmp_lmr_correctness_audit.md": {
+      "sha256": "93b2f31b4ef0e5dff46aec0d1a8c9defb0776e1501bb51afe0e11aaaab13d931",
+      "size_bytes": 2796
+    },
+    "experiments/exp035/dataset_manifest_and_leakage_audit.md": {
+      "sha256": "a6714b43a6be2eb27f7dbaf1f1557c0b31bad713a7175d422e0a31116cf3f899",
+      "size_bytes": 2665
+    },
+    "experiments/exp035/datasets/sacrifice_suite.jsonl": {
+      "sha256": "7fa83ca9e848d958083cbaa57b98fa6e9c0abca7a902394aeed86f2f34535425",
+      "size_bytes": 2298
+    },
+    "experiments/exp035/arm_definitions_and_hashes.json": {
+      "sha256": "49d62e2c38a9bb4492982fce0888bb404e9bd66beb0daae662cd11cce0bffaaf",
+      "size_bytes": 4864
+    },
+    "experiments/exp035/mosaic_deeper_search_engine.py": {
+      "sha256": "6e8f2232914d3141154efe1b0ca5df2566fc11ca4859b4cee2b02824c6eb9d9a",
+      "size_bytes": 28374
+    },
+    "experiments/exp035/evaluation_harness_exp035.py": {
+      "sha256": "6f6c6100a6d962fb5b57a395c8655b38d2ceb327194be0d18b863e418e5ca762",
+      "size_bytes": 16877
+    },
+    "experiments/exp035/ablation_runner_exp035.py": {
+      "sha256": "6aa2a3ee9bd6385bd3af783e9cd69934d3b8a97d30fa6f8f4234a5e2d3ed06ef",
+      "size_bytes": 5074
+    },
+    "experiments/exp035/results/position_level_results.jsonl": {
+      "sha256": "424bdaeec0ecf91ae7d4c70278fce515d39b9fa7df4ceb4020ed2fba1ee689e5",
+      "size_bytes": 662572
+    },
+    "experiments/exp035/results/ablation_results.csv": {
+      "sha256": "e3db4ce27ef0c64da6138eda1ffc82c6feb6e3be3948427c2e85e542fc2832bc",
+      "size_bytes": 2145
+    },
+    "experiments/exp035/match_play_runner_exp035.py": {
+      "sha256": "cd5a49d51790e6d9afc6c582566dac8b11057e488347bd93545911ab697af07c",
+      "size_bytes": 9302
+    },
+    "experiments/exp035/results/match_play_results.json": {
+      "sha256": "4caa69e8f0766e0658a44ce8a648bfdbfdf67f7ddd2e8756332f2175e43e13eb",
+      "size_bytes": 18907
+    },
+    "experiments/exp035/results/match_play_pgns.pgn": {
+      "sha256": "6765212021f2b422da1cee9c6c33568dcb1a08e6600482feda21d483ceec17e5",
+      "size_bytes": 9929
+    },
+    "experiments/exp035/results/match_play_report.md": {
+      "sha256": "c0a45999da8c7ed1e95138f248f59ebe737575120e83b28b33b515f52b8c645b",
+      "size_bytes": 854
+    },
+    "experiments/exp035/statistical_analysis_exp035.py": {
+      "sha256": "f9412a5636c6009c7d2ebe59812fb0e646ddf8a6c242d915d91f6c3800d3c3a6",
+      "size_bytes": 10489
+    },
+    "experiments/exp035/results/statistical_report.json": {
+      "sha256": "ea4ad341e6400e1e0d9210ca465decb7355a319c2c90753199ba3ee90ca4f238",
+      "size_bytes": 2398
+    },
+    "experiments/exp035/runtime_profiler_exp035.py": {
+      "sha256": "7915d3f4990b6e10427bf5629989b8a8e2996d550a9a78e7d59502d3c9220012",
+      "size_bytes": 6825
+    },
+    "experiments/exp035/results/runtime_profiling.json": {
+      "sha256": "1a6516a865766b3ad0aa6b266f60be749c6db382e2176a9d211d3b6aff9773b2",
+      "size_bytes": 1326
+    },
+    "experiments/exp035/results/runtime_report.md": {
+      "sha256": "5a2b99e658dc061cdf99f0cba115000869915e5fb98f8cb133384daf21ff6768",
+      "size_bytes": 865
+    },
+    "experiments/exp035/adversarial_stress_runner_exp035.py": {
+      "sha256": "036ecbeaecbb672db43d6e9c255c4dd49354e1636cef4bc3fe0edc4956dee26f",
+      "size_bytes": 13205
+    },
+    "experiments/exp035/results/adversarial_failure_catalogue.json": {
+      "sha256": "97b33ead7691499a0f410d16840c7774fb7c9ae07ef8caa87c7eaff5072be45a",
+      "size_bytes": 8729
+    },
+    "experiments/exp035/results/adversarial_failure_report.md": {
+      "sha256": "f908078292820f1739dd70f4d061a58c39efd49d18d18af882cb01fc60ade056",
+      "size_bytes": 2049
+    },
+    "tests/prime/test_exp035_deeper_search.py": {
+      "sha256": "008220c16a84e485c6be10cf7d0bbb72d0d0f947bf40b530cfa9d0bc0db812c5",
+      "size_bytes": 4504
+    },
+    "experiments/exp035/final_research_report.md": {
+      "sha256": "d7b7b6daa29b0498f48b09af45204ff4c881a11eb66a1f624fc78a886b8e4f80",
+      "size_bytes": 19755
+    }
+  }
+}

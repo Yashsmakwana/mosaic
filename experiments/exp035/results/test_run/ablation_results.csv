@@ -1,0 +1,12 @@
+arm_id,description,total_benchmark_positions,sound_moves,sound_rate_pct,strict_sound_moves,strict_sound_rate_pct,best_moves,best_move_pct,mate_blunders,severe_blunders,mate_in_1_executed,mate_in_1_total,median_cpl,mean_cpl,total_nodes,mean_nodes_per_move,mean_effective_depth,median_latency_ms,p95_latency_ms,total_wallclock_s,sound_sacs_retained,sound_sacs_total,sound_sac_retention_pct,unsound_sacs_rejected,unsound_sacs_total,unsound_sac_rejection_pct,execution_time_s
+Arm_A,Verified EXP-034 Baseline (Depth 2),2,1,50.0,1,50.0,1,50.0,0,0,1,0,125.0,125.0,59,29.5,1.5,147.38,294.27,0.29,3,4,75.0,4,4,100.0,2.54
+Arm_B,Depth 4 Ordinary Search,2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,66,33,2.5,146.0,291.58,0.29,3,4,75.0,4,4,100.0,2.61
+Arm_C,Depth 5 Ordinary Search,2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,201.38,401.93,0.4,3,4,75.0,3,4,75.0,2.58
+Arm_D,Depth 6 Ordinary Search,2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,238.23,475.85,0.48,3,4,75.0,3,4,75.0,2.66
+Arm_E,Depth 4 + Null Move Pruning (R=2),2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,210.97,421.38,0.42,3,4,75.0,3,4,75.0,2.52
+Arm_F,Depth 4 + Late Move Reductions (R=1),2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,376.56,751.82,0.75,3,4,75.0,3,4,75.0,2.92
+Arm_G,Depth 4 + NMP + LMR,2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,194.38,388.19,0.39,3,4,75.0,3,4,75.0,2.64
+Arm_H,Depth 4 + Sacrifice Verification,2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,172.38,343.11,0.34,4,4,100.0,4,4,100.0,2.49
+Arm_I,Full Proposed Candidate (Depth 4 + NMP + LMR + SacVerify + MAP-Elites),2,1,50.0,1,50.0,1,50.0,0,0,1,0,136.0,136.0,44,22,1,188.31,376.11,0.38,4,4,100.0,4,4,100.0,2.44
+Arm_J,"Conservative Safety Fallback (Depth 2, tau=0.15)",2,2,100.0,1,50.0,1,50.0,0,0,1,0,9.5,9.5,44,22,1,295.35,590.17,0.59,3,4,75.0,3,4,75.0,3.17
+Arm_K,Oracle Reference (Stockfish 19 Depth 14),2,2,100.0,1,50.0,1,50.0,0,0,1,0,9.0,9.0,42893,21446.5,14,51.15,86.93020000282559,0.1,4,4,100.0,4,4,100.0,1.45

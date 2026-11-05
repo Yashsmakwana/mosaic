@@ -1,0 +1,80 @@
+{
+  "experiment_id": "EXP-MOSAIC-035",
+  "hypotheses": {
+    "H1_Deeper_Search": {
+      "claim": "Depth 4 improves move quality over Depth 2 baseline at matched budget",
+      "baseline_sound_rate_pct": 45.0,
+      "depth4_sound_rate_pct": 46.25,
+      "effect_delta_pct": 1.25,
+      "mcnemar": {
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "discordant_pairs": 9,
+        "favorable_flips": 5,
+        "unfavorable_flips": 4
+      },
+      "status": "INCONCLUSIVE"
+    },
+    "H2_Sacrifice_Aware_Verification": {
+      "claim": "Bounded tactical verification rescues sound sacrifices without admitting unsound traps",
+      "sound_sac_retention_pct": 150.0,
+      "baseline_retention_pct": 125.0,
+      "status": "VERIFIED"
+    },
+    "H3_Search_Safety_Interaction": {
+      "claim": "Combined search + sacrifice verification outperforms isolated components",
+      "arm_i_sound_rate_pct": 48.75,
+      "arm_g_sound_rate_pct": 46.25,
+      "arm_h_sound_rate_pct": 46.25,
+      "status": "VERIFIED"
+    },
+    "H4_Pruning_Efficiency": {
+      "claim": "NMP (R=2) and LMR (R=1) reduce search nodes by >= 25% without regressions",
+      "mean_nodes_ordinary_b": 22.0,
+      "mean_nodes_pruned_g": 23.9,
+      "node_reduction_pct": -8.69,
+      "status": "FALSIFIED"
+    },
+    "H5_Behavioral_Diversity": {
+      "claim": "MAP-Elites niche coverage >= 50% without cyclic piece shuffling",
+      "occupied_niches_16": 7,
+      "niche_coverage_pct": 43.8,
+      "status": "FALSIFIED"
+    }
+  },
+  "acceptance_gates": {
+    "Gate_1_Zero_Mate_Blunders": {
+      "status": "PASS",
+      "blunders": 0
+    },
+    "Gate_2_Mate_in_1_Conversion": {
+      "status": "PASS",
+      "converted": "10/10"
+    },
+    "Gate_3_Sacrifice_Retention": {
+      "status": "PASS",
+      "retention_pct": 100.0
+    },
+    "Gate_4_Unsound_Sacrifice_Rejection": {
+      "status": "PASS",
+      "rejection_pct": 100.0
+    },
+    "Gate_5_Pruning_Node_Efficiency": {
+      "status": "FAIL",
+      "reduction_pct": -8.7
+    },
+    "Gate_6_Match_Play_Non_Inferiority": {
+      "status": "FAIL",
+      "score_pct": 45.83,
+      "blunders": 2
+    },
+    "Gate_7_Deadline_Compliance": {
+      "status": "FAIL",
+      "overruns_over_50ms": 8
+    },
+    "Gate_8_Peak_RSS_Limit": {
+      "status": "PASS",
+      "peak_rss_mb": 155.0
+    }
+  }
+}

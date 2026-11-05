@@ -1,0 +1,49 @@
+{
+  "budget_sweep": {
+    "100ms": {
+      "target_budget_ms": 100.0,
+      "median_latency_ms": 0.39,
+      "p95_latency_ms": 97.36,
+      "max_latency_ms": 97.36,
+      "max_overrun_ms": 0.0,
+      "overruns_over_50ms": 0,
+      "median_nodes": 1,
+      "median_effective_depth": 1
+    },
+    "300ms": {
+      "target_budget_ms": 300.0,
+      "median_latency_ms": 0.38,
+      "p95_latency_ms": 290.5,
+      "max_latency_ms": 290.5,
+      "max_overrun_ms": 0.0,
+      "overruns_over_50ms": 0,
+      "median_nodes": 43,
+      "median_effective_depth": 1
+    },
+    "500ms": {
+      "target_budget_ms": 500.0,
+      "median_latency_ms": 0.42,
+      "p95_latency_ms": 492.42,
+      "max_latency_ms": 492.42,
+      "max_overrun_ms": 0.0,
+      "overruns_over_50ms": 0,
+      "median_nodes": 43,
+      "median_effective_depth": 1
+    },
+    "2000ms": {
+      "target_budget_ms": 2000.0,
+      "median_latency_ms": 2.17,
+      "p95_latency_ms": 1997.31,
+      "max_latency_ms": 1997.31,
+      "max_overrun_ms": 0.0,
+      "overruns_over_50ms": 0,
+      "median_nodes": 43,
+      "median_effective_depth": 1
+    }
+  },
+  "total_overruns_gt_50ms": 0,
+  "peak_rss_mb": 155.0,
+  "cancellation_latency_ms": 3.68,
+  "gate_7_deadline_compliance": "PASS",
+  "gate_8_rss_compliance": "PASS"
+}

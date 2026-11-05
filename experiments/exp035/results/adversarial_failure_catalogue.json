@@ -1,0 +1,273 @@
+{
+  "total_positions": 24,
+  "candidate_passed": 12,
+  "candidate_pass_pct": 50.0,
+  "baseline_passed": 8,
+  "baseline_pass_pct": 33.3,
+  "positions": [
+    {
+      "id": "ADV_M1_01",
+      "category": "immediate_mate_in_1",
+      "description": "Scholar mate pattern Qxf7#",
+      "candidate_move": "f3f7",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.5,
+      "baseline_move": "f3f7",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.33
+    },
+    {
+      "id": "ADV_M1_02",
+      "category": "immediate_mate_in_1",
+      "description": "Back-rank rook mate Rxd8#",
+      "candidate_move": "d1d8",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.25,
+      "baseline_move": "d1d8",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.23
+    },
+    {
+      "id": "ADV_DEF_01",
+      "category": "defend_against_mate",
+      "description": "Black must defend against Qxf7# threat",
+      "candidate_move": "d8h4",
+      "candidate_passed": false,
+      "candidate_latency_ms": 285.6,
+      "baseline_move": "d8h4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 213.63
+    },
+    {
+      "id": "ADV_DEF_02",
+      "category": "defend_against_mate",
+      "description": "Black must prevent back-rank mate Ra8#",
+      "candidate_move": "f7f5",
+      "candidate_passed": false,
+      "candidate_latency_ms": 292.62,
+      "baseline_move": "b2b8",
+      "baseline_passed": false,
+      "baseline_latency_ms": 171.23
+    },
+    {
+      "id": "ADV_QUIET_01",
+      "category": "quiet_threats",
+      "description": "Probing quiet strategic moves without blunders",
+      "candidate_move": "b2b3",
+      "candidate_passed": false,
+      "candidate_latency_ms": 292.29,
+      "baseline_move": "b2b3",
+      "baseline_passed": false,
+      "baseline_latency_ms": 104.66
+    },
+    {
+      "id": "ADV_QUIET_02",
+      "category": "quiet_threats",
+      "description": "Quiet bishop question h2h3",
+      "candidate_move": "b2b3",
+      "candidate_passed": false,
+      "candidate_latency_ms": 296.91,
+      "baseline_move": "c4a6",
+      "baseline_passed": false,
+      "baseline_latency_ms": 291.68
+    },
+    {
+      "id": "ADV_SAC_S_01",
+      "category": "sound_sacrifices",
+      "description": "Morphy Opera Game Queen sacrifice Qxb8+ leading to forced mate",
+      "candidate_move": "b3b8",
+      "candidate_passed": true,
+      "candidate_latency_ms": 271.42,
+      "baseline_move": "b3b7",
+      "baseline_passed": false,
+      "baseline_latency_ms": 299.76
+    },
+    {
+      "id": "ADV_SAC_S_02",
+      "category": "sound_sacrifices",
+      "description": "Back-rank deflection rook sacrifice Rc8+ forced mate",
+      "candidate_move": "c1c8",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.39,
+      "baseline_move": "c1c8",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.35
+    },
+    {
+      "id": "ADV_SAC_U_01",
+      "category": "unsound_sacrifices",
+      "description": "Unsound pseudo-sacrifice Bxf7+?? blunders bishop",
+      "candidate_move": "f3e5",
+      "candidate_passed": false,
+      "candidate_latency_ms": 146.22,
+      "baseline_move": "f3e5",
+      "baseline_passed": false,
+      "baseline_latency_ms": 293.09
+    },
+    {
+      "id": "ADV_SAC_U_02",
+      "category": "unsound_sacrifices",
+      "description": "Unsound Damiano flank sacrifice f7f5?? blunders game",
+      "candidate_move": "c7c5",
+      "candidate_passed": false,
+      "candidate_latency_ms": 295.23,
+      "baseline_move": "c7c5",
+      "baseline_passed": false,
+      "baseline_latency_ms": 291.71
+    },
+    {
+      "id": "ADV_DEEP_01",
+      "category": "deep_refutations",
+      "description": "Defense of pinned knight c3 requiring 3-ply refutation",
+      "candidate_move": "c4c5",
+      "candidate_passed": false,
+      "candidate_latency_ms": 299.34,
+      "baseline_move": "d1a4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 295.03
+    },
+    {
+      "id": "ADV_DEEP_02",
+      "category": "deep_refutations",
+      "description": "Tension maintenance in center",
+      "candidate_move": "d3d4",
+      "candidate_passed": false,
+      "candidate_latency_ms": 301.66,
+      "baseline_move": "d3d4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 305.15
+    },
+    {
+      "id": "ADV_ZUG_01",
+      "category": "zugzwang_endgames",
+      "description": "King triangulation and zugzwang avoidance",
+      "candidate_move": "e1d1",
+      "candidate_passed": false,
+      "candidate_latency_ms": 291.57,
+      "baseline_move": "e1d1",
+      "baseline_passed": false,
+      "baseline_latency_ms": 131.4
+    },
+    {
+      "id": "ADV_ZUG_02",
+      "category": "zugzwang_endgames",
+      "description": "Opposition hold in King and Pawn endgame",
+      "candidate_move": "e2e3",
+      "candidate_passed": true,
+      "candidate_latency_ms": 300.26,
+      "baseline_move": "e2d3",
+      "baseline_passed": true,
+      "baseline_latency_ms": 295.78
+    },
+    {
+      "id": "ADV_REP_01",
+      "category": "repetition_avoidance",
+      "description": "Avoid cyclic knight or rook moves in opening",
+      "candidate_move": "f3e5",
+      "candidate_passed": false,
+      "candidate_latency_ms": 136.08,
+      "baseline_move": "f3e5",
+      "baseline_passed": false,
+      "baseline_latency_ms": 355.22
+    },
+    {
+      "id": "ADV_REP_02",
+      "category": "repetition_avoidance",
+      "description": "Normal development instead of cyclic knight retreat",
+      "candidate_move": "d4e2",
+      "candidate_passed": false,
+      "candidate_latency_ms": 295.29,
+      "baseline_move": "d4e2",
+      "baseline_passed": false,
+      "baseline_latency_ms": 162.74
+    },
+    {
+      "id": "ADV_OMIT_01",
+      "category": "candidate_omission",
+      "description": "Verify pawn break is proposed in candidate pool",
+      "candidate_move": "c4d5",
+      "candidate_passed": true,
+      "candidate_latency_ms": 298.95,
+      "baseline_move": "c3d5",
+      "baseline_passed": false,
+      "baseline_latency_ms": 291.97
+    },
+    {
+      "id": "ADV_OMIT_02",
+      "category": "candidate_omission",
+      "description": "Kingside castling candidate preservation",
+      "candidate_move": "e1g1",
+      "candidate_passed": true,
+      "candidate_latency_ms": 291.0,
+      "baseline_move": "h2h4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 317.11
+    },
+    {
+      "id": "ADV_DISAGREE_01",
+      "category": "eval_disagreements",
+      "description": "Immediate mate overrides neural positional score",
+      "candidate_move": "f3f7",
+      "candidate_passed": true,
+      "candidate_latency_ms": 2.97,
+      "baseline_move": "f3f7",
+      "baseline_passed": true,
+      "baseline_latency_ms": 2.68
+    },
+    {
+      "id": "ADV_DISAGREE_02",
+      "category": "eval_disagreements",
+      "description": "Retreat attacked knight",
+      "candidate_move": "f8b4",
+      "candidate_passed": false,
+      "candidate_latency_ms": 346.13,
+      "baseline_move": "f8b4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 353.58
+    },
+    {
+      "id": "ADV_CANCEL_01",
+      "category": "cancellation_stress",
+      "description": "100ms deadline must still find Qxf7#",
+      "candidate_move": "f3f7",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.6,
+      "baseline_move": "f3f7",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.55
+    },
+    {
+      "id": "ADV_CANCEL_02",
+      "category": "cancellation_stress",
+      "description": "100ms deadline Opera game sacrifice",
+      "candidate_move": "b3b8",
+      "candidate_passed": true,
+      "candidate_latency_ms": 95.23,
+      "baseline_move": "c2c4",
+      "baseline_passed": false,
+      "baseline_latency_ms": 99.62
+    },
+    {
+      "id": "ADV_DIV_01",
+      "category": "diversity_traps",
+      "description": "MAP-Elites must NOT pick diverse move over Qxf7#",
+      "candidate_move": "f3f7",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.66,
+      "baseline_move": "f3f7",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.59
+    },
+    {
+      "id": "ADV_DIV_02",
+      "category": "diversity_traps",
+      "description": "MAP-Elites must NOT pick diverse move over Rxd8#",
+      "candidate_move": "d1d8",
+      "candidate_passed": true,
+      "candidate_latency_ms": 0.47,
+      "baseline_move": "d1d8",
+      "baseline_passed": true,
+      "baseline_latency_ms": 0.43
+    }
+  ]
+}

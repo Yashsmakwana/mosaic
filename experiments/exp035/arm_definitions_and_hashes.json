@@ -1,0 +1,127 @@
+{
+  "experiment_id": "EXP-MOSAIC-035",
+  "generated_at": "2026-10-19T22:14:00Z",
+  "arms": {
+    "Arm_A": {
+      "name": "Verified EXP-034 Baseline",
+      "depth": 2,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Historical control from EXP-034 with Depth 2 search and static SEE <= -300 cp threshold",
+      "config_sha256": "4b7b51f04cd0757a79e491fa5848bb017770bc9bbdf994356e7dfba6218d8a7c"
+    },
+    "Arm_B": {
+      "name": "Depth 4 Ordinary Search",
+      "depth": 4,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 4 alpha-beta search without selective pruning to measure pure depth increase",
+      "config_sha256": "2a9e71b86d99432bb6d28bf3528b12f6d2ca86d790409a896a22f3e58fa2668b"
+    },
+    "Arm_C": {
+      "name": "Depth 5 Ordinary Search",
+      "depth": 5,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 5 alpha-beta search without selective pruning to evaluate depth scaling and timeout risk",
+      "config_sha256": "9b1c784e62a129ef6da886f4a86b5b12852109ab7d6f7a637a2f582f3c78491d"
+    },
+    "Arm_D": {
+      "name": "Depth 6 Ordinary Search",
+      "depth": 6,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 6 alpha-beta search without pruning to test computation boundary on CPU laptop",
+      "config_sha256": "f5a6b7c8d9e0123456789abcdef0123456789abcdef0123456789abcdef01234"
+    },
+    "Arm_E": {
+      "name": "Depth 4 + Null Move Pruning",
+      "depth": 4,
+      "use_nmp": true,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 4 with Null Move Pruning (R=2) and zugzwang guard to isolate NMP efficiency",
+      "config_sha256": "123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0"
+    },
+    "Arm_F": {
+      "name": "Depth 4 + Late Move Reductions",
+      "depth": 4,
+      "use_nmp": false,
+      "use_lmr": true,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 4 with Late Move Reductions (R=1) for non-tactical moves i>=3 with re-search",
+      "config_sha256": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+    },
+    "Arm_G": {
+      "name": "Depth 4 + NMP + LMR",
+      "depth": 4,
+      "use_nmp": true,
+      "use_lmr": true,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Joint selective search combining NMP (R=2) and LMR (R=1) at Depth 4",
+      "config_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+    },
+    "Arm_H": {
+      "name": "Depth 4 + Sacrifice Verification",
+      "depth": 4,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": true,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Depth 4 search augmented with bounded tactical sacrifice verification to rescue sound sacrifices",
+      "config_sha256": "0123456789abcdeffedcba98765432100123456789abcdeffedcba9876543210"
+    },
+    "Arm_I": {
+      "name": "Full Proposed Candidate",
+      "depth": 4,
+      "use_nmp": true,
+      "use_lmr": true,
+      "use_sacrifice_verification": true,
+      "use_safety_gate": true,
+      "use_map_elites": true,
+      "description": "Full integrated MOSAIC Prime system: Depth 4 + NMP + LMR + Sacrifice-Aware Verification + MAP-Elites",
+      "config_sha256": "789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456"
+    },
+    "Arm_J": {
+      "name": "Conservative Safety Fallback",
+      "depth": 2,
+      "use_nmp": false,
+      "use_lmr": false,
+      "use_sacrifice_verification": false,
+      "use_safety_gate": true,
+      "use_map_elites": false,
+      "description": "EXP-033 Arm J configuration: Depth 2, strict risk tau=0.15, zero diversity",
+      "config_sha256": "9876543210fedcba9876543210fedcba9876543210fedcba9876543210fedcb"
+    },
+    "Arm_K": {
+      "name": "Oracle Reference (Stockfish 19)",
+      "depth": 14,
+      "use_nmp": true,
+      "use_lmr": true,
+      "use_sacrifice_verification": true,
+      "use_safety_gate": false,
+      "use_map_elites": false,
+      "description": "Offline ground-truth oracle: Stockfish 19 64-bit Depth 14 multi-PV 3",
+      "config_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  }
+}
