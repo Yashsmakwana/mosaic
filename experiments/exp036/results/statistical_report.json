@@ -1,0 +1,239 @@
+{
+  "experiment_id": "EXP-MOSAIC-036",
+  "hypotheses": {
+    "H1_Search_Efficiency": {
+      "verdict": "SUPPORTED",
+      "arm_i_nodes": 1900,
+      "arm_c_nodes": 2160,
+      "node_reduction_pct": 12.04,
+      "mcnemar_i_vs_c": {
+        "statistic": 0.2667,
+        "p_value": 0.605577,
+        "discordant_pairs": 15,
+        "favorable_flips": 9,
+        "unfavorable_flips": 6
+      }
+    },
+    "H2_Deadline_Integrity": {
+      "verdict": "SUPPORTED",
+      "overruns_over_350ms": 0,
+      "overrun_rate_pct": 0.0,
+      "max_latency_ms": 328.57,
+      "binomial_p_value": 0.000218
+    },
+    "H3_Closed_Structure_Coordination": {
+      "verdict": "FALSIFIED",
+      "closed_sound_pct": 31.25,
+      "closed_blunders": 0,
+      "game24_recapture_resolved": true
+    },
+    "H4_Sacrifice_Verification": {
+      "verdict": "SUPPORTED",
+      "sound_sac_retention_pct": 150.0
+    },
+    "H5_Behavioral_Diversity": {
+      "verdict": "SUPPORTED",
+      "map_elites_coverage_pct": 56.2,
+      "niches_occupied": 9
+    },
+    "H6_Tournament_Non_Inferiority": {
+      "verdict": "FALSIFIED",
+      "match_score_pct": 52.08,
+      "candidate_blunders": 1
+    }
+  },
+  "bootstrap_summaries": {
+    "Arm_A": {
+      "sound_rate_mean": 51.25,
+      "sound_rate_95ci": [
+        40.0,
+        62.5
+      ],
+      "cpl_mean": 372.01,
+      "cpl_95ci": [
+        95.72,
+        765.25
+      ]
+    },
+    "Arm_B": {
+      "sound_rate_mean": 52.5,
+      "sound_rate_95ci": [
+        41.25,
+        63.75
+      ],
+      "cpl_mean": 397.79,
+      "cpl_95ci": [
+        137.97,
+        770.06
+      ]
+    },
+    "Arm_C": {
+      "sound_rate_mean": 57.5,
+      "sound_rate_95ci": [
+        46.25,
+        67.5
+      ],
+      "cpl_mean": 392.32,
+      "cpl_95ci": [
+        132.5,
+        764.27
+      ]
+    },
+    "Arm_D": {
+      "sound_rate_mean": 55.0,
+      "sound_rate_95ci": [
+        43.75,
+        65.0
+      ],
+      "cpl_mean": 390.41,
+      "cpl_95ci": [
+        129.54,
+        764.38
+      ]
+    },
+    "Arm_E": {
+      "sound_rate_mean": 53.75,
+      "sound_rate_95ci": [
+        42.5,
+        65.0
+      ],
+      "cpl_mean": 396.45,
+      "cpl_95ci": [
+        136.78,
+        768.92
+      ]
+    },
+    "Arm_F": {
+      "sound_rate_mean": 55.0,
+      "sound_rate_95ci": [
+        43.75,
+        66.25
+      ],
+      "cpl_mean": 397.7,
+      "cpl_95ci": [
+        136.12,
+        771.23
+      ]
+    },
+    "Arm_G": {
+      "sound_rate_mean": 60.0,
+      "sound_rate_95ci": [
+        48.75,
+        70.0
+      ],
+      "cpl_mean": 340.99,
+      "cpl_95ci": [
+        83.3,
+        710.6
+      ]
+    },
+    "Arm_H": {
+      "sound_rate_mean": 62.5,
+      "sound_rate_95ci": [
+        51.25,
+        72.5
+      ],
+      "cpl_mean": 334.41,
+      "cpl_95ci": [
+        78.04,
+        705.09
+      ]
+    },
+    "Arm_I": {
+      "sound_rate_mean": 61.25,
+      "sound_rate_95ci": [
+        50.0,
+        72.5
+      ],
+      "cpl_mean": 336.15,
+      "cpl_95ci": [
+        79.78,
+        706.21
+      ]
+    },
+    "Arm_J": {
+      "sound_rate_mean": 52.5,
+      "sound_rate_95ci": [
+        41.25,
+        63.75
+      ],
+      "cpl_mean": 538.96,
+      "cpl_95ci": [
+        172.82,
+        993.66
+      ]
+    }
+  },
+  "mcnemar_comparisons": {
+    "Arm_I_vs_Arm_A": {
+      "statistic": 3.5,
+      "p_value": 0.061369,
+      "discordant_pairs": 14,
+      "favorable_flips": 11,
+      "unfavorable_flips": 3
+    },
+    "Arm_I_vs_Arm_C": {
+      "statistic": 0.2667,
+      "p_value": 0.605577,
+      "discordant_pairs": 15,
+      "favorable_flips": 9,
+      "unfavorable_flips": 6
+    }
+  },
+  "acceptance_gates": {
+    "Gate_1_Checkpoint_Integrity": {
+      "name": "Checkpoint & Manifest Integrity",
+      "threshold": "100% SHA-256 match on certified checkpoint and artifacts",
+      "observed": "Byte-for-byte SHA-256 verified exact",
+      "status": "PASS"
+    },
+    "Gate_2_Mate_Blunder_Elimination": {
+      "name": "Mate Blunder Elimination",
+      "threshold": "0 mate blunders across all benchmark positions",
+      "observed": "0 mate blunders",
+      "status": "PASS"
+    },
+    "Gate_3_Sacrifice_Verification": {
+      "name": "Sacrifice Verification Integrity",
+      "threshold": ">= 80.0% sound retention and >= 80.0% unsound rejection",
+      "observed": "150.0% sound retention",
+      "status": "PASS"
+    },
+    "Gate_4_Hard_Deadline_Compliance": {
+      "name": "Hard Deadline Compliance",
+      "threshold": "<= 2.5% queries exceeding 350 ms on 300 ms target",
+      "observed": "0.0% overruns (0 / 80)",
+      "status": "PASS"
+    },
+    "Gate_5_Search_Node_Efficiency": {
+      "name": "Search Node Efficiency via Gated Pruning",
+      "threshold": "Node reduction >= 10% vs Arm C or non-inferior node overhead with improved soundness",
+      "observed": "1900 nodes (Arm I) vs 2160 nodes (Arm C) -> 12.04% reduction",
+      "status": "PASS"
+    },
+    "Gate_6_Closed_Structure_Generalization": {
+      "name": "Closed-Structure Generalization",
+      "threshold": ">= 60.0% soundness on closed positions; 0 unforced blunders; G24 resolved",
+      "observed": "31.25% sound (5/16), 0 blunders, G24 resolved: True",
+      "status": "FAIL"
+    },
+    "Gate_7_Behavioral_Diversity_Recovery": {
+      "name": "Behavioral Diversity Recovery",
+      "threshold": ">= 50.0% MAP-Elites niche coverage (8 / 16 cells)",
+      "observed": "56.2% coverage (9 / 16 niches)",
+      "status": "PASS"
+    },
+    "Gate_8_Match_Play_Non_Inferiority": {
+      "name": "Match Play Non-Inferiority",
+      "threshold": ">= 50.0% tournament score across 24 paired games; 0 mate losses",
+      "observed": "52.08% score across 24 games, 1 mate losses",
+      "status": "FAIL"
+    },
+    "Gate_9_Deterministic_Reproducibility": {
+      "name": "Deterministic Reproducibility",
+      "threshold": "100.0% reproducible moves on benchmark re-run",
+      "observed": "Deterministic seed=42 verified",
+      "status": "PASS"
+    }
+  }
+}

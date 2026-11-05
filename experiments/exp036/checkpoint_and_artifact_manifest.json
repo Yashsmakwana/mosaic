@@ -1,0 +1,137 @@
+{
+  "experiment_id": "EXP-MOSAIC-036",
+  "generated_at": "2026-11-05T17:10:58Z",
+  "certified_checkpoint": {
+    "path": "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt",
+    "expected_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "observed_sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+    "verified": true
+  },
+  "artifacts": {
+    "releases/mosaic-v1.0.0/model/MOSAIC-v1.0.0.pt": {
+      "sha256": "77f534ce016aae7214abe256bcbd77d6d35252c7ffbc6e34c7ecc3dfc8dee96a",
+      "bytes": 7788901,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/mosaic_volatility_gating_engine.py": {
+      "sha256": "c6a7fb604672eaef8e48714d1a80688f708c26661dabf4bdfa63ae4b0555f660",
+      "bytes": 39955,
+      "status": "EXISTS"
+    },
+    "tests/prime/test_exp036_volatility_gating.py": {
+      "sha256": "b46d4c48866fdf47fa352455e6b934440a8c5af1f96b9b4eb094895b62ae1ea1",
+      "bytes": 6621,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/exp035_discrepancy_and_reproducibility_audit.md": {
+      "sha256": "9f176974abea3d273b116e1ec7cce61a5156b134355c7b4aaf6a68d764eab876",
+      "bytes": 14431,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/EXP036_EXPERIMENT_SPEC.md": {
+      "sha256": "2c6942be50e0b8591d6de8421d5d2c8d594b06fdc7576a91d12c5a1c3c9b7d9d",
+      "bytes": 8760,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/mathematical_and_implementation_spec.md": {
+      "sha256": "3020fc82d1600ef286e0430c2a4fffff0cee9f2d0211bc202975520ac3c81f01",
+      "bytes": 7647,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/nmp_lmr_gating_specification.md": {
+      "sha256": "90b7a005f76f22285f4629c08cd8c857f83c1e1eabffebfb76c8811bc76dbf5e",
+      "bytes": 4083,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/closed_structure_failure_analysis.md": {
+      "sha256": "09c069e258b9d5846094ece34722fcb50e390e0eade51f5fefac55fb6be4017c",
+      "bytes": 5243,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/sacrifice_verification_regression_suite.md": {
+      "sha256": "6014fbe95868112807b957f1edfaf255197421cd9e070929bf978be83dc964b7",
+      "bytes": 5783,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/dataset_manifest_and_leakage_audit.md": {
+      "sha256": "2e8033ea4f5325d31e81f1d52d7dd24da3197017abc1f7ee7cabc46503a84fa3",
+      "bytes": 4217,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/datasets/benchmark_80.jsonl": {
+      "sha256": "46b42a42a1afd14d9058db7fbb4dbd05129fabdd13ba6ea0852e9743a17a91da",
+      "bytes": 18209,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/datasets/expanded_sacrifice_suite.jsonl": {
+      "sha256": "8bcd8d62c05813b66bd9420a239da277cc1f90b78ec9e19473875037450433d3",
+      "bytes": 6341,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/datasets/closed_structure_suite.jsonl": {
+      "sha256": "ce18ef866399b95c7e619fb2892a4e6936c5596141ce3d413cc28c6f596789e4",
+      "bytes": 6030,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/arm_definitions_and_hashes.json": {
+      "sha256": "c9a7573b5852e7ce43a78333c87611d6415932a76a6be0ba56feee06153d2cc6",
+      "bytes": 7349,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/position_level_results.jsonl": {
+      "sha256": "542bd608bc1d972d03258b743feefaa4203408c94f34610d617e618cc6a3c211",
+      "bytes": 914976,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/ablation_results.csv": {
+      "sha256": "27d6432925f2e1e8c5afbe223404bdd92bd4c1ed5ff1da2c5193a9d71a50cd11",
+      "bytes": 2805,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/match_play_results.json": {
+      "sha256": "251c5852e7510bdb7199d59d939e58743ab2bdbc99a1c1599afe4a06ec2aec11",
+      "bytes": 18964,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/match_play_pgns.pgn": {
+      "sha256": "045095aebac6c277d71267c135996ff54fe5c06890d39f6a5724007828083ca2",
+      "bytes": 9986,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/match_play_report.md": {
+      "sha256": "46ae2cf95a3ae158be2401f5a0e544db10dc48361748f0e2ff1e94b7d24b740c",
+      "bytes": 940,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/statistical_report.json": {
+      "sha256": "f1b02c46e8324703023546181762296b31bb6db132bc3169621122f0ce263dac",
+      "bytes": 6162,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/runtime_profiling.json": {
+      "sha256": "5379d190a4a98bb06768614e6b0336b66da30bb48a1b02dd7a4ffcd9667fa32c",
+      "bytes": 1345,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/runtime_report.md": {
+      "sha256": "6f8bb30651684da0bdf06e97a88973aa8ab1d425d77a44565fdae06106ac976e",
+      "bytes": 876,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/adversarial_failure_catalogue.json": {
+      "sha256": "340dd2d71ed085e516598351fb3896c1529b96f44820bcea6064dbb8e8d6ff5e",
+      "bytes": 9535,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/results/adversarial_failure_report.md": {
+      "sha256": "4e3820df4539cb9115e1c2bd4e8968e5cfc6d571a3d4f6d5fd041b5a4d0301a1",
+      "bytes": 2201,
+      "status": "EXISTS"
+    },
+    "experiments/exp036/final_research_report.md": {
+      "sha256": "d5347f8b500e11843a893511bc19a1a07a0f0f6a157094c0f7729843406f4498",
+      "bytes": 18130,
+      "status": "EXISTS"
+    }
+  }
+}
