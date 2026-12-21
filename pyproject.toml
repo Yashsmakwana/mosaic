@@ -28,9 +28,20 @@ dev = [
     "pytest>=8.0.0",
     "pytest-asyncio>=0.24.0",
 ]
+ml = [
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+    "safetensors>=0.4.0",
+]
+curation = [
+    "zstandard>=0.22.0",
+]
 analysis = [
     "pandas>=2.2.0",
     "polars>=1.0.0",
+]
+all = [
+    "mosaic[dev,ml,curation,analysis]",
 ]
 
 [project.scripts]
@@ -43,7 +54,7 @@ packages = ["src/mosaic"]
 minversion = "8.0"
 addopts = "-ra -q --import-mode=importlib"
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 
 [tool.isort]
 profile = "black"

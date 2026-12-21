@@ -771,7 +771,7 @@ Expected: PASS
 ### Task 6: Execution Script & 13-Stage Pipeline Driver
 
 **Files:**
-- Create: `scripts/run_005_engagement_policy_selector.py`
+- Create: `scripts/experiments/run_005_engagement_policy_selector.py`
 - Modify: `tests/test_experiment_005.py`
 
 **Interfaces:**
@@ -797,7 +797,7 @@ import sys
 
 def test_experiment_005_smoke_run():
     res = subprocess.run(
-        [sys.executable, "scripts/run_005_engagement_policy_selector.py", "--smoke"],
+        [sys.executable, "scripts/experiments/run_005_engagement_policy_selector.py", "--smoke"],
         capture_output=True,
         text=True,
     )
@@ -810,9 +810,9 @@ def test_experiment_005_smoke_run():
 Run: `.venv\Scripts\pytest tests/test_experiment_005.py::test_experiment_005_smoke_run -v`
 Expected: FAIL (file not found)
 
-- [ ] **Step 3: Implement `scripts/run_005_engagement_policy_selector.py`**
+- [ ] **Step 3: Implement `scripts/experiments/run_005_engagement_policy_selector.py`**
 
-Create `scripts/run_005_engagement_policy_selector.py` implementing all 13 stages cleanly:
+Create `scripts/experiments/run_005_engagement_policy_selector.py` implementing all 13 stages cleanly:
 - Stage 1: Load Experiment 004 artifacts and position metadata.
 - Stage 2: Instantiate candidate selectors.
 - Stage 3: Game-level split (60/20/20) with seed 42.
@@ -837,13 +837,13 @@ Expected: PASS
 ### Task 7: Full Execution, Test Suite Verification & Knowledge Vault Update
 
 **Files:**
-- Execute: `scripts/run_005_engagement_policy_selector.py --full`
+- Execute: `scripts/experiments/run_005_engagement_policy_selector.py --full`
 - Create: `D:\Projects\AGY_Knowledge_Vault\50-Concepts\EXP-MOSAIC-005-ENGAGEMENT-POLICY-SELECTOR.md`
 - Update: `D:\Projects\AGY_Knowledge_Vault\00-Index\IDX-GLOBAL-01.md`
 - Test: Run entire test suite (`pytest tests/ -v`)
 
 - [ ] **Step 1: Execute full Experiment 005 across all 200 games / 1,000 positions**
-Run: `.venv\Scripts\python scripts/run_005_engagement_policy_selector.py --full`
+Run: `.venv\Scripts\python scripts/experiments/run_005_engagement_policy_selector.py --full`
 Expected: Exit code 0, complete summary JSON and Markdown report generated.
 
 - [ ] **Step 2: Run entire test suite to guarantee zero regressions**

@@ -250,12 +250,12 @@ Expected: PASS
 
 **Files:**
 - Create: `src/mosaic/counterfactual/experiment_010_moe.py`
-- Create: `scripts/run_010_moe_routing.py`
+- Create: `scripts/experiments/run_010_moe_routing.py`
 - Test: `tests/test_experiment_010_smoke.py`
 
 **Interfaces:**
 - Consumes: All routing components, datasets, split manifests.
-- Produces: CLI tool `python scripts/run_010_moe_routing.py`, generating:
+- Produces: CLI tool `python scripts/experiments/run_010_moe_routing.py`, generating:
   - `data/processed/experiments/010_moe_routing/experiment_010_summary.json`
   - `data/processed/experiments/010_moe_routing/predictions.jsonl`
   - `data/processed/experiments/010_moe_routing/experiment_010_report.md`
@@ -288,7 +288,7 @@ Run: `.venv\Scripts\python.exe -m pytest tests/test_experiment_010_smoke.py`
 Expected: FAIL
 
 - [ ] **Step 3: Implement Experiment010MoERunner and CLI script**
-Implement `src/mosaic/counterfactual/experiment_010_moe.py` and `scripts/run_010_moe_routing.py`:
+Implement `src/mosaic/counterfactual/experiment_010_moe.py` and `scripts/experiments/run_010_moe_routing.py`:
 - Deterministically partition 300 positions (293 games) into Train (60%, ~180 pos), Val (20%, ~60 pos), Test (20%, ~60 pos).
 - Fit routers on Train, tune thresholds on Val, evaluate all 6 baselines on Held-out Test.
 - Measure actual wall-clock inference compute for each router.
@@ -305,14 +305,14 @@ Expected: PASS
 ### Task 6: Production Execution, Knowledge Vault Update, and User Reporting
 
 **Files:**
-- Execute: `scripts/run_010_moe_routing.py`
+- Execute: `scripts/experiments/run_010_moe_routing.py`
 - Vault Update via `vault_updater`:
   - `50-Concepts/EXP-MOSAIC-010-MOE-ROUTING.md`
   - `20-Workflows/WF-MOSAIC-MOE-ROUTING-01.md`
   - Update `00-Index/MOC-RESEARCH-01.md`, `00-Index/MOC-WORKFLOWS-01.md`, `00-Index/IDX-GLOBAL-01.md`.
 
 - [ ] **Step 1: Execute full production run**
-Run: `.venv\Scripts\python.exe -u scripts/run_010_moe_routing.py --output-dir data/processed/experiments/010_moe_routing`
+Run: `.venv\Scripts\python.exe -u scripts/experiments/run_010_moe_routing.py --output-dir data/processed/experiments/010_moe_routing`
 Verify exit code 0 and verify generated summary and report.
 
 - [ ] **Step 2: Dispatch `vault_updater` subagent**

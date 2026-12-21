@@ -44,27 +44,43 @@ credentials.json
 *.swp
 *.swo
 
-# Testing & coverage
+# Testing, logs & coverage
 .pytest_cache/
 .coverage
 htmlcov/
+*.log
 
-# Engine binaries & heavy weight files (keep git repository light)
+# Local backups & ad-hoc scratch space
+.git-backup-*.git/
+scratch/
+
+# Duplicate root release archives (canonical copy lives in releases/)
+/mosaic-*.zip
+
+# Engine binaries & heavy model weight files
 engines/**/*.exe
 engines/**/*.bin
 engines/**/*.pb.gz
 engines/**/*.onnx
 engines/**/*.pt
-
-# Large dataset raw files
-data/raw/pgn/*.pgn
-!data/raw/pgn/sample_game.pgn
-
-# Local Assets & Runtime extractions
-Assets/
-runtime/
 *.safetensors
 *.pt
 *.pb.gz
 *.dll
 
+# Local assets, extracted runtime repos & generated caches
+Assets/
+runtime/
+data/cache/
+
+# Large dataset raw files & bulky generated curation artifacts
+# (reports, summaries, manifests, schemas, and smoke samples remain tracked)
+data/raw/pgn/*.pgn
+!data/raw/pgn/sample_game.pgn
+data/processed/experiments/007_data_curation/experiment_007_curated_positions.jsonl
+data/processed/experiments/007_data_curation/experiment_007_player_profiles.jsonl
+data/processed/experiments/007_data_curation/batches/
+data/processed/experiments/007_data_curation/checkpoints/
+data/processed/experiments/008_multi_source_curation/multi_source_curated_positions.jsonl
+data/processed/experiments/008_multi_source_curation/player_profiles.jsonl
+experiments/exp025/candidate_coverage.jsonl

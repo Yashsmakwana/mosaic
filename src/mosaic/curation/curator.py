@@ -139,7 +139,8 @@ class StreamingCurator:
         if openings_zip_path is None:
             openings_zip_path = Path("Assets") / "chess-openings-master.zip"
             if not openings_zip_path.exists():
-                openings_zip_path = Path("D:/Projects/mosaic/Assets/chess-openings-master.zip")
+                repo_root = Path(__file__).resolve().parents[3]
+                openings_zip_path = repo_root / "Assets" / "chess-openings-master.zip"
 
         logger.info(f"Loading openings classifier from: {openings_zip_path}")
         self.classifier = OpeningClassifier.from_zip(openings_zip_path)

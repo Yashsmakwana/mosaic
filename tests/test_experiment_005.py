@@ -267,7 +267,7 @@ def test_experiment_005_smoke_run(tmp_path: Path):
     res = subprocess.run(
         [
             sys.executable,
-            "scripts/run_005_engagement_policy_selector.py",
+            "scripts/experiments/run_005_engagement_policy_selector.py",
             "--smoke",
             "--output-dir",
             str(out_dir),

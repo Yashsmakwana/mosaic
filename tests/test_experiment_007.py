@@ -25,9 +25,10 @@ from mosaic.curation.player_profiler import PlayerProfile, PlayerProfiler
 
 OPENINGS_ZIP = Path("Assets") / "chess-openings-master.zip"
 if not OPENINGS_ZIP.exists():
-    OPENINGS_ZIP = Path("D:/Projects/mosaic/Assets/chess-openings-master.zip")
+    OPENINGS_ZIP = Path(__file__).resolve().parents[1] / "Assets" / "chess-openings-master.zip"
 
 
+@pytest.mark.skipif(not OPENINGS_ZIP.exists(), reason="Requires local Assets/chess-openings-master.zip")
 def test_opening_classifier_trie():
     """Verify in-memory prefix Trie loading and exact/longest prefix matching."""
     classifier = OpeningClassifier.from_zip(OPENINGS_ZIP)
@@ -207,6 +208,7 @@ def test_clock_parser():
     assert parse_clock_seconds("") is None
 
 
+@pytest.mark.skipif(not OPENINGS_ZIP.exists(), reason="Requires local Assets/chess-openings-master.zip")
 def test_streaming_curator_on_synthetic_pgn():
     """Verify end-to-end streaming curation on a synthetic PGN string."""
     synthetic_pgn = """[Event "Rated Blitz game"]
